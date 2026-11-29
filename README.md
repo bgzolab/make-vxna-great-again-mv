@@ -27,6 +27,17 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-11-29 | [顺时针、逆时针](https://kaix.in/2026/1129/) | 不知妳看没看过那种视频，一个满是噪点的旋转圆环，上面有个随之旋转的物体。有趣的是，有些人看它，觉得是在顺时针旋转，有些人却觉得是逆时针。 其实在纸上画个圆环就能明白——妳可以想象这个圆环飘在天花板上被仰视；也可以想象这个圆环就在地板上被俯视。仰视时，位于上方的一侧，离纸外的世界更近；俯视时，则相反。… |
+| 2026-11-29 | [油管: 博客和工具站引流到视频](https://dsx2016.com/youtube-blogs-and-tool-sites-driving-traffic-to-video/) | 油管流量 油管的视频从一开始就没有什么流量 有的频道限流，有的视频领域本身就不给推荐 唯一给一点流量的视频类型... 油管: 博客和工具站引流到视频 最先出现在 大师兄2016 。 |
+| 2026-11-29 | [用意不善的娱乐](https://www.hecaitou.com/2026/11/entertainment-in-bad-faith.html) | 这两天因为一档综艺节目走红，一篇我很多年前发表在报纸上的时评文章被读者翻了出来，问作者是不是我，是不是我曾经点评过一位当事人。 的确是我，但我早就不记得了。 那时候年轻，手快，贪图稿费和虚名，人愣手狠下刀准，于是深受各媒体评论版编辑喜爱。这些都是过去的事，我很清楚，如今人们翻出来，只是为了满足一下当… |
+| 2026-11-29 | [New Release: The Castles of Dr. Creep](https://macsourceports.com/game/castlesofdrcreep) | I'm old enough that I can say this is a game from the Good Old Days™. It was originally on the Commodore 64. It was from the era when one person made… |
+| 2026-11-29 | [esp32 cyd txt电子书阅读器](https://dsx2016.com/esp32-cyd-textbook-e-reader/) | txt电子书 esp32 cyd电子书txt阅读 依旧是测试场景，从tf中读取txt文件，然后可以分页查看文本... esp32 cyd txt电子书阅读器 最先出现在 大师兄2016 。 |
+| 2026-11-29 | [New Release: Caesar II](https://macsourceports.com/game/caesar2) | Caesar II is another city building game set in ancient Rome where you take on the role of a Roman governor building up a city and keep your citizens h… |
+| 2026-11-29 | [远赴人间惊鸿宴](https://hux.ink/posts/laojun-mountain/) | 昨天去了老君山，「远赴人间惊鸿宴，一睹人间盛世颜」，夸张了哈。 老君山景区位于洛阳市栾川县，离洛阳市区 100 多公里，我们包车从酒店出发，走高速都开了两个多小时。光往返路程就要耗去近五个小时，实在是太远了。于是我们赶早启程，早上七点半就集合出发了。 看地图，其实老君山再往南一点，就出洛阳地界进入南… |
+| 2026-11-29 | [≡ 022｜如何让分心分得更有效率？](https://mobius.blog/26316.html) | 我是一个很容易“分心”的人，但这种分心还不完全是专注力不够，是我会更容易多线程做事。 比如我在一个番茄钟里，我 […] |
+| 2026-11-29 | [New Release: Tread Marks](https://macsourceports.com/game/treadmarks) | Tread Marks is an indie multiplayer tank combat game released in 2000. While indie games have a low barrier to entry today, back in the early to mid-2… |
+| 2026-11-29 | [写小工具App已经容易到不像话了](https://xiaket.github.io/2026/mygo.html) | 在这个年代, 要写一个小工具, 已经容易到不像话了. |
+| 2026-11-29 | [极米投影仪开网络 ADB 实录：NEW Z6X 与 Z6X 第五代高亮版](https://szhshp.org/post/xgimi-z6x-projector-adb/) | 投影仪每次安装三方 APP 需要 先下载到手机 -> 打开官方 App -> 选择安装包, 我觉得很麻烦, 于是希望用 ABD 让 Agent 一次性搞定. 这篇文章记录了两台 ADB 开通的流程. 很简单, 亲爱的读者, 不要浪费你宝贵的摸鱼的时间, 让你的 Agent 来读这篇文章然后引导你操作… |
 | 2026-11-28 | [esp32 cyd 简易手绘画板](https://dsx2016.com/esp32-cyd-simple-hand-drawn-pad/) | 简易画板 esp32 cyd 2.8寸比较小，画板顶部有工具栏 主要是调色和笔触大小还有触控校准等 只有三分之... esp32 cyd 简易手绘画板 最先出现在 大师兄2016 。 |
 | 2026-11-28 | [esp32 cyd wifi人体检测添加扫网和触控校准](https://dsx2016.com/esp32-cyd-wifi-human-detection-with-mesh-scanning-and-touch-calibration/) | 动态配网 第一版是把wifi写入到固件直接连接，这样不安全，也无法切换网络 所以加了扫描wifi和触控校准，因... esp32 cyd wifi人体检测添加扫网和触控校准 最先出现在 大师兄2016 。 |
 | 2026-11-28 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 28 日](https://gugegt.com/20261128-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
@@ -39,10 +50,12 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-28 | [Cannon Fodder 2 updated](https://macsourceports.com/game/cannonfodder2) | The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261128 of the project |
 | 2026-11-28 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261128 of the project |
 | 2026-11-28 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-11-28 | [今天顺路去华为实体店体验了下 pura](https://versun.me/blog/tweet-2126587549061877955) | 今天顺路去华为实体店体验了下 pura x view，虽然我讨厌华为，但我不得不说，这手机真 tm 手感好，好看好用！真 tm 有创新！真不愧遥遥领先 |
 | 2026-11-28 | [NOIP2026 赛后复盘](https://blog.mxdyeah.com/post/noip2026-saihoufupan) | 我估计没分😭，主要是一开始就去做第二题，第一题快结束才开始做。Chord#include using namespace std;typedef lon... |
 | 2026-11-28 | [AI 是如何操作电脑和浏览器的？](https://blog.dejavu.moe/posts/how-does-ai-operate-computers-and-browsers/) | 浅析 Computer Use 与 Browser Use 的实现原理，以及 AI Agent 搭配 CUA Driver + ego lite 的实践。 |
 | 2026-11-28 | [带头休个假](https://www.hecaitou.com/2026/11/someone-has-to-take-a-break-first.html) | 我打算给自己放个假。 过去这两三年，我的时间表比上班族还要满。从一大早起床一直到夜里 12 点，每个小时都有事情要做。每天更文这种事情，只是其中的一件而已。如此年复一年，周而复始。 所以我不大喜欢出门，因为这会破坏我一整天的节奏，回家之后还要抓紧时间补回进度。长期维持这样的状态，甚至让我进入了一种半… |
 | 2026-11-28 | [Flink Slots 与并行度关系梳理及生产扩容判断](https://199604.com/3769) | Flink Slots 与并行度关系梳理及生产扩容判断 记录时间：2026-11-28 环境：Flink 1. […] |
+| 2026-11-28 | [再看这篇2个月前的文章，感同身受： 未来](https://versun.me/blog/tweet-2126514472835858724) | Thorsten Ball Most predictions I see are still way too conservative. Here's mine 再看这篇2个月前的文章，感同身受： 未来的软件开发中，“写代码”本身将不再重要，理解业务、定义问题与构建软件才是核心竞争力 1. 开发流程… |
 | 2026-11-28 | [人们对 AI 的运用都快成假阳具插飞机杯了](https://mobius.blog/26309.html) | Humachine 里整理的是原本发布在 Telegram 频道的内容，积累到足够的时候，就可以分类整理成册。 […] |
 | 2026-11-28 | [你是在使用 AI，还是在向 AI 许愿？](https://www.tortorse.com/archives/using-ai-or-making-wishes/) | 当 AI 成为一盏许愿神灯 |
 | 2026-11-28 | [藏在《卧虎藏龙》里的宗师圆融境界](https://luweiqing.com/gossip/The-Master-s-Circle-of-Unity-Hidden-in-The-Tiger-Sleeps-and-Hides-the-Dragon.html) | 偶尔看到《卧虎藏龙》的cut，最深的感受是：这部电影披着武侠的皮，内核全在讲一个人如何处理自己、天地与他人的关系，也就是王家卫在《一代宗师》里借用的那句老话——“见自己、见天地、见众生”。很多人... |
@@ -250,25 +263,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-22 | [猫](https://fft.im/posts/20261122_%E7%8C%AB/) | 猫 邻居的猫在晒太阳 简州猫？ 花色像一句记错的台词 对不上名字 太阳把它晒暖了 我的手落下去 脊骨是一条石子路 肋骨则是路边的栅栏 肚子是海 随着呼吸 涨潮，退潮 它安逸地躺在地上 像一个不设防的国家 默许 如果我告诉你 风吹过林子 踮着脚 踏枝头而来 行至 枯树桩止步 如果我告诉你 风吹过林子… |
 | 2026-11-22 | [200澳元在Costco可以买到多少东西？](https://www.ozexplorers.com/%E7%BE%8A%E6%AF%9B%E6%94%BB%E7%95%A5/2026/11/22/what-200-aud-buys-at-costco.html) | 周六中午，我去了一趟Costco，计划先加油，顺便逛一圈超市。 最终，加油花了36.74刀，Costco购物花了200.66刀。 这篇文章，我来分享一下200澳元在Costco到底能买到多少东西，让大家直观感受一下澳元的购买力。 |
 | 2026-11-22 | [博客二三事](https://blog.sakoamc.com/posts/t26103/) | 写博客究竟改变了我什么？我想，它最大的意义在于赋予了流动的日常以“刻度”。 |
-| 2026-11-21 | [Carmageddon updated](https://macsourceports.com/game/carmageddon) | The build of Dethrace for Carmageddon has been updated to version v0.11.0 of the project |
-| 2026-11-21 | [homelab 从手机开始 从安卓开始](https://dsx2016.com/building-a-homelab-from-scratch-starting-with-android-on-your-phone/) | 从手机📱开始 从最开始编写python和nodejs脚本，到第三方项目部署比如宝塔面板，到docker com... homelab 从手机开始 从安卓开始 最先出现在 大师兄2016 。 |
-| 2026-11-21 | [AI 早报 2026-11-22：Lean 与 Mathlib 社区确认黎曼猜想的 Lean 形式化证明通过核验](https://www.jtxyh.com/daily/2026-11-22/) | 2026-11-22 AI 早报，共 13 条动态。Lean 与 Mathlib 社区 11 月 21 日发表联合声明，获 Lean FRO 和 Mathlib Initiative 背书。Together AI 11 月 21 日披露，2026 年 6 月至 7 月提交到公司无服务器推理服务的部分… |
-| 2026-11-21 | [“隐龙轩”论坛存档版上线：老帖子还在，但这次只能看，不能发了](https://yfzz.net/posts/bbs-archive/?utm_source=rss) | 借助AI的力量，把“隐龙轩”论坛重新上线了一个“存档版”，也就是只能查看帖子，但没有任何交互功能（登录、发帖、短消息等……）的版本。毕竟也有小几十万的帖子，是一万多用户贡献的内容，算是留个念想吧。 目前图片附件是可供浏览的，但其他压缩包等附件考虑服务器压力，没有提供下载。 访问地址：yfzz.net… |
-| 2026-11-21 | [格斗游戏](https://mobius.blog/26243.html) | 小王把手柄砸在小李脸上，破口大骂：“你这破格斗游戏，怎么都没有一键连招的功能？” 小李不服道：“格斗游戏不都是 […] |
-| 2026-11-21 | [周末流水账 1121](https://blog.solazy.me/20261121/) | 今天是出来住酒店的一天 |
-| 2026-11-21 | [生活碎碎念：我向镜花捞水月](https://blog.mfwt.top/index.php/archives/1756/) | 本站的老读者看到这个标题，应该能猜到笔者实际上想讲的是什么。没错，这是之前关于Cosplay的博文（当然还有他的续集）的又一篇续集。笔者习惯把他们称之为镜花水月系列，原因也是很显然的。当然，从本... |
-| 2026-11-21 | [有没有人做个今年的黑五汇总网站呀，主要是](https://versun.me/blog/tweet-2124119049236025802) | 有没有人做个今年的黑五汇总网站呀，主要是 AI 方面的，虽然说 AI 时代不要买年费，但架不住便宜啊！ |
-| 2026-11-21 | [Old School RuneScape updated](https://macsourceports.com/game/runescape) | The build of RuneLite for Old School RuneScape has been updated to version 2.8.1 of the project |
-| 2026-11-21 | [No One Lives Forever 2: A Spy in H.A.R.M.'s Way updated](https://macsourceports.com/game/nolf2) | The build of NOLF2 for Mac for No One Lives Forever 2: A Spy in H.A.R.M.'s Way has been updated to version 0.7 of the project |
-| 2026-11-21 | [睡前用手机给 Claude 派活：我用 T3 Code 连起了四台开发机](https://blog.douni.one/t3-code-remote-agent-workflow) | 两台服务器、一台 Mac mini 和一台 MacBook，怎么让 Claude Code 实现、Codex 验收？从 Remote SSH 和 tmux 到 T3 Code，记录跨设备交接和睡前用手机派活的一天。 |
-| 2026-11-21 | [图书的插画](https://kaix.in/2026/1121/) | 在读《看不见的森林》时，或许是我的见闻经历太少，从未踏足过那样的环境，森林边缘、房子般大小的岩石、尺寸相差巨大的石堆……我一时很难在脑海里构建出画面。 正值 World Labs 将 Atlas 正式面对公众开放 ，我就把书里对「坛城」的介绍简单改成了场景描述词，输入到 Atlas 模型中，让它输出… |
-| 2026-11-21 | [面向 Agent 的 AML 记忆挑战赛](https://versun.me/blog/tweet-2124026308544122963) | Agent Memory Leaderboard 🏆 AML Cycle 2 results are live! 💥 • 1M+ cross-platform impressions • 10M+ cumulative website clicks • 402 task submissions •… |
-| 2026-11-21 | [Plants vs. Zombies updated](https://macsourceports.com/game/pvz) | The build of PvZ Portable for Plants vs. Zombies has been updated to version 0.3.0 of the project |
-| 2026-11-21 | [在两条街之外](https://www.hecaitou.com/2026/11/beyond-the-two-streets.html) | 看到导演大卫·林奇的一段话： 「 如果你用手机，或者用电脑播放一部电影，那就是再过一万亿年，你也体验不到这部电影。 你会以为自己看过电影了，可你受骗了。 那会是一种很微弱的……你本来有机会走进另一个世界，去感受它，但你现在感受到的，只是那种体验衰弱了、腐烂透了的样子。 」 可惜桀骜的网友对这段语重心… |
-| 2026-11-21 | [想卖我5980的FB广告投流课，你还未必投得过我](https://yuqiqin.me/lets-see-who-is-real-evil-genius/) | [!NOTE] Info 全文共计9170字，预计阅读时长23min，记录的是我2026.10-2026.11的经历 想卖我5980的FB广告投流课，你还未必投得过我 背景 书接上回 创业开公司1年，收入为0 ，我和弟弟一起创业做炒菜机器人外贸，缘起要帮家道中落的自家服装厂开拓新领域——做服装外贸，… |
-| 2026-11-21 | [通灵卡片Psychic Paper](https://yuqiqin.me/) | 通灵卡片Psychic Paper 简介 欢迎来到我的 数字花园 ，这里是我分享工作、学习和生活的个人博客。 我给它取名为通灵卡片（ Psychic Paper ），这是来自英国国宝级科幻电视剧《神秘博士》中的一个小道具，它本身是一张空白的卡片，但是看着它的人会在卡片上看到使用者想让他们看到的内容。… |
-| 2026-11-21 | [2010，瓢虫工作室](https://www.tortorse.com/archives/ladybird-studio-2010/) | 2010，瓢虫工作室 |
-| 2026-11-21 | [2026年第47周](https://blog.sakoamc.com/posts/2647/) | 题记：二零二六年第四十七周，下周出差一周，应该是看银杏的好时候。 |
 
 ## Vibe Coding
 
