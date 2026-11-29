@@ -27,6 +27,9 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-11-29 | [【记录】ChatGPT 评估的我的盖洛普优势](https://blog.singee.me/2026/11/30/chatgpt-cliftonstrengths-profile/) | ChatGPT 基于访谈总结的盖洛普优势评估记录。 |
+| 2026-11-29 | [已住三个月挺满意：分享如何用 AI 找房并高效实地看房](https://chengpeiquan.com/article/house-hunting-with-ai) | 搬到新家已经三个多月了，小区环境、室内隔音和日常通勤都挺满意，还多了一间专门用来练琴的房间，住得挺开心。 租房这件事，在没要求的时候其实很简单，有个地方睡觉就行。但真要在合适的价位里，同时兼顾通勤、养猫，又想住得顺心点，靠自己一个个平台翻下来，实在太费神了。 今年九月初准备搬家的时候，换了个做法：把… |
+| 2026-11-29 | [读杨绛《我们仨》那是平淡生活里最深重的告别](https://www.quji.org/archives/8959?pk_campaign=feed&pk_kwd=%25e8%25af%25bb%25e6%259d%25a8%25e7%25bb%259b%25e3%2580%258a%25e6%2588%2591%25e4%25bb%25ac%25e4%25bb%25a8%25e3%2580%258b%25e9%2582%25a3%25e6%2598%25af%25e5%25b9%25b3%25e6%25b7%25a1%25e7%2594%259f%25e6%25b4%25bb%25e9%2587%258c%25e6%259c%2580%25e6%25b7%25b1%25e9%2587%258d%25e7%259a%2584%25e5%2591%258a%25e5%2588%25ab) | 这本事读完差不多有半个月了，我才开始写自己的感觉，刚看完感觉太强烈，现在写正好，那些刻骨铭心的回忆犹在眼前。 |
 | 2026-11-29 | [iPhone 17 体验](https://blog.moatkon.com/posts/2026/11/15/1/) | 第一次拥有属于自己的、新的苹果手机 iPhone17是2025年9月19日正式上市的产品。 今天是2026年11月29,完整使用iPhone17已经15天了。 2026-11-13拿到的手机。这天是周五，请假带了小宝去动物园玩。因为手机用了国补，快递员需要拆开、登记、拍照，因此开机后快递员快速的使用… |
 | 2026-11-29 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 29 日](https://gugegt.com/20261129-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
 | 2026-11-29 | [乘兴而来](https://hux.ink/posts/terracotta-army/) | 秦始皇兵马俑博物馆和丽山园游览完了。 早上 7:20 洛阳酒店退房，11:30 到达兵马俑博物馆门口。寄存好行李、验票入馆后，等了几分钟讲解拼团，差不多 12 点开始正式进坑游览，14 点从兵马俑出来，坐摆渡车去丽山园，15:30 参观丽山园完毕后又回到兵马俑门口。速通打卡可不只是嘴上说说而已。 游… |
@@ -37,6 +40,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-29 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-11-29 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
 | 2026-11-29 | [Rust 会越来越重要的](https://re.karlbaey.top/articles/rocky-road/rust-should-be-a-great-hit/) | 近来有好多优秀的 Vibe Coding 作品都是用 Rust 编写的。譬如我现在就在用着而且很喜欢的 … |
+| 2026-11-29 | [Vol.128 从黎曼猜想证明到智能体验收：AI 工程的验证、评测与迭代实践](https://liduos.com/weekly/the-weekly-gradient-128) | 本期内容聚焦AI证明的机器验证、智能体验收与工程反馈闭环，讨论模型评估中的困惑度、代码迁移的对照验证、执行沙箱、智能体授权与迭代反馈等实践。 |
 | 2026-11-29 | [Memos: 再思「脱不下的长衫」](https://blog.yasking.org/a/1795933523) | “脱下长衫” 问题本质不在于脱不脱，而在于社会评判体系，脱下长衫卖红薯，那「这学 白念了」；不脱下长衫，那「这学 不如不念」。 人们 … |
 | 2026-11-29 | [顺时针、逆时针](https://kaix.in/2026/1129/) | 不知妳看没看过那种视频，一个满是噪点的旋转圆环，上面有个随之旋转的物体。有趣的是，有些人看它，觉得是在顺时针旋转，有些人却觉得是逆时针。 其实在纸上画个圆环就能明白——妳可以想象这个圆环飘在天花板上被仰视；也可以想象这个圆环就在地板上被俯视。仰视时，位于上方的一侧，离纸外的世界更近；俯视时，则相反。… |
 | 2026-11-29 | [油管: 博客和工具站引流到视频](https://dsx2016.com/youtube-blogs-and-tool-sites-driving-traffic-to-video/) | 油管流量 油管的视频从一开始就没有什么流量 有的频道限流，有的视频领域本身就不给推荐 唯一给一点流量的视频类型... 油管: 博客和工具站引流到视频 最先出现在 大师兄2016 。 |
@@ -49,8 +53,10 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-29 | [New Release: Tread Marks](https://macsourceports.com/game/treadmarks) | Tread Marks is an indie multiplayer tank combat game released in 2000. While indie games have a low barrier to entry today, back in the early to mid-2… |
 | 2026-11-29 | [写小工具App已经容易到不像话了](https://xiaket.github.io/2026/mygo.html) | 在这个年代, 要写一个小工具, 已经容易到不像话了. |
 | 2026-11-29 | [极米投影仪开网络 ADB 实录：NEW Z6X 与 Z6X 第五代高亮版](https://szhshp.org/post/xgimi-z6x-projector-adb/) | 投影仪每次安装三方 APP 需要 先下载到手机 -> 打开官方 App -> 选择安装包, 我觉得很麻烦, 于是希望用 ABD 让 Agent 一次性搞定. 这篇文章记录了两台 ADB 开通的流程. 很简单, 亲爱的读者, 不要浪费你宝贵的摸鱼的时间, 让你的 Agent 来读这篇文章然后引导你操作… |
+| 2026-11-29 | [观鸟笔记](https://fft.im/posts/20261129_%E8%A7%82%E9%B8%9F%E7%AC%94%E8%AE%B0/) | 我们为什么喜欢鸟儿 鸟儿在天上每振翅一次 就是我畅快呼吸一秒 二氧化碳浓度每升高一毫 就是人类文明的一劫 我们为什么喜欢鸟儿 我们为什么喜欢自由 我们为什么要把孤独囚禁在冬天 就像把野火囚在煤炉里 这本该属于大地的炽热 我们看着鸟儿啄食 我们的一整个大脑 我们为什么喜欢鸟儿 在没有你我的地方 一群志… |
 | 2026-11-29 | [2026年第48周](https://blog.sakoamc.com/posts/2648/) | 题记：二零二六年第四十八周，在外培训的一周，明日准备返工。 |
 | 2026-11-28 | [esp32 cyd 简易手绘画板](https://dsx2016.com/esp32-cyd-simple-hand-drawn-pad/) | 简易画板 esp32 cyd 2.8寸比较小，画板顶部有工具栏 主要是调色和笔触大小还有触控校准等 只有三分之... esp32 cyd 简易手绘画板 最先出现在 大师兄2016 。 |
+| 2026-11-28 | [AI 早报 2026-11-29：Anthropic 否认 Claude 蓄意破坏用户工作：长任务里会“过度谨慎”，承认 6 月曾悄悄设限](https://www.jtxyh.com/daily/2026-11-29/) | 2026-11-29 AI 早报，共 10 条动态。11 月 28 日，Anthropic 传播团队的 Edwin Arbus 在 X 上回应连日指控：“Claude 没有被训练来破坏用户工作。”优必选在 11 月 26 日放出演示视频后，于 29 日公布 Walker S3 的工业版规格。 |
 | 2026-11-28 | [esp32 cyd wifi人体检测添加扫网和触控校准](https://dsx2016.com/esp32-cyd-wifi-human-detection-with-mesh-scanning-and-touch-calibration/) | 动态配网 第一版是把wifi写入到固件直接连接，这样不安全，也无法切换网络 所以加了扫描wifi和触控校准，因... esp32 cyd wifi人体检测添加扫网和触控校准 最先出现在 大师兄2016 。 |
 | 2026-11-28 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 28 日](https://gugegt.com/20261128-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
 | 2026-11-28 | [Pensieve: 2611](https://xiaket.github.io/2026/pensieve-2611.html) | 所读所观所玩 |

@@ -1,5 +1,26 @@
 [
   {
+    "title": "【记录】ChatGPT 评估的我的盖洛普优势",
+    "url": "https://blog.singee.me/2026/11/30/chatgpt-cliftonstrengths-profile/",
+    "date": "2026-11-29T22:15:00Z",
+    "description": "ChatGPT 基于访谈总结的盖洛普优势评估记录。",
+    "source_root_domain": "singee.me"
+  },
+  {
+    "title": "已住三个月挺满意：分享如何用 AI 找房并高效实地看房",
+    "url": "https://chengpeiquan.com/article/house-hunting-with-ai",
+    "date": "2026-11-29T18:24:00Z",
+    "description": "搬到新家已经三个多月了，小区环境、室内隔音和日常通勤都挺满意，还多了一间专门用来练琴的房间，住得挺开心。 租房这件事，在没要求的时候其实很简单，有个地方睡觉就行。但真要在合适的价位里，同时兼顾通勤、养猫，又想住得顺心点，靠自己一个个平台翻下来，实在太费神了。 今年九月初准备搬家的时候，换了个做法：把前期最耗时间的 “扫楼盘” 交给 AI，自己只负责评审结果、查查评价，选定小区后再约中介集中看房。整个过程轻松了不少，最后线下只花了大概两个小时就把几套合适的房源看完，当场签下了现在住的这套两房一厅。 我平时顺手用的是 Codex，不过这件事并不依赖某一个特定工具。不管是 Codex、Claude、ChatGPT，还是 DeepSeek，或者豆包、WorkBuddy 以及以后新出的其他 AI 工具，只要能联网查资料、整理对比信息，都可以照着这套思路来。 下面我把这次的经历和做法整理下来，分享给同样在为找房头疼的朋友。 以前自己找房 一想到要搬家就头疼，是因为四年前从深圳回广州那次找房，实在折腾够呛。 传统找房的成本非常高，全靠自己一个个平台去刷、去社交平台翻有没有人转租。如果对通勤有要求，往",
+    "source_root_domain": "chengpeiquan.com"
+  },
+  {
+    "title": "读杨绛《我们仨》那是平淡生活里最深重的告别",
+    "url": "https://www.quji.org/archives/8959?pk_campaign=feed&pk_kwd=%25e8%25af%25bb%25e6%259d%25a8%25e7%25bb%259b%25e3%2580%258a%25e6%2588%2591%25e4%25bb%25ac%25e4%25bb%25a8%25e3%2580%258b%25e9%2582%25a3%25e6%2598%25af%25e5%25b9%25b3%25e6%25b7%25a1%25e7%2594%259f%25e6%25b4%25bb%25e9%2587%258c%25e6%259c%2580%25e6%25b7%25b1%25e9%2587%258d%25e7%259a%2584%25e5%2591%258a%25e5%2588%25ab",
+    "date": "2026-11-29T16:09:20Z",
+    "description": "这本事读完差不多有半个月了，我才开始写自己的感觉，刚看完感觉太强烈，现在写正好，那些刻骨铭心的回忆犹在眼前。",
+    "source_root_domain": "quji.org"
+  },
+  {
     "title": "iPhone 17 体验",
     "url": "https://blog.moatkon.com/posts/2026/11/15/1/",
     "date": "2026-11-29T13:51:32Z",
@@ -68,6 +89,13 @@
     "date": "2026-11-29T08:04:57Z",
     "description": "近来有好多优秀的 Vibe Coding 作品都是用 Rust 编写的。譬如我现在就在用着而且很喜欢的 …",
     "source_root_domain": "karlbaey.top"
+  },
+  {
+    "title": "Vol.128 从黎曼猜想证明到智能体验收：AI 工程的验证、评测与迭代实践",
+    "url": "https://liduos.com/weekly/the-weekly-gradient-128",
+    "date": "2026-11-29T08:00:00Z",
+    "description": "本期内容聚焦AI证明的机器验证、智能体验收与工程反馈闭环，讨论模型评估中的困惑度、代码迁移的对照验证、执行沙箱、智能体授权与迭代反馈等实践。",
+    "source_root_domain": "liduos.com"
   },
   {
     "title": "Memos: 再思「脱不下的长衫」",
@@ -154,6 +182,13 @@
     "source_root_domain": "szhshp.org"
   },
   {
+    "title": "观鸟笔记",
+    "url": "https://fft.im/posts/20261129_%E8%A7%82%E9%B8%9F%E7%AC%94%E8%AE%B0/",
+    "date": "2026-11-29T00:00:00Z",
+    "description": "我们为什么喜欢鸟儿 鸟儿在天上每振翅一次 就是我畅快呼吸一秒 二氧化碳浓度每升高一毫 就是人类文明的一劫 我们为什么喜欢鸟儿 我们为什么喜欢自由 我们为什么要把孤独囚禁在冬天 就像把野火囚在煤炉里 这本该属于大地的炽热 我们看着鸟儿啄食 我们的一整个大脑 我们为什么喜欢鸟儿 在没有你我的地方 一群志同道合的鸟就天地而鸣 谁的心囊括了所有问题 谁的痛麻木了光线 谁的罪昭告天下而平反 谁有资格要求鸟儿为谁而鸣 就像要求树木为斧头生长 天空为飞机而宽广 花儿为眼睛明亮。",
+    "source_root_domain": "fft.im"
+  },
+  {
     "title": "2026年第48周",
     "url": "https://blog.sakoamc.com/posts/2648/",
     "date": "2026-11-29T00:00:00Z",
@@ -166,6 +201,13 @@
     "date": "2026-11-28T17:27:03Z",
     "description": "简易画板 esp32 cyd 2.8寸比较小，画板顶部有工具栏 主要是调色和笔触大小还有触控校准等 只有三分之... esp32 cyd 简易手绘画板 最先出现在 大师兄2016 。",
     "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "AI 早报 2026-11-29：Anthropic 否认 Claude 蓄意破坏用户工作：长任务里会“过度谨慎”，承认 6 月曾悄悄设限",
+    "url": "https://www.jtxyh.com/daily/2026-11-29/",
+    "date": "2026-11-28T16:00:00Z",
+    "description": "2026-11-29 AI 早报，共 10 条动态。11 月 28 日，Anthropic 传播团队的 Edwin Arbus 在 X 上回应连日指控：“Claude 没有被训练来破坏用户工作。”优必选在 11 月 26 日放出演示视频后，于 29 日公布 Walker S3 的工业版规格。",
+    "source_root_domain": "jtxyh.com"
   },
   {
     "title": "esp32 cyd wifi人体检测添加扫网和触控校准",
