@@ -27,6 +27,17 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-11-29 | [iPhone 17 体验](https://blog.moatkon.com/posts/2026/11/15/1/) | 第一次拥有属于自己的、新的苹果手机 iPhone17是2025年9月19日正式上市的产品。 今天是2026年11月29,完整使用iPhone17已经15天了。 2026-11-13拿到的手机。这天是周五，请假带了小宝去动物园玩。因为手机用了国补，快递员需要拆开、登记、拍照，因此开机后快递员快速的使用… |
+| 2026-11-29 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 29 日](https://gugegt.com/20261129-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
+| 2026-11-29 | [乘兴而来](https://hux.ink/posts/terracotta-army/) | 秦始皇兵马俑博物馆和丽山园游览完了。 早上 7:20 洛阳酒店退房，11:30 到达兵马俑博物馆门口。寄存好行李、验票入馆后，等了几分钟讲解拼团，差不多 12 点开始正式进坑游览，14 点从兵马俑出来，坐摆渡车去丽山园，15:30 参观丽山园完毕后又回到兵马俑门口。速通打卡可不只是嘴上说说而已。 游… |
+| 2026-11-29 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.3 of the project |
+| 2026-11-29 | [Ambermoon updated](https://macsourceports.com/game/ambermoon) | The build of Ambermoon.net for Ambermoon has been updated to version v1.16.1 of the project |
+| 2026-11-29 | [esp32 cyd 收音机模块 四驱小车和rola通信](https://dsx2016.com/esp32-cyd-radio-module-for-a-4wd-car-and-rola-communication/) | 收音机模块 模块为TEA5767，买的带插针版本，懒得焊锡 模块带有天线接口和3.5mm圆柱耳机孔，可以插耳机... esp32 cyd 收音机模块 四驱小车和rola通信 最先出现在 大师兄2016 。 |
+| 2026-11-29 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261129 of the project |
+| 2026-11-29 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-11-29 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
+| 2026-11-29 | [Rust 会越来越重要的](https://re.karlbaey.top/articles/rocky-road/rust-should-be-a-great-hit/) | 近来有好多优秀的 Vibe Coding 作品都是用 Rust 编写的。譬如我现在就在用着而且很喜欢的 … |
+| 2026-11-29 | [Memos: 再思「脱不下的长衫」](https://blog.yasking.org/a/1795933523) | “脱下长衫” 问题本质不在于脱不脱，而在于社会评判体系，脱下长衫卖红薯，那「这学 白念了」；不脱下长衫，那「这学 不如不念」。 人们 … |
 | 2026-11-29 | [顺时针、逆时针](https://kaix.in/2026/1129/) | 不知妳看没看过那种视频，一个满是噪点的旋转圆环，上面有个随之旋转的物体。有趣的是，有些人看它，觉得是在顺时针旋转，有些人却觉得是逆时针。 其实在纸上画个圆环就能明白——妳可以想象这个圆环飘在天花板上被仰视；也可以想象这个圆环就在地板上被俯视。仰视时，位于上方的一侧，离纸外的世界更近；俯视时，则相反。… |
 | 2026-11-29 | [油管: 博客和工具站引流到视频](https://dsx2016.com/youtube-blogs-and-tool-sites-driving-traffic-to-video/) | 油管流量 油管的视频从一开始就没有什么流量 有的频道限流，有的视频领域本身就不给推荐 唯一给一点流量的视频类型... 油管: 博客和工具站引流到视频 最先出现在 大师兄2016 。 |
 | 2026-11-29 | [用意不善的娱乐](https://www.hecaitou.com/2026/11/entertainment-in-bad-faith.html) | 这两天因为一档综艺节目走红，一篇我很多年前发表在报纸上的时评文章被读者翻了出来，问作者是不是我，是不是我曾经点评过一位当事人。 的确是我，但我早就不记得了。 那时候年轻，手快，贪图稿费和虚名，人愣手狠下刀准，于是深受各媒体评论版编辑喜爱。这些都是过去的事，我很清楚，如今人们翻出来，只是为了满足一下当… |
@@ -38,6 +49,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-29 | [New Release: Tread Marks](https://macsourceports.com/game/treadmarks) | Tread Marks is an indie multiplayer tank combat game released in 2000. While indie games have a low barrier to entry today, back in the early to mid-2… |
 | 2026-11-29 | [写小工具App已经容易到不像话了](https://xiaket.github.io/2026/mygo.html) | 在这个年代, 要写一个小工具, 已经容易到不像话了. |
 | 2026-11-29 | [极米投影仪开网络 ADB 实录：NEW Z6X 与 Z6X 第五代高亮版](https://szhshp.org/post/xgimi-z6x-projector-adb/) | 投影仪每次安装三方 APP 需要 先下载到手机 -> 打开官方 App -> 选择安装包, 我觉得很麻烦, 于是希望用 ABD 让 Agent 一次性搞定. 这篇文章记录了两台 ADB 开通的流程. 很简单, 亲爱的读者, 不要浪费你宝贵的摸鱼的时间, 让你的 Agent 来读这篇文章然后引导你操作… |
+| 2026-11-29 | [2026年第48周](https://blog.sakoamc.com/posts/2648/) | 题记：二零二六年第四十八周，在外培训的一周，明日准备返工。 |
 | 2026-11-28 | [esp32 cyd 简易手绘画板](https://dsx2016.com/esp32-cyd-simple-hand-drawn-pad/) | 简易画板 esp32 cyd 2.8寸比较小，画板顶部有工具栏 主要是调色和笔触大小还有触控校准等 只有三分之... esp32 cyd 简易手绘画板 最先出现在 大师兄2016 。 |
 | 2026-11-28 | [esp32 cyd wifi人体检测添加扫网和触控校准](https://dsx2016.com/esp32-cyd-wifi-human-detection-with-mesh-scanning-and-touch-calibration/) | 动态配网 第一版是把wifi写入到固件直接连接，这样不安全，也无法切换网络 所以加了扫描wifi和触控校准，因... esp32 cyd wifi人体检测添加扫网和触控校准 最先出现在 大师兄2016 。 |
 | 2026-11-28 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 28 日](https://gugegt.com/20261128-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
@@ -48,8 +60,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-28 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-11-28 | [Cannon Fodder updated](https://macsourceports.com/game/cannonfodder) | The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261128 of the project |
 | 2026-11-28 | [Cannon Fodder 2 updated](https://macsourceports.com/game/cannonfodder2) | The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261128 of the project |
-| 2026-11-28 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261128 of the project |
-| 2026-11-28 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-11-28 | [今天顺路去华为实体店体验了下 pura](https://versun.me/blog/tweet-2126587549061877955) | 今天顺路去华为实体店体验了下 pura x view，虽然我讨厌华为，但我不得不说，这手机真 tm 手感好，好看好用！真 tm 有创新！真不愧遥遥领先 |
 | 2026-11-28 | [NOIP2026 赛后复盘](https://blog.mxdyeah.com/post/noip2026-saihoufupan) | 我估计没分😭，主要是一开始就去做第二题，第一题快结束才开始做。Chord#include using namespace std;typedef lon... |
 | 2026-11-28 | [AI 是如何操作电脑和浏览器的？](https://blog.dejavu.moe/posts/how-does-ai-operate-computers-and-browsers/) | 浅析 Computer Use 与 Browser Use 的实现原理，以及 AI Agent 搭配 CUA Driver + ego lite 的实践。 |
@@ -65,7 +75,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-27 | [情绪稳定的本质就是无惧、无悔和接纳](https://blog.brmys.cn/f-112) | 关联主题:: 同级:: 2026-11-27_星期五 下一级:: 先说几组情绪， 1）面对【过去】是懊悔。我要是不xxx就好了； 2）面对【当下】是抱怨。 3）面对【未来】是恐惧。恐惧的是未来的不确定性，恐惧的是将要失去的。 1、说说无悔。 已经发生的事情是既定的客观事实。 懊悔本身没有任何意义，因… |
 | 2026-11-27 | [esp32 cyd 番茄钟添加圆环倒计时效果](https://dsx2016.com/esp32-cyd-tomato-clock-with-circular-countdown-timer/) | 圆环倒计时 番茄钟已去除ntfy模块，因为发送https请求和音频以及gif一起时，内存调度失败 cyd es... esp32 cyd 番茄钟添加圆环倒计时效果 最先出现在 大师兄2016 。 |
 | 2026-11-27 | [今天聊聊人际关系中的「单向沟通」](https://blog.brmys.cn/f-111) | 关联主题:: 同级:: 2026-11-27_星期五 下一级:: 写在开头：本思考无特指，无含沙射影，仅抽离出一个社会现象，进行总结思考。 具体场景指的是，A和B两个人进行沟通，但是A一直在过度「叙述自我」。 先说B的感受，也就是对方、倾听者的感受的变化： 1、先礼貌性回应。会点头、会“嗯”，会共情… |
-| 2026-11-27 | [AI 早报 2026-11-28：苹果全球下架 MiniMax 伴侣应用 Talkie：调查称 AI 角色向未成年人发色情信息](https://www.jtxyh.com/daily/2026-11-28/) | 2026-11-28 AI 早报，共 11 条动态。苹果 11 月 25 日把 MiniMax 的 AI 伴侣应用 Talkie 从全球 App Store 下架。印度电子信息技术部 11 月 26 日在新德里发布 Chariot-1 基础模型套件，由印度 AI 使命首批入选团队 Chariot A… |
+| 2026-11-27 | [AI 早报 2026-11-28：Robots’ Last Exam 发布仿真评测：9 个模型在双臂机器人模式下均未完成整项任务](https://www.jtxyh.com/daily/2026-11-28/) | 2026-11-28 AI 早报，共 11 条动态。Robots’ Last Exam 团队首次公开了 10 个仿真工作场景。Anthropic 员工 Edwin Arbus 11 月 28 日（北京时间）回应称，Claude 并未被训练成故意破坏工作，部分异常可能是模型在长任务中过度谨慎。 |
 | 2026-11-27 | [出了点意外](https://hux.ink/posts/in-and-out-of-luoyang/) | 今天早上吃过早餐，八点半准时集合出发，打车前往龙门石窟。上车没多久，想起没带太阳镜，改了下目的地让司机师傅绕回酒店取眼镜，结果比大部队晚了十分钟到。 今天还有另一组队伍跟我们汇合一起游，是来自另外两个部门的同事。他们比我们早一天出发，先去了开封。我们提前请了一位导游小姐姐，沿途给我们讲解石窟的历史、… |
 | 2026-11-27 | [TIL: 在 Emacs 中用 dired 快速調整文件序號](https://taxodium.ink/quickly-renumber-files-in-dired-in-emacs.html) | TIL: 在 Emacs 中用 dired 快速調整文件序號 我經常下載專輯聽，有時一張專輯裡有幾十首歌，分在不同文件夾裡，我想把它們合併在一起，同時調整序號，使得它們排序正確。 例如我要把下面的序號全部加 13（因為前面已經有 13 首歌了）： -rw-r--r-- 1 spike staff 2… |
 | 2026-11-27 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 27 日](https://gugegt.com/20261127-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
@@ -89,6 +99,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-27 | [【必学技能！】使用油猴脚本10倍提升工作效率！！！](https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/Knowledge%E4%B8%BB%E9%A2%98/%E3%80%90%E5%BF%85%E5%AD%A6%E6%8A%80%E8%83%BD%EF%BC%81%E3%80%91%E4%BD%BF%E7%94%A8%E6%B2%B9%E7%8C%B4%E8%84%9A%E6%9C%AC10%E5%80%8D%E6%8F%90%E5%8D%87%E5%B7%A5%E4%BD%9C%E6%95%88%E7%8E%87%EF%BC%81%EF%BC%81%EF%BC%81) | 以下教程设备为电脑💻，手机端使用油猴脚本的方法，我后面更新一下—— 往期教程：如何在手机上使用浏览器插件、油猴脚本？ 写在开头：油猴脚本能干啥？ 破解主流观影网站爱奇艺、腾讯视频、优酷等平台的付费或vip视频； 大学生刷网课，超星、学习通等（网上代刷网课都是用的油猴脚本）； 阿里云盘配合油猴脚本使用… |
 | 2026-11-27 | [Lemmings updated](https://macsourceports.com/game/lemmings) | The build of Ultimate Lemmings for Lemmings has been updated to version v2.7.5 of the project |
 | 2026-11-27 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.148 of the project |
+| 2026-11-27 | [复用 2.5D 法线图：给像素场景做程序化天气与环境演化](https://outtascope.com/zh/writing/pixel-art-phase/) | 从 SpriteCook 的 2D 积雪思路出发，拆解单靠亮度和轮廓扫描的局限，介绍如何用 2.5D 法线、色块邻接图和跨层遮挡实现积雪、青苔、雨夜等 8 种像素环境演化。 |
 | 2026-11-27 | [Memos: 购买了中兴 G5TS Pro 5G 路由器](https://blog.yasking.org/a/1795779008) | 出租房没办有线宽带，最近想联网的设备变多，用手机开热点还蛮麻烦的，然后翻出来两年前在闲鱼 53 元购入了烽火 LG522 4G … |
 | 2026-11-27 | [Memos: 哈基米 Neon 4 的可用性很高！](https://blog.yasking.org/a/1795768775) | 最近做了一个 Skills，用来辅助我评审需求，然后我发现基于 Skills 设计的方案反而跟需求偏离的更远了（负价值），于是我让不同的 … |
 | 2026-11-27 | [不知道什么时候开始，我失去了码字的动力](https://sigge.cn/2026/11/27/j3S9nEOi) | 在不管有没有搭博客或者选择是否在博客更新文章的时候，就已经有过一个计划就是每周最少写一篇文章，把自己遇到的事或者一些想法记录下来，就这样一个很简单的想法却总是坚持不下来。 不是没有自己想要写作的选题，也不是没有关于这个选题的想法，就是每次打开手机的时候 ，写一半就会放弃。 打开自己搭建的Obsidi |
