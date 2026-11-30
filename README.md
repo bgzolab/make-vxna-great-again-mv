@@ -27,19 +27,32 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-11-30 | [New Release: Ares](https://macsourceports.com/game/ares) | Ares is a space strategy game where you play as a spaceship commander. After discovering Earth was conquered by the Cantharan Order during your voyage… |
+| 2026-11-30 | [关于买衣服这件小事](https://yovey.me/some-thoughts-regarding-buy-clothing/) | 11月太忙，没什么记录的，不想断更，简单聊下买衣服好了。 自诩服装制造从业者，半桶水，关于买衣服还是有点经验可 … Continue reading "关于买衣服这件小事" |
+| 2026-11-30 | [最近使用AI的经历和感受](https://mabbs.github.io/2026/12/01/ai.html) | 轻松做出无法想象的事情，就是AI现在做的事！ |
+| 2026-11-30 | [R#130 bot](https://blog.sakanano.moe/journals/random_130) | 2026.11.24 ~ 2026.11.30 |
+| 2026-11-30 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 30 日](https://gugegt.com/20261130-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
+| 2026-11-30 | [克莱因壶](https://www.geedea.pro/library/2026/klein/) | 还不错的悬疑科幻小说，整体而言是部能读得下去的作品，题材在当年可能很新，但如果忽视这些有趣的点子、设定（现在的读者也不会觉得这些新奇了），本书剩下的部分并不出彩。好在作者的文字能力不错，知道如何制造悬念和张力让读者愿意读下去。 我只给了 2.5 分的原因主要是本书作为科幻不够硬，作为悬疑也不够硬。… |
+| 2026-11-30 | [从 DNA 到 AI：存在、变与不变，以及成为选择的死亡](https://blog.7caifei.com/2026/11/649300a82335.html) | 从十一年间零散的哲学与 AI 思考出发，串联 DNA 与延续、个体存在的困惑、AI 时代的变与不变、永生后成为选择的死亡，以及虚拟世界的猜想。 |
+| 2026-11-30 | [esp32 cyd tea5767收音机模块 fm调频](https://dsx2016.com/esp32-cyd-tea5767-fm-radio-module/) | tea5767 收音机模块，无需网络也可以收听电台 有两个孔，一个插电线，一个耳机或者喇叭，有四个针脚 一个电... esp32 cyd tea5767收音机模块 fm调频 最先出现在 大师兄2016 。 |
+| 2026-11-30 | [软件工厂](https://blog.lyric.im/p/software-factory) | 为了把我从电脑前面释放出来，最近做了这个 软件工工厂 。 我主导的大部分项目都开始使用它来维护，比如 Morph 和 inua 。 大部分时间他们都在进行无人值守开发。 自动化是最好的工作流。 把这个链接发给你的 agent 让它安装就行： https://github.com/lyricat/ag… |
+| 2026-11-30 | [用波段点分清趋势与震荡：Tim Fairweather 的逐根 K 线刻意练习](https://blog.forecho.com/price-action-swing-points-trend-vs-trading-range.html) | 引言 复盘看静态图的时候，趋势总是清楚得不行：这里是一段多头突破，那里是一条标准通道。可真到了实盘，K 线一根接一根往右跳的时候，脑子很容易犯迷糊——眼前这波回调到底是顺势上车的买点，还是趋势已经走坏、正在切入震荡区间？ 最近翻到了 Tim Fairweather 写的 Trade Like a S… |
 | 2026-11-30 | [20261130的胡言乱语](https://www.bboy.app/2026/11/30/20261130%E7%9A%84%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD/) | 简介 欢迎关注我的频道，不时发送垃圾消息 https://t.me/bboyapp 或者关注我的 twitter https://twitter.com/bboysoulcn |
 | 2026-11-30 | [Random Thoughts - 20261130](https://www.bboy.app/2026/11/30/random-thoughts-20261130/) | Introduction Welcome to follow my channel, where I occasionally share random messages https://t.me/bboyapp Or follow me on Twitter https://twitter.com… |
+| 2026-11-30 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261130 of the project |
+| 2026-11-30 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
+| 2026-11-30 | [博客加速实践：让内容点开即现](https://liudon.com/posts/hugo-blog-prefetch-practice/) | 记录如何通过 Speculation Rules 与可视区域分块预取让内容点开即现，避免抢占首屏带宽，并排查解决国内 CDN 预取 503 问题。 |
+| 2026-11-30 | [Blood II: The Chosen updated](https://macsourceports.com/game/blood2) | The build of OpenBlood2 for Blood II: The Chosen has been updated to version v0.7.0 of the project |
 | 2026-11-30 | [esp32 esphome 3d打印外壳 homeassistant](https://dsx2016.com/esp32-esphome-3d-printed-enclosure-for-home-assistant/) | 3d打印 cyd有开源外壳，esp32cam有商品外壳，很多传感器只要套上一个外壳，就可以很好的使用 尤其是非... esp32 esphome 3d打印外壳 homeassistant 最先出现在 大师兄2016 。 |
 | 2026-11-30 | [esp32 esphome scd41二氧化碳检测 homeassistant](https://dsx2016.com/esp32-esphome-scd41-co2-sensor-with-home-assistant/) | 二氧化碳检测 之前一直用的sgp30，ai说它检测的二氧化碳是假的 要用scd41系列，才是真的二氧化碳检测，... esp32 esphome scd41二氧化碳检测 homeassistant 最先出现在 大师兄2016 。 |
 | 2026-11-30 | [考验人性](https://www.hecaitou.com/2026/11/testing-human-nature.html) | 国外有一类很火爆的视频，就是在街上故意遗失钱包、手机、现金，边上埋伏一个摄影师暗中拍摄，看路人是不是会据为己有，然后「失主」逼上前去和路人交涉。 我很不喜欢，因为这是在考验人性，满足观众的窥视欲。这样一来，路人、拍摄者以及观众全都输了，因为没有任何一方的嘴脸是好看的。 有朋友家失窃，最后查出是家里的… |
 | 2026-11-30 | [esp32 hlk 60g毫米波雷达人体检测呼吸检测 homeassistant](https://dsx2016.com/esp32-hlk-60g-millimeter-wave-radar-human-detection-and-respiration-monitoring-for-home-assistant/) | 睡眠检测 目前的使用场景是预期睡着之后自动关灯 60g毫米波雷达目前可以检测心率，呼吸，人体静止和移动 而且是... esp32 hlk 60g毫米波雷达人体检测呼吸检测 homeassistant 最先出现在 大师兄2016 。 |
-| 2026-11-30 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of OpenDUNE for Dune II has been updated to the latest code of the project |
-| 2026-11-30 | [New Release: Blood II: The Chosen](https://macsourceports.com/game/blood2) | Blood II is an interesting one. The previous entry was done on the Build engine, this sequel was done with LithTech. The original was set in 1928 and… |
-| 2026-11-30 | [大脑充血 Vol.103](https://www.geedea.pro/weekly/103/) | 照例来说十一月正刊应该在十二月的第一个周一发布，但是这个周一已经是十一月的最后一天了，而我已经把月刊写好了，所以就这么发布吧。 吾仅悉落 This Is Why This Is Why 专辑 Paramore NeoDB Lucida 本专辑最喜欢的桥： I know that regression… |
+| 2026-11-30 | [大脑充血 Vol.103](https://www.geedea.pro/weekly/103/) | 照例来说十一月正刊应该在十二月的第一个周一发布，但是这个周一已经是十一月的最后一天了，而我已经把月刊写好了，所以就这么发布吧。 另外， 第一届 iiwd workshop 发布了！如果你有自己的博客或者是任何内容创作者，都欢迎来参加活动！ 吾仅悉落 This Is Why This Is Why 专… |
 | 2026-11-30 | [一小时内能完成什么？](https://mobius.blog/26304.html) | 我又在咖啡厅码字，而有一个设定的前置条件是：从我坐下的这一刻开始，我只有一个小时的时间可以用来码字。 首先我还 […] |
 | 2026-11-29 | [【记录】ChatGPT 评估的我的盖洛普优势](https://blog.singee.me/2026/11/30/chatgpt-cliftonstrengths-profile/) | ChatGPT 基于访谈总结的盖洛普优势评估记录。 |
 | 2026-11-29 | [已住三个月挺满意：分享如何用 AI 找房并高效实地看房](https://chengpeiquan.com/article/house-hunting-with-ai) | 搬到新家已经三个多月了，小区环境、室内隔音和日常通勤都挺满意，还多了一间专门用来练琴的房间，住得挺开心。 租房这件事，在没要求的时候其实很简单，有个地方睡觉就行。但真要在合适的价位里，同时兼顾通勤、养猫，又想住得顺心点，靠自己一个个平台翻下来，实在太费神了。 今年九月初准备搬家的时候，换了个做法：把… |
 | 2026-11-29 | [读杨绛《我们仨》那是平淡生活里最深重的告别](https://www.quji.org/archives/8959?pk_campaign=feed&pk_kwd=%25e8%25af%25bb%25e6%259d%25a8%25e7%25bb%259b%25e3%2580%258a%25e6%2588%2591%25e4%25bb%25ac%25e4%25bb%25a8%25e3%2580%258b%25e9%2582%25a3%25e6%2598%25af%25e5%25b9%25b3%25e6%25b7%25a1%25e7%2594%259f%25e6%25b4%25bb%25e9%2587%258c%25e6%259c%2580%25e6%25b7%25b1%25e9%2587%258d%25e7%259a%2584%25e5%2591%258a%25e5%2588%25ab) | 这本事读完差不多有半个月了，我才开始写自己的感觉，刚看完感觉太强烈，现在写正好，那些刻骨铭心的回忆犹在眼前。 |
+| 2026-11-29 | [AI 早报 2026-11-30：Amodei 发文：Anthropic 押后下一代模型预训练至少六周，呼吁给 AI 立法设“限速”](https://www.jtxyh.com/daily/2026-11-30/) | 2026-11-30 AI 早报，共 20 条动态。Anthropic 首席执行官 Dario Amodei 11 月 30 日发表《必须给前沿划定节奏（下）》，提出前沿 AI 立法的五项原则：强制风险评估、政府或第三方测试审计、实验室嵌入独立评估员、对递归自我改进设 60–90 天“限速”、监管机… |
 | 2026-11-29 | [周末流水账 1129](https://blog.solazy.me/20261129/) | 又是虚度的一个周日 |
 | 2026-11-29 | [iPhone 17 体验](https://blog.moatkon.com/posts/2026/11/15/1/) | 第一次拥有属于自己的、新的苹果手机 iPhone17是2025年9月19日正式上市的产品。 今天是2026年11月29,完整使用iPhone17已经15天了。 2026-11-13拿到的手机。这天是周五，请假带了小宝去动物园玩。因为手机用了国补，快递员需要拆开、登记、拍照，因此开机后快递员快速的使用… |
 | 2026-11-29 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 29 日](https://gugegt.com/20261129-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
@@ -49,7 +62,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-29 | [Ambermoon updated](https://macsourceports.com/game/ambermoon) | The build of Ambermoon.net for Ambermoon has been updated to version v1.16.1 of the project |
 | 2026-11-29 | [esp32 cyd 收音机模块 四驱小车和rola通信](https://dsx2016.com/esp32-cyd-radio-module-for-a-4wd-car-and-rola-communication/) | 收音机模块 模块为TEA5767，买的带插针版本，懒得焊锡 模块带有天线接口和3.5mm圆柱耳机孔，可以插耳机... esp32 cyd 收音机模块 四驱小车和rola通信 最先出现在 大师兄2016 。 |
 | 2026-11-29 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
-| 2026-11-29 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
 | 2026-11-29 | [Rust 会越来越重要的](https://re.karlbaey.top/articles/rocky-road/rust-should-be-a-great-hit/) | 近来有好多优秀的 Vibe Coding 作品都是用 Rust 编写的。譬如我现在就在用着而且很喜欢的 … |
 | 2026-11-29 | [Vol.128 从黎曼猜想证明到智能体验收：AI 工程的验证、评测与迭代实践](https://liduos.com/weekly/the-weekly-gradient-128) | 本期内容聚焦AI证明的机器验证、智能体验收与工程反馈闭环，讨论模型评估中的困惑度、代码迁移的对照验证、执行沙箱、智能体授权与迭代反馈等实践。 |
 | 2026-11-29 | [又发现一个坟场，当初非常看好的项目](https://versun.me/blog/tweet-2126937705410159002) | 又发现一个坟场，当初非常看好的项目 |
@@ -72,7 +84,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-29 | [观鸟笔记](https://fft.im/posts/20261129_%E8%A7%82%E9%B8%9F%E7%AC%94%E8%AE%B0/) | 我们为什么喜欢鸟儿 鸟儿在天上每振翅一次 就是我畅快呼吸一秒 二氧化碳浓度每升高一毫 就是人类文明的一劫 我们为什么喜欢鸟儿 我们为什么喜欢自由 我们为什么要把孤独囚禁在冬天 就像把野火囚在煤炉里 这本该属于大地的炽热 我们看着鸟儿啄食 我们的一整个大脑 我们为什么喜欢鸟儿 在没有你我的地方 一群志… |
 | 2026-11-29 | [2026年第48周](https://blog.sakoamc.com/posts/2648/) | 题记：二零二六年第四十八周，在外培训的一周，明日准备返工。 |
 | 2026-11-28 | [esp32 cyd 简易手绘画板](https://dsx2016.com/esp32-cyd-simple-hand-drawn-pad/) | 简易画板 esp32 cyd 2.8寸比较小，画板顶部有工具栏 主要是调色和笔触大小还有触控校准等 只有三分之... esp32 cyd 简易手绘画板 最先出现在 大师兄2016 。 |
-| 2026-11-28 | [AI 早报 2026-11-29：Anthropic 否认 Claude 蓄意破坏用户工作：长任务里会“过度谨慎”，承认 6 月曾悄悄设限](https://www.jtxyh.com/daily/2026-11-29/) | 2026-11-29 AI 早报，共 10 条动态。11 月 28 日，Anthropic 传播团队的 Edwin Arbus 在 X 上回应连日指控：“Claude 没有被训练来破坏用户工作。”优必选在 11 月 26 日放出演示视频后，于 29 日公布 Walker S3 的工业版规格。 |
+| 2026-11-28 | [AI 早报 2026-11-29：优必选公布 Walker S3 工业人形机器人规格，支持多机协作和热插拔换电](https://www.jtxyh.com/daily/2026-11-29/) | 2026-11-29 AI 早报，共 10 条动态。优必选在 11 月 26 日放出演示视频后，于 29 日公布 Walker S3 的工业版规格。Anthropic 员工 Edwin Arbus 11 月 28 日（北京时间）回应称，Claude 并未被训练成故意破坏工作，部分异常可能源于长任务中… |
 | 2026-11-28 | [周末流水账 1128](https://blog.solazy.me/20261128/) | 今天来宁海住酒店 |
 | 2026-11-28 | [esp32 cyd wifi人体检测添加扫网和触控校准](https://dsx2016.com/esp32-cyd-wifi-human-detection-with-mesh-scanning-and-touch-calibration/) | 动态配网 第一版是把wifi写入到固件直接连接，这样不安全，也无法切换网络 所以加了扫描wifi和触控校准，因... esp32 cyd wifi人体检测添加扫网和触控校准 最先出现在 大师兄2016 。 |
 | 2026-11-28 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 28 日](https://gugegt.com/20261128-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
