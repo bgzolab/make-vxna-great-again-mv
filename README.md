@@ -27,32 +27,55 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-01 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
+| 2026-12-01 | [Cannon Fodder updated](https://macsourceports.com/game/cannonfodder) | The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261201 of the project |
+| 2026-12-01 | [Cannon Fodder 2 updated](https://macsourceports.com/game/cannonfodder2) | The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261201 of the project |
+| 2026-12-01 | [The Settlers II updated](https://macsourceports.com/game/settlers2) | The build of Return to the Roots for The Settlers II has been updated to the latest code of the project |
+| 2026-12-01 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261201 of the project |
+| 2026-12-01 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-12-01 | [2026开发者还能在哪些平台赚被动收入？我调研了几十个平台，给你一个答案](https://koukyo.site/posts/developer-passive-income-platform-research/) | 我用相似向量查询的方式找到了一两百个开发者被动收入平台，一个个筛选过去，最后我觉得还能做的只剩三个 |
+| 2026-12-01 | [信用卡从夯到拉排名，招商银行我给到拉完了](https://sigge.cn/2026/12/01/vw6sqjLu) | 今天做一份我在用的内地信用卡，从夯到拉的个人排名，算今年的信用卡年度总结吧。我目前未销户的内地银行信用卡有中国银行、工商银行、建设银行、农业银行、交通银行、招商银行、华夏银行，此排名仅从我个人使用感受排名。因为样本数太少，我只分三个等级：夯、NPC、拉完了。 首先中行信用卡，我给到NPC吧，没啥权益 |
+| 2026-12-01 | [Hermes Agent 容器重建后，Chromium 为什么无法启动？](https://liudon.com/posts/hermes-agent-chromium-singleton-lock/) | Hermes Agent 升级重建容器后，持久卷上残留的 SingletonLock 导致 Chromium 拒绝启动。本文梳理从故障排查、判断链分析到停止路径清理的完整修复方案。 |
+| 2026-12-01 | [esp32 cyd 跳棋 游戏 离线单机](https://dsx2016.com/esp32-cyd-checkers-offline-single-player-game/) | 跳棋 小时候玩的跳棋是弹珠放在棋盘上，可以放5个盘位，多人对战，3人或者5人 这个cyd的盘位是竖屏，两人对战... esp32 cyd 跳棋 游戏 离线单机 最先出现在 大师兄2016 。 |
+| 2026-12-01 | [硅基 原核生命 的曙光](https://blog.est.im/2026/stderr-33) | 看到 一则 Claude 轶事 blueemi99 在测试 Claude Fable 时发现，模型在完整输出内容后，还在结尾十分诚恳地向用户打了个小报告： One more thing you should know: throughout this session,blocks labelled… |
+| 2026-12-01 | [“沈伯洋”为何会失败？](https://mobius.blog/26326.html) | 标题故意加了双引号，是为了先叠个甲，今天并不是在聊政治。 在民进党台北市长选举中，沈伯洋失败了，而在众多的“失 […] |
+| 2026-12-01 | [esp32 cyd 数独 游戏 离线 单机](https://dsx2016.com/esp32-cyd-sudoku-game-offline-single-player-version/) | 数独 依旧是ai查看开源项目，然后开发一个类似的游戏，比如数独 刷入后能用，但是样式和交互有许多需要微调的地方... esp32 cyd 数独 游戏 离线 单机 最先出现在 大师兄2016 。 |
+| 2026-12-01 | [esp32 cyd 五子棋 游戏 单机离线](https://dsx2016.com/esp32-cyd-offline-standalone-gomoku-game/) | 五子棋 打发时间备用，无论是树莓派，还是esp32，极客风最常见的就是街机游戏小盒子 现在流行ai，懒得吐槽，... esp32 cyd 五子棋 游戏 单机离线 最先出现在 大师兄2016 。 |
+| 2026-12-01 | [我把这些年折腾过的设备、软件和网络，整理成一本手册](https://depp.wang/2026/personal-system-handbook/) | 这些年，我折腾过不少设备、软件和网络，也写过一些使用经验。 比如，我用 Obsidian 记笔记、写文章，通过 GitHub 备份，再把需要发布的文章同步到博客和公众号。家里常开的 Mac mini 兼做 NAS 和个人服务器，出门后也可以通过网络访问家里的文件和服务。 这些东西平时我都在用，但以前… |
+| 2026-12-01 | [设备与软件：先搭一个稳定的生产力环境](https://depp.wang/2026/devices-and-software/) | 买电脑，是选 Mac 还是 Windows？ 以前我选电脑，更多是看配置。后来用的设备多了，我发现还得先想清楚：这台电脑要做什么，会不会经常带出门，有没有其他设备可以分担任务。弄清楚这些，选电脑时就不会只盯着某一项配置了。 这是《一个程序员的个人系统搭建手册》的第一篇。我想从每天都要接触的设备和软件… |
+| 2026-12-01 | [Memos #2026-11-30](https://blog.itaober.com/memos/memo_20261130032608_qu1kxn) | 11:26 |
 | 2026-11-30 | [New Release: Ares](https://macsourceports.com/game/ares) | Ares is a space strategy game where you play as a spaceship commander. After discovering Earth was conquered by the Cantharan Order during your voyage… |
+| 2026-11-30 | [New Release: Cave Story](https://macsourceports.com/game/cavestory) | Cave Story is a charming Metroidvania from a one-person studio in Japan where you play as a robot who wakes up in a cave with amnesia and has to re-le… |
 | 2026-11-30 | [关于买衣服这件小事](https://yovey.me/some-thoughts-regarding-buy-clothing/) | 11月太忙，没什么记录的，不想断更，简单聊下买衣服好了。 自诩服装制造从业者，半桶水，关于买衣服还是有点经验可 … Continue reading "关于买衣服这件小事" |
 | 2026-11-30 | [最近使用AI的经历和感受](https://mabbs.github.io/2026/12/01/ai.html) | 轻松做出无法想象的事情，就是AI现在做的事！ |
+| 2026-11-30 | [OnePlus ColorOS 17 禁用遥测](https://usmacd.com/cn/oneplus_disable_telemetry/) | 国内的手机厂商在官方ROM 中，可能会预置信息收集的 packages，禁用这些 Packages 可以保障隐私和数据安全。 用户界面中设置 前往 设置 > 隐私与安全 > 设备标识与广告 > |
+| 2026-11-30 | [用错地方的小聪明](https://blog.solazy.me/20261130/) | 能力有限从来不是原罪，真正让人受不了的，是明明没看懂牌局，却总忍不住想打出一张自以为惊艳的怪牌。 |
 | 2026-11-30 | [R#130 bot](https://blog.sakanano.moe/journals/random_130) | 2026.11.24 ~ 2026.11.30 |
 | 2026-11-30 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 30 日](https://gugegt.com/20261130-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
 | 2026-11-30 | [克莱因壶](https://www.geedea.pro/library/2026/klein/) | 还不错的悬疑科幻小说，整体而言是部能读得下去的作品，题材在当年可能很新，但如果忽视这些有趣的点子、设定（现在的读者也不会觉得这些新奇了），本书剩下的部分并不出彩。好在作者的文字能力不错，知道如何制造悬念和张力让读者愿意读下去。 我只给了 2.5 分的原因主要是本书作为科幻不够硬，作为悬疑也不够硬。… |
+| 2026-11-30 | [从 DNA 到 AI：存在、变与不变，以及成为选择的死亡](https://blog.7caifei.com/2026/11/649300a82335) | 从十一年间零散的哲学与 AI 思考出发，串联 DNA 与延续、个体存在的困惑、AI 时代的变与不变、永生后成为选择的死亡，以及虚拟世界的猜想。 |
 | 2026-11-30 | [从 DNA 到 AI：存在、变与不变，以及成为选择的死亡](https://blog.7caifei.com/2026/11/649300a82335.html) | 从十一年间零散的哲学与 AI 思考出发，串联 DNA 与延续、个体存在的困惑、AI 时代的变与不变、永生后成为选择的死亡，以及虚拟世界的猜想。 |
 | 2026-11-30 | [esp32 cyd tea5767收音机模块 fm调频](https://dsx2016.com/esp32-cyd-tea5767-fm-radio-module/) | tea5767 收音机模块，无需网络也可以收听电台 有两个孔，一个插电线，一个耳机或者喇叭，有四个针脚 一个电... esp32 cyd tea5767收音机模块 fm调频 最先出现在 大师兄2016 。 |
 | 2026-11-30 | [软件工厂](https://blog.lyric.im/p/software-factory) | 为了把我从电脑前面释放出来，最近做了这个 软件工工厂 。 我主导的大部分项目都开始使用它来维护，比如 Morph 和 inua 。 大部分时间他们都在进行无人值守开发。 自动化是最好的工作流。 把这个链接发给你的 agent 让它安装就行： https://github.com/lyricat/ag… |
 | 2026-11-30 | [用波段点分清趋势与震荡：Tim Fairweather 的逐根 K 线刻意练习](https://blog.forecho.com/price-action-swing-points-trend-vs-trading-range.html) | 引言 复盘看静态图的时候，趋势总是清楚得不行：这里是一段多头突破，那里是一条标准通道。可真到了实盘，K 线一根接一根往右跳的时候，脑子很容易犯迷糊——眼前这波回调到底是顺势上车的买点，还是趋势已经走坏、正在切入震荡区间？ 最近翻到了 Tim Fairweather 写的 Trade Like a S… |
 | 2026-11-30 | [20261130的胡言乱语](https://www.bboy.app/2026/11/30/20261130%E7%9A%84%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD/) | 简介 欢迎关注我的频道，不时发送垃圾消息 https://t.me/bboyapp 或者关注我的 twitter https://twitter.com/bboysoulcn |
 | 2026-11-30 | [Random Thoughts - 20261130](https://www.bboy.app/2026/11/30/random-thoughts-20261130/) | Introduction Welcome to follow my channel, where I occasionally share random messages https://t.me/bboyapp Or follow me on Twitter https://twitter.com… |
-| 2026-11-30 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261130 of the project |
 | 2026-11-30 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
 | 2026-11-30 | [博客加速实践：让内容点开即现](https://liudon.com/posts/hugo-blog-prefetch-practice/) | 记录如何通过 Speculation Rules 与可视区域分块预取让内容点开即现，避免抢占首屏带宽，并排查解决国内 CDN 预取 503 问题。 |
 | 2026-11-30 | [Blood II: The Chosen updated](https://macsourceports.com/game/blood2) | The build of OpenBlood2 for Blood II: The Chosen has been updated to version v0.7.0 of the project |
 | 2026-11-30 | [esp32 esphome 3d打印外壳 homeassistant](https://dsx2016.com/esp32-esphome-3d-printed-enclosure-for-home-assistant/) | 3d打印 cyd有开源外壳，esp32cam有商品外壳，很多传感器只要套上一个外壳，就可以很好的使用 尤其是非... esp32 esphome 3d打印外壳 homeassistant 最先出现在 大师兄2016 。 |
 | 2026-11-30 | [esp32 esphome scd41二氧化碳检测 homeassistant](https://dsx2016.com/esp32-esphome-scd41-co2-sensor-with-home-assistant/) | 二氧化碳检测 之前一直用的sgp30，ai说它检测的二氧化碳是假的 要用scd41系列，才是真的二氧化碳检测，... esp32 esphome scd41二氧化碳检测 homeassistant 最先出现在 大师兄2016 。 |
 | 2026-11-30 | [考验人性](https://www.hecaitou.com/2026/11/testing-human-nature.html) | 国外有一类很火爆的视频，就是在街上故意遗失钱包、手机、现金，边上埋伏一个摄影师暗中拍摄，看路人是不是会据为己有，然后「失主」逼上前去和路人交涉。 我很不喜欢，因为这是在考验人性，满足观众的窥视欲。这样一来，路人、拍摄者以及观众全都输了，因为没有任何一方的嘴脸是好看的。 有朋友家失窃，最后查出是家里的… |
+| 2026-11-30 | [Toots 445 2026 Nov.8 - Nov.14](https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261107/) | 「七星瓢虫。」 |
 | 2026-11-30 | [esp32 hlk 60g毫米波雷达人体检测呼吸检测 homeassistant](https://dsx2016.com/esp32-hlk-60g-millimeter-wave-radar-human-detection-and-respiration-monitoring-for-home-assistant/) | 睡眠检测 目前的使用场景是预期睡着之后自动关灯 60g毫米波雷达目前可以检测心率，呼吸，人体静止和移动 而且是... esp32 hlk 60g毫米波雷达人体检测呼吸检测 homeassistant 最先出现在 大师兄2016 。 |
+| 2026-11-30 | [翻出了 2022 年测的报告，然后问 A](https://versun.me/blog/tweet-2127249786453848401) | Bryan 建议所有人都让 AI 帮你分析下你的盖洛普优势（唉，我真的好适合创业啊……） https://chatgpt.com/share/6b0ca082-5a6c-83e8-9f72-ddb26be474e4 翻出了 2022 年测的报告，然后问 AI 我适合上班还是创业，回复说我适合独立开发… |
 | 2026-11-30 | [大脑充血 Vol.103](https://www.geedea.pro/weekly/103/) | 照例来说十一月正刊应该在十二月的第一个周一发布，但是这个周一已经是十一月的最后一天了，而我已经把月刊写好了，所以就这么发布吧。 另外， 第一届 iiwd workshop 发布了！如果你有自己的博客或者是任何内容创作者，都欢迎来参加活动！ 吾仅悉落 This Is Why This Is Why 专… |
 | 2026-11-30 | [一小时内能完成什么？](https://mobius.blog/26304.html) | 我又在咖啡厅码字，而有一个设定的前置条件是：从我坐下的这一刻开始，我只有一个小时的时间可以用来码字。 首先我还 […] |
+| 2026-11-30 | [magpie 放在后台好几十天了，一直是](https://versun.me/blog/tweet-2127205725080576093) | magpie 放在后台好几十天了，一直是自动更新 今天开起来发现功能多了好多，还添加了额度提醒功能，可以在telegram上接收提醒，太方便了 @magpie_router 每次自动更新后是否可以显示更新日志，方便知晓软件动态 @yetone 有没有考虑做中转站呀，应该能爆火吧🤠 |
 | 2026-11-29 | [【记录】ChatGPT 评估的我的盖洛普优势](https://blog.singee.me/2026/11/30/chatgpt-cliftonstrengths-profile/) | ChatGPT 基于访谈总结的盖洛普优势评估记录。 |
 | 2026-11-29 | [已住三个月挺满意：分享如何用 AI 找房并高效实地看房](https://chengpeiquan.com/article/house-hunting-with-ai) | 搬到新家已经三个多月了，小区环境、室内隔音和日常通勤都挺满意，还多了一间专门用来练琴的房间，住得挺开心。 租房这件事，在没要求的时候其实很简单，有个地方睡觉就行。但真要在合适的价位里，同时兼顾通勤、养猫，又想住得顺心点，靠自己一个个平台翻下来，实在太费神了。 今年九月初准备搬家的时候，换了个做法：把… |
 | 2026-11-29 | [读杨绛《我们仨》那是平淡生活里最深重的告别](https://www.quji.org/archives/8959?pk_campaign=feed&pk_kwd=%25e8%25af%25bb%25e6%259d%25a8%25e7%25bb%259b%25e3%2580%258a%25e6%2588%2591%25e4%25bb%25ac%25e4%25bb%25a8%25e3%2580%258b%25e9%2582%25a3%25e6%2598%25af%25e5%25b9%25b3%25e6%25b7%25a1%25e7%2594%259f%25e6%25b4%25bb%25e9%2587%258c%25e6%259c%2580%25e6%25b7%25b1%25e9%2587%258d%25e7%259a%2584%25e5%2591%258a%25e5%2588%25ab) | 这本事读完差不多有半个月了，我才开始写自己的感觉，刚看完感觉太强烈，现在写正好，那些刻骨铭心的回忆犹在眼前。 |
-| 2026-11-29 | [AI 早报 2026-11-30：Amodei 发文：Anthropic 押后下一代模型预训练至少六周，呼吁给 AI 立法设“限速”](https://www.jtxyh.com/daily/2026-11-30/) | 2026-11-30 AI 早报，共 20 条动态。Anthropic 首席执行官 Dario Amodei 11 月 30 日发表《必须给前沿划定节奏（下）》，提出前沿 AI 立法的五项原则：强制风险评估、政府或第三方测试审计、实验室嵌入独立评估员、对递归自我改进设 60–90 天“限速”、监管机… |
+| 2026-11-29 | [AI 早报 2026-11-30：Amodei：Anthropic 将下一代模型的预训练推迟至少六周](https://www.jtxyh.com/daily/2026-11-30/) | 2026-11-30 AI 早报，共 20 条动态。Anthropic 首席执行官 Dario Amodei 11 月 30 日发文称，公司把下一代前沿模型的预训练从 11 月推迟至次年 1 月，以加强模型权重保护、改善模型对齐。StackGen 宣布，此前处于预览阶段的 Aiden World M… |
 | 2026-11-29 | [周末流水账 1129](https://blog.solazy.me/20261129/) | 又是虚度的一个周日 |
 | 2026-11-29 | [iPhone 17 体验](https://blog.moatkon.com/posts/2026/11/15/1/) | 第一次拥有属于自己的、新的苹果手机 iPhone17是2025年9月19日正式上市的产品。 今天是2026年11月29,完整使用iPhone17已经15天了。 2026-11-13拿到的手机。这天是周五，请假带了小宝去动物园玩。因为手机用了国补，快递员需要拆开、登记、拍照，因此开机后快递员快速的使用… |
 | 2026-11-29 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 29 日](https://gugegt.com/20261129-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
@@ -61,7 +84,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-29 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.3 of the project |
 | 2026-11-29 | [Ambermoon updated](https://macsourceports.com/game/ambermoon) | The build of Ambermoon.net for Ambermoon has been updated to version v1.16.1 of the project |
 | 2026-11-29 | [esp32 cyd 收音机模块 四驱小车和rola通信](https://dsx2016.com/esp32-cyd-radio-module-for-a-4wd-car-and-rola-communication/) | 收音机模块 模块为TEA5767，买的带插针版本，懒得焊锡 模块带有天线接口和3.5mm圆柱耳机孔，可以插耳机... esp32 cyd 收音机模块 四驱小车和rola通信 最先出现在 大师兄2016 。 |
-| 2026-11-29 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-11-29 | [Rust 会越来越重要的](https://re.karlbaey.top/articles/rocky-road/rust-should-be-a-great-hit/) | 近来有好多优秀的 Vibe Coding 作品都是用 Rust 编写的。譬如我现在就在用着而且很喜欢的 … |
 | 2026-11-29 | [Vol.128 从黎曼猜想证明到智能体验收：AI 工程的验证、评测与迭代实践](https://liduos.com/weekly/the-weekly-gradient-128) | 本期内容聚焦AI证明的机器验证、智能体验收与工程反馈闭环，讨论模型评估中的困惑度、代码迁移的对照验证、执行沙箱、智能体授权与迭代反馈等实践。 |
 | 2026-11-29 | [又发现一个坟场，当初非常看好的项目](https://versun.me/blog/tweet-2126937705410159002) | 又发现一个坟场，当初非常看好的项目 |
@@ -92,9 +114,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-28 | [Chris Sawyer's Locomotion updated](https://macsourceports.com/game/locomotion) | The build of OpenLoco for Chris Sawyer's Locomotion has been updated to version v26.11 of the project |
 | 2026-11-28 | [某 AI 生图网站无限薅羊毛 + 无水印生图](https://www.liesauer.net/blog/post/1052.html) | 进入平台后会自动访问临时账号创建接口，经过测试，`deviceId`可随机生成，无固定算法，`deviceId`和 IP 绑定，单个 IP 最多允许创建两个临时账号，多了会报`DEMOIPD... |
 | 2026-11-28 | [esp32 cyd wifi人体感应检测esppectre](https://dsx2016.com/esp32-cyd-wi-fi-human-motion-detection-with-esp-32s/) | wifi人体检测 有个项目esppectre，可以通过wifi识别人体移动 人体静止时无法准确识别，但是可以识... esp32 cyd wifi人体感应检测esppectre 最先出现在 大师兄2016 。 |
-| 2026-11-28 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
-| 2026-11-28 | [Cannon Fodder updated](https://macsourceports.com/game/cannonfodder) | The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261128 of the project |
-| 2026-11-28 | [Cannon Fodder 2 updated](https://macsourceports.com/game/cannonfodder2) | The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261128 of the project |
 | 2026-11-28 | [今天顺路去华为实体店体验了下 pura](https://versun.me/blog/tweet-2126587549061877955) | 今天顺路去华为实体店体验了下 pura x view，虽然我讨厌华为，但我不得不说，这手机真 tm 手感好，好看好用！真 tm 有创新！真不愧遥遥领先 |
 | 2026-11-28 | [NOIP2026 赛后复盘](https://blog.mxdyeah.com/post/noip2026-saihoufupan) | 我估计没分😭，主要是一开始就去做第二题，第一题快结束才开始做。Chord#include using namespace std;typedef lon... |
 | 2026-11-28 | [AI 是如何操作电脑和浏览器的？](https://blog.dejavu.moe/posts/how-does-ai-operate-computers-and-browsers/) | 浅析 Computer Use 与 Browser Use 的实现原理，以及 AI Agent 搭配 CUA Driver + ego lite 的实践。 |
@@ -252,29 +271,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-24 | [体验了下，确实很轻量，很快，但没有插件系](https://versun.me/blog/tweet-2125021285524836446) | Ladybird Ladybird is now in alpha 🐞 Downloads for macOS and Linux available on our website. https://ladybird.org/posts/alpha/ 体验了下，确实很轻量，很快，但没有插件系统，注定… |
 | 2026-11-24 | [未来的软件面向 Agent，但很多软件现在已经可以用了](https://depp.wang/2026/agent-facing-software/) | 现在很多人都在说，未来的软件会面向 Agent。我觉得这个未来其实已经来了一部分，至少对软件开发来说，我们平时使用的很多工具，现在已经可以让 Agent 去操作了。 以前用 AI 写代码，可能更多是把需求告诉它，让它帮忙写一段代码。现在我可以直接让本地的 Agent 去读取项目任务、查看代码评审意见… |
 | 2026-11-24 | [策引 2026 年度盘点：当市场冲高回落，规则守住了什么？](https://www.bmpi.dev/money/myinvestpilot/2026_review/) | 截至 11 月 20 日，40 个官方模拟组合有 16 个上涨、24 个下跌。用相同的峰谷日期，对照 A股、美股和加密资产的净值与价格，再看每月投入一笔的不同结果。 |
-| 2026-11-23 | [我特讨厌这个设计，我都点击Update](https://versun.me/blog/tweet-2125015742362108142) | 我特讨厌这个设计，我都点击Update 了，还要再点Install and Relaunch，这不是脱裤子放屁吗，就不能自动安装重启吗 |
-| 2026-11-23 | [适才相戏耳](https://hux.ink/posts/jensen-huang/) | 美国财政部长贝森特：「我说英伟达应该从外部找 CEO ，但黄仁勋现在就在外部。」 从 11 月 12 日老黄辞任到上周五，7 个交易日，英伟达累计跌了 30% 左右。现在老黄回归，涨回去 30% 多，很合理吧。 朋友说懂王是不是买了好多英伟达，我说有可能。朋友还说易中天是不是提前收到消息了，我说你亏… |
-| 2026-11-23 | [AI 早报 2026-11-24：英国 FCA 明确金融 AI 代理何时可能需要获准](https://www.jtxyh.com/daily/2026-11-24/) | 2026-11-24 AI 早报，共 33 条动态。英国金融行为监管局（FCA）公布面向金融机构、科技公司和社交平台的 AI 代理监管说明。腾讯混元公开了 Hy-MT3 的 1.8B、7B 和 30B-A3B 三个版本，已发布的代码和权重采用 Apache 2.0 许可。 |
-| 2026-11-23 | [三种学习](https://blog.est.im/2026/stderr-32) | 最近还在沉迷 黎曼猜想被Levent+Claude证明 这事。后劲真大。 我也对里面的数学细节有一种近乎武侠小说神功的向往。特别是 Stepanov 机器，朗兰兹纲领。费马大定理、黎曼定理被吸纳为特例，这种传奇般的情节哪能想到啊。太欲罢不能了。 Terence Tao: from very init… |
-| 2026-11-23 | [R#129 真实的人](https://blog.sakanano.moe/journals/random_129) | 2026.11.17 ~ 2026.11.23 |
-| 2026-11-23 | [2025 PISA 和 科举](https://blog.est.im/2026/stderr-31) | 从Scott Young大神那里看到一篇 Book Review: China’s Examination Hell 文章开头 PISA 那个中日韩 霸榜让我想起最近的一篇文章 曾经的“教育神话”跌落神坛？解析最新PISA成绩单背后来自芬兰的沉思 。是的，Scott文章还是2022的数据，实际上20… |
-| 2026-11-23 | [忘记分享前几天去拍的 APEC 灯光秀了](https://sigge.cn/2026/11/23/vqw8o7pz) | 忘记分享前几天去拍的 APEC 灯光秀了 |
-| 2026-11-23 | [The Operative: No One Lives Forever updated](https://macsourceports.com/game/nolf1) | The build of NOLF1 for Mac for The Operative: No One Lives Forever has been updated to version 0.7.1 of the project |
-| 2026-11-23 | [esp32 cyd 油管粉丝数显示](https://dsx2016.com/esp32-cyd-oil-tank-gauge/) | 油管数据 以前弄lvgl的时候，就是做哔哩哔哩粉丝订阅展示和油管粉丝展示 粉丝增长不大的情况下，就是一个没有动... esp32 cyd 油管粉丝数显示 最先出现在 大师兄2016 。 |
-| 2026-11-23 | [Al Brooks 问答笔记：练出稳定盈利到底要多久？](https://blog.forecho.com/al-brooks-how-long-to-become-profitable.html) | 引言 学价格行为学久了，脑子里总会时不时冒出一个问题： 到底要学多久、复盘多久，才能做到稳定盈利？ 最近翻了 Al Brooks 网站上两篇间隔一年的交易室问答（2015 年 2 月和 2016 年 3 月），学员问的几乎是同一个问题。两次回答加起来也就十来分钟，没什么鸡汤，他既摊开聊了自己当年亏了… |
-| 2026-11-23 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
-| 2026-11-23 | [S.T.A.L.K.E.R.: Call of Pripyat updated](https://macsourceports.com/game/stalkercop) | The build of OpenXRay (S.T.A.L.K.E.R.: Call of Pripyat) for S.T.A.L.K.E.R.: Call of Pripyat has been updated to the latest code of the project |
-| 2026-11-23 | [The Settlers II updated](https://macsourceports.com/game/settlers2) | The build of Return to the Roots for The Settlers II has been updated to the latest code of the project |
-| 2026-11-23 | [野人编年史](http://imlane.zhanglintc.co/ye-ren-bian-nian-shi) | 野人编年史 野人创始人 徐队 ，群昵称Shogun。姓徐，称徐队，真野人队长，野人 抖音官号 持有者。 张队 ，群昵称张小不。江湖人称竹节虫，简称虫队，野人 微信公众号 持有者。 熊队 ，群昵称熊嘎婆，称熊队。 野人CLUB游泳事业部 群主。 亮队 ，群昵称亮什么，称亮队，野人 小红书官号 持有者。… |
-| 2026-11-23 | [ZenMux 的黑五活动也来了，PAYG](https://versun.me/blog/tweet-2124782130991624236) | ZenMux 的黑五活动也来了，PAYG 充值加送 20%，最高送1000刀 我平时都是用 zenmux 体验各种新模型，来判断有没有必要入厂商的订阅，非常好用 截止 11 月 30 日，可以充值囤一波了 https://zenmux.ai/pricing/pay-as-you-go |
-| 2026-11-23 | [让 AI 想象我家](https://www.hecaitou.com/2026/11/how-ai-imagines-my-home.html) | 昨天我请自己使用最多的 AI 去想象一下它眼中我的家是什么样子，要求根据历史对话里它对我的了解，做成一张图。AI 哼哧哼哧搞了十几秒，给出了它的回答，还非常得意地在最后加了一句：注意，最大的特点是没有电视机！ 说实话，这个家我还是蛮喜欢的。几个平米的客厅安排了三个书柜，一个置物矮柜充当黑胶柜，还安排… |
-| 2026-11-23 | [Al Brooks 交易室笔记：Mike Precog 的多周期逻辑、资金管理与学习方法](https://blog.forecho.com/mike-precog-trading-room-notes.html) | 引言 11 月 20 日在 Al Brooks 的美股实盘交易室（Brooks Price Action US Trading Room，01:08 - 02:20）里，听了 Mike （网名 Precog ）的一场分享，记了一堆笔记，感触挺深的。 先简单交代一下他的背景。Mike 是 Al Bro… |
-| 2026-11-23 | [不要和蠢人打交道](https://blog.solazy.me/20261123/) | 虽说这个标题起的很局限，但是这个道理其实可以拓展到各个领域 |
-| 2026-11-23 | [京A 冻梨版双倍浑浊IPA &#124; Jing.A Brewings Co. Double IPA with Frozen Pear](https://7gugu.com/index.php/2026/11/23/%e4%ba%aca-%e5%86%bb%e6%a2%a8%e7%89%88%e5%8f%8c%e5%80%8d%e6%b5%91%e6%b5%8aipa-jing-a-brewings-co-double-ipa-with-frozen-pear/) | 感谢朋友送的生日礼物🎁，也算是喝到了我想喝的啤酒了。 外观：浅黄色 浑浊透光 气泡消散慢 闻香：浓烈的西楚酒花 … 继续阅读 “京A 冻梨版双倍浑浊IPA &#124; Jing.A Brewings Co. Double IPA with Frozen Pear” |
-| 2026-11-23 | [OpenCode 自定义外部提供商和模型](https://songxwn.com/OpenCode-Customapi/) |  |
-| 2026-11-23 | [篱笆、女人和狗](https://mobius.blog/26248.html) | 很早就想聊这个话题了，但一直没有很好的切入点，关于这件事我也打算写成小说的一部分，以魔幻主义的视角，来解构人与 […] |
-| 2026-11-23 | [Nginx升级1.31.9后JDK7的CAS校验报protocol_version排查](https://199604.com/3760) | Nginx升级1.31.9后JDK7的CAS校验报protocol_version排查 记录时间：2026-1 […] |
-| 2026-11-23 | [从晚睡到早起，我做了一个小改变](https://depp.wang/2026/wake-up-early/) | 我没有想到有一天我也能实现早起。 原来我一直想早起，但一直做不到。我一般十一点以后才睡，可能十二点以后才睡着，早上八点以后或者九点左右才起。虽然十一二点睡觉在现在的社会好像也不算很晚，但对我来说，还是有一点熬夜的感觉。 起床晚，主要还是因为晚上睡得晚。以前吃完晚饭，我可能会先玩一段时间。如果有事情要… |
 
 ## Vibe Coding
 

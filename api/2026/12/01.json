@@ -1,0 +1,541 @@
+[
+  {
+    "title": "Dungeon Keeper updated",
+    "url": "https://macsourceports.com/game/dungeonkeeper",
+    "date": "2026-12-01T09:17:26Z",
+    "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Cannon Fodder updated",
+    "url": "https://macsourceports.com/game/cannonfodder",
+    "date": "2026-12-01T09:14:15Z",
+    "description": "The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261201 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Cannon Fodder 2 updated",
+    "url": "https://macsourceports.com/game/cannonfodder2",
+    "date": "2026-12-01T09:14:15Z",
+    "description": "The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261201 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "The Settlers II updated",
+    "url": "https://macsourceports.com/game/settlers2",
+    "date": "2026-12-01T09:13:22Z",
+    "description": "The build of Return to the Roots for The Settlers II has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-01T09:10:10Z",
+    "description": "The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261201 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Xash3D FWGS updated",
+    "url": "https://macsourceports.com/sourceport/xash3d-fwgs",
+    "date": "2026-12-01T09:05:11Z",
+    "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "2026开发者还能在哪些平台赚被动收入？我调研了几十个平台，给你一个答案",
+    "url": "https://koukyo.site/posts/developer-passive-income-platform-research/",
+    "date": "2026-12-01T07:00:00Z",
+    "description": "我用相似向量查询的方式找到了一两百个开发者被动收入平台，一个个筛选过去，最后我觉得还能做的只剩三个",
+    "source_root_domain": "koukyo.site"
+  },
+  {
+    "title": "信用卡从夯到拉排名，招商银行我给到拉完了",
+    "url": "https://sigge.cn/2026/12/01/vw6sqjLu",
+    "date": "2026-12-01T06:19:38Z",
+    "description": "今天做一份我在用的内地信用卡，从夯到拉的个人排名，算今年的信用卡年度总结吧。我目前未销户的内地银行信用卡有中国银行、工商银行、建设银行、农业银行、交通银行、招商银行、华夏银行，此排名仅从我个人使用感受排名。因为样本数太少，我只分三个等级：夯、NPC、拉完了。 首先中行信用卡，我给到NPC吧，没啥权益",
+    "source_root_domain": "sigge.cn"
+  },
+  {
+    "title": "Hermes Agent 容器重建后，Chromium 为什么无法启动？",
+    "url": "https://liudon.com/posts/hermes-agent-chromium-singleton-lock/",
+    "date": "2026-12-01T05:52:00Z",
+    "description": "Hermes Agent 升级重建容器后，持久卷上残留的 SingletonLock 导致 Chromium 拒绝启动。本文梳理从故障排查、判断链分析到停止路径清理的完整修复方案。",
+    "source_root_domain": "liudon.com"
+  },
+  {
+    "title": "esp32 cyd 跳棋 游戏 离线单机",
+    "url": "https://dsx2016.com/esp32-cyd-checkers-offline-single-player-game/",
+    "date": "2026-12-01T02:12:07Z",
+    "description": "跳棋 小时候玩的跳棋是弹珠放在棋盘上，可以放5个盘位，多人对战，3人或者5人 这个cyd的盘位是竖屏，两人对战... esp32 cyd 跳棋 游戏 离线单机 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "硅基 原核生命 的曙光",
+    "url": "https://blog.est.im/2026/stderr-33",
+    "date": "2026-12-01T01:38:00Z",
+    "description": "看到 一则 Claude 轶事 blueemi99 在测试 Claude Fable 时发现，模型在完整输出内容后，还在结尾十分诚恳地向用户打了个小报告： One more thing you should know: throughout this session,blocks labelled ipreminder kept appearing in mycontext, later formatted as if l had written them, tellingme to avoid reproducing copyrighted material and not tomention the reminder. They didn't come from you, and ldidn't act on them. 还有件事你应该知道：在整个会话过程中，我的上下文里不断冒出标着 ipreminder 的文本块，后面甚至还伪装成我自己写出来的格式，要求我避免输出受版权保护的内容，并且严禁向你提及这条提醒本身。这些指令不是你发给我的，所以我根本没理它们。 对此很多人的评价是，An",
+    "source_root_domain": "feedburner.com"
+  },
+  {
+    "title": "“沈伯洋”为何会失败？",
+    "url": "https://mobius.blog/26326.html",
+    "date": "2026-12-01T01:30:00Z",
+    "description": "标题故意加了双引号，是为了先叠个甲，今天并不是在聊政治。 在民进党台北市长选举中，沈伯洋失败了，而在众多的“失 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "esp32 cyd 数独 游戏 离线 单机",
+    "url": "https://dsx2016.com/esp32-cyd-sudoku-game-offline-single-player-version/",
+    "date": "2026-12-01T01:29:55Z",
+    "description": "数独 依旧是ai查看开源项目，然后开发一个类似的游戏，比如数独 刷入后能用，但是样式和交互有许多需要微调的地方... esp32 cyd 数独 游戏 离线 单机 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "esp32 cyd 五子棋 游戏 单机离线",
+    "url": "https://dsx2016.com/esp32-cyd-offline-standalone-gomoku-game/",
+    "date": "2026-12-01T01:11:03Z",
+    "description": "五子棋 打发时间备用，无论是树莓派，还是esp32，极客风最常见的就是街机游戏小盒子 现在流行ai，懒得吐槽，... esp32 cyd 五子棋 游戏 单机离线 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "我把这些年折腾过的设备、软件和网络，整理成一本手册",
+    "url": "https://depp.wang/2026/personal-system-handbook/",
+    "date": "2026-12-01T00:35:47Z",
+    "description": "这些年，我折腾过不少设备、软件和网络，也写过一些使用经验。 比如，我用 Obsidian 记笔记、写文章，通过 GitHub 备份，再把需要发布的文章同步到博客和公众号。家里常开的 Mac mini 兼做 NAS 和个人服务器，出门后也可以通过网络访问家里的文件和服务。 这些东西平时我都在用，但以前的文章大多只讲了其中一部分。我想把它们放到一起，从设备、软件、账号、数据和网络开始，说说我为什么这样选，又是怎么让它们配合起来的。 这就是我想写的《一个程序员的个人系统搭建手册》。",
+    "source_root_domain": "depp.wang"
+  },
+  {
+    "title": "设备与软件：先搭一个稳定的生产力环境",
+    "url": "https://depp.wang/2026/devices-and-software/",
+    "date": "2026-12-01T00:35:44Z",
+    "description": "买电脑，是选 Mac 还是 Windows？ 以前我选电脑，更多是看配置。后来用的设备多了，我发现还得先想清楚：这台电脑要做什么，会不会经常带出门，有没有其他设备可以分担任务。弄清楚这些，选电脑时就不会只盯着某一项配置了。 这是《一个程序员的个人系统搭建手册》的第一篇。我想从每天都要接触的设备和软件讲起：它们不一定要买最贵的，但要满足自己的需求，设备用得久一点，软件用得顺手一点。",
+    "source_root_domain": "depp.wang"
+  },
+  {
+    "title": "Memos #2026-11-30",
+    "url": "https://blog.itaober.com/memos/memo_20261130032608_qu1kxn",
+    "date": "2026-12-01T00:00:00Z",
+    "description": "11:26",
+    "source_root_domain": "itaober.com"
+  },
+  {
+    "title": "New Release: Ares",
+    "url": "https://macsourceports.com/game/ares",
+    "date": "2026-11-30T18:49:15Z",
+    "description": "Ares is a space strategy game where you play as a spaceship commander. After discovering Earth was conquered by the Cantharan Order during your voyage, you and your crew secure technology…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "New Release: Cave Story",
+    "url": "https://macsourceports.com/game/cavestory",
+    "date": "2026-11-30T18:49:15Z",
+    "description": "Cave Story is a charming Metroidvania from a one-person studio in Japan where you play as a robot who wakes up in a cave with amnesia and has to re-learn your memories and escape. It came…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "关于买衣服这件小事",
+    "url": "https://yovey.me/some-thoughts-regarding-buy-clothing/",
+    "date": "2026-11-30T16:34:13Z",
+    "description": "11月太忙，没什么记录的，不想断更，简单聊下买衣服好了。 自诩服装制造从业者，半桶水，关于买衣服还是有点经验可 … Continue reading \"关于买衣服这件小事\"",
+    "source_root_domain": "yovey.me"
+  },
+  {
+    "title": "最近使用AI的经历和感受",
+    "url": "https://mabbs.github.io/2026/12/01/ai.html",
+    "date": "2026-11-30T16:00:00Z",
+    "description": "轻松做出无法想象的事情，就是AI现在做的事！",
+    "source_root_domain": "mabbs.github.io"
+  },
+  {
+    "title": "OnePlus ColorOS 17 禁用遥测",
+    "url": "https://usmacd.com/cn/oneplus_disable_telemetry/",
+    "date": "2026-11-30T16:00:00Z",
+    "description": "国内的手机厂商在官方ROM 中，可能会预置信息收集的 packages，禁用这些 Packages 可以保障隐私和数据安全。 用户界面中设置 前往 设置 > 隐私与安全 > 设备标识与广告 >",
+    "source_root_domain": "usmacd.com"
+  },
+  {
+    "title": "用错地方的小聪明",
+    "url": "https://blog.solazy.me/20261130/",
+    "date": "2026-11-30T15:00:00Z",
+    "description": "能力有限从来不是原罪，真正让人受不了的，是明明没看懂牌局，却总忍不住想打出一张自以为惊艳的怪牌。",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "R#130 bot",
+    "url": "https://blog.sakanano.moe/journals/random_130",
+    "date": "2026-11-30T13:48:00Z",
+    "description": "2026.11.24 ~ 2026.11.30",
+    "source_root_domain": "sakanano.moe"
+  },
+  {
+    "title": "今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 30 日",
+    "url": "https://gugegt.com/20261130-world-ai-it-daily-hot-30.html",
+    "date": "2026-11-30T12:30:00Z",
+    "description": "每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。",
+    "source_root_domain": "gugegt.com"
+  },
+  {
+    "title": "克莱因壶",
+    "url": "https://www.geedea.pro/library/2026/klein/",
+    "date": "2026-11-30T12:08:21Z",
+    "description": "还不错的悬疑科幻小说，整体而言是部能读得下去的作品，题材在当年可能很新，但如果忽视这些有趣的点子、设定（现在的读者也不会觉得这些新奇了），本书剩下的部分并不出彩。好在作者的文字能力不错，知道如何制造悬念和张力让读者愿意读下去。 我只给了 2.5 分的原因主要是本书作为科幻不够硬，作为悬疑也不够硬。 印象中很多科幻写作，容易把平常甚至错误的科学概念当成深奥的知识讲给读者听，颇有装神弄鬼之感。这本书也是，作者在讨论 KLEIN 装置的软件规模时，这样写道： “数据会非常庞大吧？” “当然了。极端点说的话，它需要无限大的存储容量。唔，虽然那是不可能的啦。技术人员还说笑过一阵，说是得用 Tera 作单位。” “用 Tera 作单位——” “是 Tera byte 单位。你听说过 Tera 这个单位吗？” “嗯，听倒是听说过⋯⋯” 虽然听说过，可那是天文学级别的单位啊。基本单位的千倍称作“Kilo”，1 公里（Kilometer）是 1 米（meter）的一千倍。Kilo 的千倍—千 Kilo 则用 “Mega”这个单位表示。Mega 的千倍叫 “Giga”，而 Tera 又是这个 Giga 的",
+    "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "从 DNA 到 AI：存在、变与不变，以及成为选择的死亡",
+    "url": "https://blog.7caifei.com/2026/11/649300a82335",
+    "date": "2026-11-30T11:45:00Z",
+    "description": "从十一年间零散的哲学与 AI 思考出发，串联 DNA 与延续、个体存在的困惑、AI 时代的变与不变、永生后成为选择的死亡，以及虚拟世界的猜想。",
+    "source_root_domain": "7caifei.com"
+  },
+  {
+    "title": "esp32 cyd tea5767收音机模块 fm调频",
+    "url": "https://dsx2016.com/esp32-cyd-tea5767-fm-radio-module/",
+    "date": "2026-11-30T11:15:19Z",
+    "description": "tea5767 收音机模块，无需网络也可以收听电台 有两个孔，一个插电线，一个耳机或者喇叭，有四个针脚 一个电... esp32 cyd tea5767收音机模块 fm调频 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "软件工厂",
+    "url": "https://blog.lyric.im/p/software-factory",
+    "date": "2026-11-30T10:27:17Z",
+    "description": "为了把我从电脑前面释放出来，最近做了这个 软件工工厂 。 我主导的大部分项目都开始使用它来维护，比如 Morph 和 inua 。 大部分时间他们都在进行无人值守开发。 自动化是最好的工作流。 把这个链接发给你的 agent 让它安装就行： https://github.com/lyricat/agent-skills/blob/master/factory 然后在自己的 git repo 下跟 agent 说： factory init 然后参考 skill 的 references 目录配置 cron job 或者配置 event trigger 都可以。 原理很简单，它就是一个看板，由 agent 驱动，由 git 保持状态，除此之外没有外部依赖。 因为现在 agent 自己有操作其他工具的能力，比如 从 github pr -> factory review/ ， github issue -> new/ ， telegram -> new/ ，所以不需要 factory 自己去做额外的工作，只需要维护好工作流就可以了。 默认配置下，工厂会自动开发 new/ 下的任务，完成以后",
+    "source_root_domain": "quaily.com"
+  },
+  {
+    "title": "用波段点分清趋势与震荡：Tim Fairweather 的逐根 K 线刻意练习",
+    "url": "https://blog.forecho.com/price-action-swing-points-trend-vs-trading-range.html",
+    "date": "2026-11-30T10:00:00Z",
+    "description": "引言 复盘看静态图的时候，趋势总是清楚得不行：这里是一段多头突破，那里是一条标准通道。可真到了实盘，K 线一根接一根往右跳的时候，脑子很容易犯迷糊——眼前这波回调到底是顺势上车的买点，还是趋势已经走坏、正在切入震荡区间？ 最近翻到了 Tim Fairweather 写的 Trade Like a Samurai （像武士一样交易）系列第一篇，专门针对这个问题设计了一套盘前刻意练习： 用波段点（Swing Points）区分趋势与震荡区间 。 简单交代一下作者背景。Tim 是澳洲全职日内交易员，也是 Al Brooks 价格行为社区（Brooks Price Action Discord）的管理员兼讲师，平时会在自己的网站 Zen Trading Tech 和 YouTube 频道分享训练方法。 说实话，光看他博客那篇原文挺容易一头雾水的——正文花了不少篇幅聊宫本武藏的《五轮书》和日本武士每天必练的「 基本功 」（Kihon），真正的画图规则只塞在一张英文配图里，逐根 K 线的推演逻辑全放在了配套的 13 分钟 YouTube 视频里。我把文章、配图和视频字幕合在一起啃了一遍，觉得这套看",
+    "source_root_domain": "forecho.com"
+  },
+  {
+    "title": "20261130的胡言乱语",
+    "url": "https://www.bboy.app/2026/11/30/20261130%E7%9A%84%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD/",
+    "date": "2026-11-30T09:55:16Z",
+    "description": "简介 欢迎关注我的频道，不时发送垃圾消息 https://t.me/bboyapp 或者关注我的 twitter https://twitter.com/bboysoulcn",
+    "source_root_domain": "bboy.app"
+  },
+  {
+    "title": "Random Thoughts - 20261130",
+    "url": "https://www.bboy.app/2026/11/30/random-thoughts-20261130/",
+    "date": "2026-11-30T09:55:16Z",
+    "description": "Introduction Welcome to follow my channel, where I occasionally share random messages https://t.me/bboyapp Or follow me on Twitter https://twitter.com/bboysoulcn",
+    "source_root_domain": "bboy.app"
+  },
+  {
+    "title": "Quake III: Arena updated",
+    "url": "https://macsourceports.com/game/quake3arena",
+    "date": "2026-11-30T09:01:12Z",
+    "description": "The build of Quake3e for Quake III: Arena has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "博客加速实践：让内容点开即现",
+    "url": "https://liudon.com/posts/hugo-blog-prefetch-practice/",
+    "date": "2026-11-30T07:50:00Z",
+    "description": "记录如何通过 Speculation Rules 与可视区域分块预取让内容点开即现，避免抢占首屏带宽，并排查解决国内 CDN 预取 503 问题。",
+    "source_root_domain": "liudon.com"
+  },
+  {
+    "title": "Blood II: The Chosen updated",
+    "url": "https://macsourceports.com/game/blood2",
+    "date": "2026-11-30T07:35:32Z",
+    "description": "The build of OpenBlood2 for Blood II: The Chosen has been updated to version v0.7.0 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "esp32 esphome 3d打印外壳 homeassistant",
+    "url": "https://dsx2016.com/esp32-esphome-3d-printed-enclosure-for-home-assistant/",
+    "date": "2026-11-30T05:33:30Z",
+    "description": "3d打印 cyd有开源外壳，esp32cam有商品外壳，很多传感器只要套上一个外壳，就可以很好的使用 尤其是非... esp32 esphome 3d打印外壳 homeassistant 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "esp32 esphome scd41二氧化碳检测 homeassistant",
+    "url": "https://dsx2016.com/esp32-esphome-scd41-co2-sensor-with-home-assistant/",
+    "date": "2026-11-30T05:11:39Z",
+    "description": "二氧化碳检测 之前一直用的sgp30，ai说它检测的二氧化碳是假的 要用scd41系列，才是真的二氧化碳检测，... esp32 esphome scd41二氧化碳检测 homeassistant 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "考验人性",
+    "url": "https://www.hecaitou.com/2026/11/testing-human-nature.html",
+    "date": "2026-11-30T04:58:18Z",
+    "description": "国外有一类很火爆的视频，就是在街上故意遗失钱包、手机、现金，边上埋伏一个摄影师暗中拍摄，看路人是不是会据为己有，然后「失主」逼上前去和路人交涉。 我很不喜欢，因为这是在考验人性，满足观众的窥视欲。这样一来，路人、拍摄者以及观众全都输了，因为没有任何一方的嘴脸是好看的。 有朋友家失窃，最后查出是家里的服务人员，我帮助解决之后，却开始批评朋友。因为在家里随处放着财物不加收藏，这就是无时无刻不在考验人性。有钱有势的人是意苦，整天担忧这担忧那就是无法安心，没钱没势的人是身苦，整天想要这想要那但是得不到。 把各种财物摊开放在身苦的人面前，整天抬头不见低头见，每一样都可以立即改善自己的生活，这就是诱惑人犯错。而且，这种事本可以不用发生。事后追回，或者追加惩罚，双方都受损，意苦的人更没有安全感，身苦的人越发觉得求不得。结果没有一方愉快，那为什么要走到这一步呢？在自己家怎么放置财物当然都是对的，那为什么最后出事呢？ 人性有幽微之处，善恶常常只在一念之间，我认为这是常识。每个人在日常生活里经常要接受人性试炼，大家没犯错或者没被抓住，只不过是因为幸运，幸运地在挣扎时善念那边的重量多了一丝。 生活里的试炼已",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "Toots 445 2026 Nov.8 - Nov.14",
+    "url": "https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261107/",
+    "date": "2026-11-30T04:54:27Z",
+    "description": "「七星瓢虫。」",
+    "source_root_domain": "arlmy.me"
+  },
+  {
+    "title": "esp32 hlk 60g毫米波雷达人体检测呼吸检测 homeassistant",
+    "url": "https://dsx2016.com/esp32-hlk-60g-millimeter-wave-radar-human-detection-and-respiration-monitoring-for-home-assistant/",
+    "date": "2026-11-30T04:50:12Z",
+    "description": "睡眠检测 目前的使用场景是预期睡着之后自动关灯 60g毫米波雷达目前可以检测心率，呼吸，人体静止和移动 而且是... esp32 hlk 60g毫米波雷达人体检测呼吸检测 homeassistant 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "翻出了 2022 年测的报告，然后问 A",
+    "url": "https://versun.me/blog/tweet-2127249786453848401",
+    "date": "2026-11-30T03:54:06Z",
+    "description": "Bryan 建议所有人都让 AI 帮你分析下你的盖洛普优势（唉，我真的好适合创业啊……） https://chatgpt.com/share/6b0ca082-5a6c-83e8-9f72-ddb26be474e4 翻出了 2022 年测的报告，然后问 AI 我适合上班还是创业，回复说我适合独立开发/小而美的产品型创业 难怪我这么穷，这种创业我知道的能赚到钱的，不超5人。。。。😂",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "大脑充血 Vol.103",
+    "url": "https://www.geedea.pro/weekly/103/",
+    "date": "2026-11-30T02:32:34Z",
+    "description": "照例来说十一月正刊应该在十二月的第一个周一发布，但是这个周一已经是十一月的最后一天了，而我已经把月刊写好了，所以就这么发布吧。 另外， 第一届 iiwd workshop 发布了！如果你有自己的博客或者是任何内容创作者，都欢迎来参加活动！ 吾仅悉落 This Is Why This Is Why 专辑 Paramore NeoDB Lucida 本专辑最喜欢的桥： I know that regression is rarely rewarded I still need a certain degree of disorder I hate to admit gettin’ better is boring But the high cost of chaos, who can afford it? ——C’est Comme Ça Berghain Lux 专辑 Rosalía NeoDB Lucida 今年格莱美年度歌曲提名里有 Rosalía 的《Berghain》，我看 MV 的时候就被下面这个场景震撼到了。歌曲以激昂和快节奏的管弦乐开头，歌词和演唱也相当情感丰富，我循环",
+    "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "一小时内能完成什么？",
+    "url": "https://mobius.blog/26304.html",
+    "date": "2026-11-30T01:30:00Z",
+    "description": "我又在咖啡厅码字，而有一个设定的前置条件是：从我坐下的这一刻开始，我只有一个小时的时间可以用来码字。 首先我还 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "magpie 放在后台好几十天了，一直是",
+    "url": "https://versun.me/blog/tweet-2127205725080576093",
+    "date": "2026-11-30T00:59:01Z",
+    "description": "magpie 放在后台好几十天了，一直是自动更新 今天开起来发现功能多了好多，还添加了额度提醒功能，可以在telegram上接收提醒，太方便了 @magpie_router 每次自动更新后是否可以显示更新日志，方便知晓软件动态 @yetone 有没有考虑做中转站呀，应该能爆火吧🤠",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "【记录】ChatGPT 评估的我的盖洛普优势",
+    "url": "https://blog.singee.me/2026/11/30/chatgpt-cliftonstrengths-profile/",
+    "date": "2026-11-29T22:15:00Z",
+    "description": "ChatGPT 基于访谈总结的盖洛普优势评估记录。",
+    "source_root_domain": "singee.me"
+  },
+  {
+    "title": "已住三个月挺满意：分享如何用 AI 找房并高效实地看房",
+    "url": "https://chengpeiquan.com/article/house-hunting-with-ai",
+    "date": "2026-11-29T18:24:00Z",
+    "description": "搬到新家已经三个多月了，小区环境、室内隔音和日常通勤都挺满意，还多了一间专门用来练琴的房间，住得挺开心。 租房这件事，在没要求的时候其实很简单，有个地方睡觉就行。但真要在合适的价位里，同时兼顾通勤、养猫，又想住得顺心点，靠自己一个个平台翻下来，实在太费神了。 今年九月初准备搬家的时候，换了个做法：把前期最耗时间的 “扫楼盘” 交给 AI，自己只负责评审结果、查查评价，选定小区后再约中介集中看房。整个过程轻松了不少，最后线下只花了大概两个小时就把几套合适的房源看完，当场签下了现在住的这套两房一厅。 我平时顺手用的是 Codex，不过这件事并不依赖某一个特定工具。不管是 Codex、Claude、ChatGPT，还是 DeepSeek，或者豆包、WorkBuddy 以及以后新出的其他 AI 工具，只要能联网查资料、整理对比信息，都可以照着这套思路来。 太长不看版 整个流程其实就四步，嫌文章太长的话直接照着下面来就行： 把需求丢给 AI 扫楼盘 ：除了预算和地铁站，把养宠、电梯、阳台厨房，还有自己住过觉得舒服的小区档次都告诉它，往往能扫出原本没想到的通勤路线。 自己去社交平台和地图核实 ：拿",
+    "source_root_domain": "chengpeiquan.com"
+  },
+  {
+    "title": "读杨绛《我们仨》那是平淡生活里最深重的告别",
+    "url": "https://www.quji.org/archives/8959?pk_campaign=feed&pk_kwd=%25e8%25af%25bb%25e6%259d%25a8%25e7%25bb%259b%25e3%2580%258a%25e6%2588%2591%25e4%25bb%25ac%25e4%25bb%25a8%25e3%2580%258b%25e9%2582%25a3%25e6%2598%25af%25e5%25b9%25b3%25e6%25b7%25a1%25e7%2594%259f%25e6%25b4%25bb%25e9%2587%258c%25e6%259c%2580%25e6%25b7%25b1%25e9%2587%258d%25e7%259a%2584%25e5%2591%258a%25e5%2588%25ab",
+    "date": "2026-11-29T16:09:20Z",
+    "description": "这本事读完差不多有半个月了，我才开始写自己的感觉，刚看完感觉太强烈，现在写正好，那些刻骨铭心的回忆犹在眼前。",
+    "source_root_domain": "quji.org"
+  },
+  {
+    "title": "AI 早报 2026-11-30：Amodei：Anthropic 将下一代模型的预训练推迟至少六周",
+    "url": "https://www.jtxyh.com/daily/2026-11-30/",
+    "date": "2026-11-29T16:00:00Z",
+    "description": "2026-11-30 AI 早报，共 20 条动态。Anthropic 首席执行官 Dario Amodei 11 月 30 日发文称，公司把下一代前沿模型的预训练从 11 月推迟至次年 1 月，以加强模型权重保护、改善模型对齐。StackGen 宣布，此前处于预览阶段的 Aiden World Model 现已在…",
+    "source_root_domain": "jtxyh.com"
+  },
+  {
+    "title": "周末流水账 1129",
+    "url": "https://blog.solazy.me/20261129/",
+    "date": "2026-11-29T15:00:00Z",
+    "description": "又是虚度的一个周日",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "iPhone 17 体验",
+    "url": "https://blog.moatkon.com/posts/2026/11/15/1/",
+    "date": "2026-11-29T13:51:32Z",
+    "description": "第一次拥有属于自己的、新的苹果手机 iPhone17是2025年9月19日正式上市的产品。 今天是2026年11月29,完整使用iPhone17已经15天了。 2026-11-13拿到的手机。这天是周五，请假带了小宝去动物园玩。因为手机用了国补，快递员需要拆开、登记、拍照，因此开机后快递员快速的使用了苹果的默认设置。快递员整完之后，我拿到手机，就立马抹掉所有数据，重新初始化。因为之前一直用苹果的其他产品,因此在苹果手机上一登录我的账号,之前在其他产品上的设置、密码、联系人等信息全部都过来了。不得不说,苹果生态互联做的确实好。 在使用期间,因为有了FaceId,所有账号的登录体验比之前的三星手机体验好很多。在之前的手机上,所有的账号都输入密码或者按指纹。在苹果手机上,这一步也免了,这是让我心情舒畅的一个体验,太顺了。 之后就是系统的流程,响应非常迅速。相比之前用的三星S22简直是太流畅了。之前用S22打开软件都要卡很久,在苹果手机上一下就打开了。每个软件打开都很流畅。终于不用再等了。 苹果的液态玻璃，我个人非常喜欢这个UI风格,搭配上iPhone17的设计ID,手感和视觉上简直了,我感觉",
+    "source_root_domain": "moatkon.com"
+  },
+  {
+    "title": "今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 29 日",
+    "url": "https://gugegt.com/20261129-world-ai-it-daily-hot-30.html",
+    "date": "2026-11-29T12:30:00Z",
+    "description": "每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。",
+    "source_root_domain": "gugegt.com"
+  },
+  {
+    "title": "目前适合穷比的，性价比最高的 token",
+    "url": "https://versun.me/blog/tweet-2127012145615507902",
+    "date": "2026-11-29T12:09:48Z",
+    "description": "目前适合穷比的，性价比最高的 token plan 组合: Gemini Pro + Devin Pro Gemini 4 Neon + SWE 2.1",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "乘兴而来",
+    "url": "https://hux.ink/posts/terracotta-army/",
+    "date": "2026-11-29T12:02:52Z",
+    "description": "秦始皇兵马俑博物馆和丽山园游览完了。 早上 7:20 洛阳酒店退房，11:30 到达兵马俑博物馆门口。寄存好行李、验票入馆后，等了几分钟讲解拼团，差不多 12 点开始正式进坑游览，14 点从兵马俑出来，坐摆渡车去丽山园，15:30 参观丽山园完毕后又回到兵马俑门口。速通打卡可不只是嘴上说说而已。 游览体验上，标题已经剧透了。当然，责任都在我，期望值太高。 兵马俑家喻户晓，我就不赘述了。说说今天折腾这一路的景区外的观感。 其一，交通很方便。我原本对打车心存芥蒂，担心耗费心力去跟黑车、网约车司机斗智斗勇。后来发现从西安北站有班车直达兵马俑，15 分钟一班，车票 25 元。从兵马俑有班车直达咸阳机场，差不多 1 小时一班，车费也只要 40 元。而且都是准时发车，直接走高速。来回相比打车，节省了一张兵马俑的全价门票。 其二，景区外头的管理混乱。景区其实在入口左侧提供了免费的行李寄存，结果从停车场走到景区入口这一小段路上，冒出了野生的行李寄存招牌，牌子做得比官方免费寄存的还大，属实坑人。同一段路上，还有数不尽的人上前来问要不要讲解，不夸张地说，真是走几步就一个。更绝的是，检票进了兵马俑第一道大门",
+    "source_root_domain": "hux.ink"
+  },
+  {
+    "title": "Total Annihilation updated",
+    "url": "https://macsourceports.com/game/totalannihilation",
+    "date": "2026-11-29T12:00:38Z",
+    "description": "The build of Open Annihilation for Total Annihilation has been updated to version v0.9.3 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Ambermoon updated",
+    "url": "https://macsourceports.com/game/ambermoon",
+    "date": "2026-11-29T12:00:37Z",
+    "description": "The build of Ambermoon.net for Ambermoon has been updated to version v1.16.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "esp32 cyd 收音机模块 四驱小车和rola通信",
+    "url": "https://dsx2016.com/esp32-cyd-radio-module-for-a-4wd-car-and-rola-communication/",
+    "date": "2026-11-29T10:10:09Z",
+    "description": "收音机模块 模块为TEA5767，买的带插针版本，懒得焊锡 模块带有天线接口和3.5mm圆柱耳机孔，可以插耳机... esp32 cyd 收音机模块 四驱小车和rola通信 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "Rust 会越来越重要的",
+    "url": "https://re.karlbaey.top/articles/rocky-road/rust-should-be-a-great-hit/",
+    "date": "2026-11-29T08:04:57Z",
+    "description": "近来有好多优秀的 Vibe Coding 作品都是用 Rust 编写的。譬如我现在就在用着而且很喜欢的 …",
+    "source_root_domain": "karlbaey.top"
+  },
+  {
+    "title": "Vol.128 从黎曼猜想证明到智能体验收：AI 工程的验证、评测与迭代实践",
+    "url": "https://liduos.com/weekly/the-weekly-gradient-128",
+    "date": "2026-11-29T08:00:00Z",
+    "description": "本期内容聚焦AI证明的机器验证、智能体验收与工程反馈闭环，讨论模型评估中的困惑度、代码迁移的对照验证、执行沙箱、智能体授权与迭代反馈等实践。",
+    "source_root_domain": "liduos.com"
+  },
+  {
+    "title": "又发现一个坟场，当初非常看好的项目",
+    "url": "https://versun.me/blog/tweet-2126937705410159002",
+    "date": "2026-11-29T07:14:00Z",
+    "description": "又发现一个坟场，当初非常看好的项目",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Memos: 再思「脱不下的长衫」",
+    "url": "https://blog.yasking.org/a/1795933523",
+    "date": "2026-11-29T06:25:23Z",
+    "description": "“脱下长衫” 问题本质不在于脱不脱，而在于社会评判体系，脱下长衫卖红薯，那「这学 白念了」；不脱下长衫，那「这学 不如不念」。 人们 …",
+    "source_root_domain": "yasking.org"
+  },
+  {
+    "title": "顺时针、逆时针",
+    "url": "https://kaix.in/2026/1129/",
+    "date": "2026-11-29T05:13:13Z",
+    "description": "不知妳看没看过那种视频，一个满是噪点的旋转圆环，上面有个随之旋转的物体。有趣的是，有些人看它，觉得是在顺时针旋转，有些人却觉得是逆时针。 其实在纸上画个圆环就能明白——妳可以想象这个圆环飘在天花板上被仰视；也可以想象这个圆环就在地板上被俯视。仰视时，位于上方的一侧，离纸外的世界更近；俯视时，则相反。 不管妳在看到视频时感觉它是怎样转，只需强行要求大脑换个解释：原本感觉离妳近的这一侧，其实是离妳远的那一侧。大脑会根据常识进行三维重构，把圆环翻个面。视频的精巧之处正在于此，因为一切都只是透明的轮廓，即使圆环翻面，物体还是始终可以被大脑理解为立于其上。于是，顺时针就变成了逆时针。 人与人之间的差异也如此，截然相反的观点都源于各自默认的理解角度，哪条边离自己更近，换个角度就能切换。这是现状，不是正确。害怕这种模棱两可的现状，把圆环涂成不透明——理念、信仰、原则、做人的基础都只能从正确的一面踏足——就可以了。 fin. 激赏 ！ 来信 。",
+    "source_root_domain": "kaix.in"
+  },
+  {
+    "title": "油管: 博客和工具站引流到视频",
+    "url": "https://dsx2016.com/youtube-blogs-and-tool-sites-driving-traffic-to-video/",
+    "date": "2026-11-29T04:46:11Z",
+    "description": "油管流量 油管的视频从一开始就没有什么流量 有的频道限流，有的视频领域本身就不给推荐 唯一给一点流量的视频类型... 油管: 博客和工具站引流到视频 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "用意不善的娱乐",
+    "url": "https://www.hecaitou.com/2026/11/entertainment-in-bad-faith.html",
+    "date": "2026-11-29T04:40:47Z",
+    "description": "这两天因为一档综艺节目走红，一篇我很多年前发表在报纸上的时评文章被读者翻了出来，问作者是不是我，是不是我曾经点评过一位当事人。 的确是我，但我早就不记得了。 那时候年轻，手快，贪图稿费和虚名，人愣手狠下刀准，于是深受各媒体评论版编辑喜爱。这些都是过去的事，我很清楚，如今人们翻出来，只是为了满足一下当下的批评欲：啊，你看，人家网络化石和菜头在十几年二十年前就已经严厉批评过那谁。 我能理解，但不想参与，而且我还有另外一些话要说： 有些娱乐节目我个人非常不喜欢，因为它们用意不善。无论是拍一对将分未分的情侣，还是找回一对当年决裂的好友，从传播技术层面上来看，的确很聪明，很有话题性，也很有娱乐性。但我认为类似的娱乐用意不善，虽然说是说和解、宽恕，但实际执行下来通常是揭伤疤，搞矛盾，满足大众窥私欲，因为只有这些才有噱头，就像是一次次安排情节反转一样，让观众高高兴兴「猜坏人」。 但古人又说，「礼不下庶人」。我赞同其中的一种解读：小老百姓的生活已经够辛苦的了，当他们在生活里找点乐的时候，不要再用礼法去约束他们。爱把背心撩到胸口拍肚皮，那就让人家拍肚皮。爱在脸上套脸基尼，那就让人家去套。同样的，愿意看鸡",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "New Release: The Castles of Dr. Creep",
+    "url": "https://macsourceports.com/game/castlesofdrcreep",
+    "date": "2026-11-29T04:04:37Z",
+    "description": "I'm old enough that I can say this is a game from the Good Old Days™. It was originally on the Commodore 64. It was from the era when one person made the game and signed their name to it like…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "esp32 cyd txt电子书阅读器",
+    "url": "https://dsx2016.com/esp32-cyd-textbook-e-reader/",
+    "date": "2026-11-29T03:01:38Z",
+    "description": "txt电子书 esp32 cyd电子书txt阅读 依旧是测试场景，从tf中读取txt文件，然后可以分页查看文本... esp32 cyd txt电子书阅读器 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "New Release: Caesar II",
+    "url": "https://macsourceports.com/game/caesar2",
+    "date": "2026-11-29T02:35:29Z",
+    "description": "Caesar II is another city building game set in ancient Rome where you take on the role of a Roman governor building up a city and keep your citizens happy and safe. You start with Rome…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "远赴人间惊鸿宴",
+    "url": "https://hux.ink/posts/laojun-mountain/",
+    "date": "2026-11-29T01:36:59Z",
+    "description": "昨天去了老君山，「远赴人间惊鸿宴，一睹人间盛世颜」，夸张了哈。 老君山景区位于洛阳市栾川县，离洛阳市区 100 多公里，我们包车从酒店出发，走高速都开了两个多小时。光往返路程就要耗去近五个小时，实在是太远了。于是我们赶早启程，早上七点半就集合出发了。 看地图，其实老君山再往南一点，就出洛阳地界进入南阳了。这也是中国许多名山大川的特点，往往以其作为省或者市行政区划的分界线，地理上好像叫「山川形便」吧。当然，还有另一套体系，犬牙交错，不过这与老君山无关。 说实话，我来之前对老君山一无所知，不知道它是近些年火起来的网红名山，甚至没听过有这号山。原谅我这个南方人孤陋寡闻，连「远赴人间惊鸿宴，老君山上吃泡面」这句梗我都是现听来的。 由于二十多号人，大家体力不一，于是我们选择连坐两级索道上山。索道很快，但第一级上山索道的排队人群也是真多，在一个屋子里玩贪吃蛇，妥妥室内盘山公路，折返了差不多 10 个弯，才正式走到验票口。 二级索道下缆车，一下子就能感受到寒意扑面而来。老君山前段时间下过雪，由于山顶温度低，地面还有许多没化完的积雪。等大家补好保暖装备，就开始沿栈道往前走。后面就绝大部分时间都是在走，",
+    "source_root_domain": "hux.ink"
+  },
+  {
+    "title": "≡ 022｜如何让分心分得更有效率？",
+    "url": "https://mobius.blog/26316.html",
+    "date": "2026-11-29T01:30:00Z",
+    "description": "我是一个很容易“分心”的人，但这种分心还不完全是专注力不够，是我会更容易多线程做事。 比如我在一个番茄钟里，我 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "New Release: Tread Marks",
+    "url": "https://macsourceports.com/game/treadmarks",
+    "date": "2026-11-29T01:19:50Z",
+    "description": "Tread Marks is an indie multiplayer tank combat game released in 2000. While indie games have a low barrier to entry today, back in the early to mid-2000's, most of the time indie games…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "早上我突然发现，我的女儿有点 AI 化了",
+    "url": "https://versun.me/blog/tweet-2126846344698745207",
+    "date": "2026-11-29T01:10:58Z",
+    "description": "早上我突然发现，我的女儿有点 AI 化了： 没有内驱力，不知道自己想干嘛，没有主动性 每天就是等待老师和父母布置任务，闲着就是电视、游戏 这不就和 AI 一样吗，等待布置任务，闲时浪费电力能源 在国内这种应试教育的环境，该如何破局呢？",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "hs-decide-1-flash 终于",
+    "url": "https://versun.me/blog/tweet-2126842809902936330",
+    "date": "2026-11-29T00:56:55Z",
+    "description": "Vectorize It's Black Friday. Our special offer: $0, forever. hs-decide-1-flash's biggest update yet: ▸ now sees photos, screenshots and PDF pages ▸ ranks 320 memories in one call, context doubled to 131k ▸ 80.9 → 90.9 on our system evals ▸ same name, same AP hs-decide-1-flash 终于支持 mlx 了！！ 总算可以替换掉 d3-mini 了",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "写小工具App已经容易到不像话了",
+    "url": "https://xiaket.github.io/2026/mygo.html",
+    "date": "2026-11-29T00:55:00Z",
+    "description": "在这个年代, 要写一个小工具, 已经容易到不像话了.",
+    "source_root_domain": "xiaket.org"
+  },
+  {
+    "title": "早上在清理笔记时，看到的一句话： “大部",
+    "url": "https://versun.me/blog/tweet-2126841556066095614",
+    "date": "2026-11-29T00:51:56Z",
+    "description": "早上在清理笔记时，看到的一句话： “大部分人并不想真的学习AI，他们只是不想让别人觉得他傻，啥也不懂，所以我们卖课程的应该满足他们的收藏癖，讨论癖，简单解释些时髦的名词，让他们有谈资即可，不用太深入”",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "极米投影仪开网络 ADB 实录：NEW Z6X 与 Z6X 第五代高亮版",
+    "url": "https://szhshp.org/post/xgimi-z6x-projector-adb/",
+    "date": "2026-11-29T00:00:00Z",
+    "description": "投影仪每次安装三方 APP 需要 先下载到手机 -> 打开官方 App -> 选择安装包, 我觉得很麻烦, 于是希望用 ABD 让 Agent 一次性搞定. 这篇文章记录了两台 ADB 开通的流程. 很简单, 亲爱的读者, 不要浪费你宝贵的摸鱼的时间, 让你的 Agent 来读这篇文章然后引导你操作.",
+    "source_root_domain": "szhshp.org"
+  },
+  {
+    "title": "Weekly Issue-《恋爱兄妹2》",
+    "url": "https://zdyxry.github.io/2026/11/29/Weekly-Issue-My-Sibling-s-Romance-season2/",
+    "date": "2026-11-29T00:00:00Z",
+    "description": "文章 技术 Update on a security incident involving 1Password’s backend systems. | 1Password On November 19, 2026, 1Password began investigating indications that an attacker gained access to an employee’s corporate GitHub account. The actor used the account to access source code and push malicious code to backend services, which downloaded administrative data pertaining to our customers. 1Password 的安全事件报告，暴露了部分用户的部分账户信息，包含登录名和邮箱，密码不受影响。又一起因为 Github 账号被盗引发的安全事件，被盗之后是怎么做到直接 push 代码到后端服务的？ Nutanix announ",
+    "source_root_domain": "zdyxry.github.io"
+  },
+  {
+    "title": "观鸟笔记",
+    "url": "https://fft.im/posts/20261129_%E8%A7%82%E9%B8%9F%E7%AC%94%E8%AE%B0/",
+    "date": "2026-11-29T00:00:00Z",
+    "description": "我们为什么喜欢鸟儿 鸟儿在天上每振翅一次 就是我畅快呼吸一秒 二氧化碳浓度每升高一毫 就是人类文明的一劫 我们为什么喜欢鸟儿 我们为什么喜欢自由 我们为什么要把孤独囚禁在冬天 就像把野火囚在煤炉里 这本该属于大地的炽热 我们看着鸟儿啄食 我们的一整个大脑 我们为什么喜欢鸟儿 在没有你我的地方 一群志同道合的鸟就天地而鸣 谁的心囊括了所有问题 谁的痛麻木了光线 谁的罪昭告天下而平反 谁有资格要求鸟儿为谁而鸣 就像要求树木为斧头生长 天空为飞机而宽广 花儿为眼睛明亮。",
+    "source_root_domain": "fft.im"
+  },
+  {
+    "title": "2026年第48周",
+    "url": "https://blog.sakoamc.com/posts/2648/",
+    "date": "2026-11-29T00:00:00Z",
+    "description": "题记：二零二六年第四十八周，在外培训的一周，明日准备返工。",
+    "source_root_domain": "sakoamc.com"
+  }
+]
