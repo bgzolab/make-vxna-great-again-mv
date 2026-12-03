@@ -27,39 +27,77 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-03 | [富士胶片模拟x-T3第三方滤镜更新](https://www.quji.org/archives/8989?pk_campaign=feed&pk_kwd=%25e5%25af%258c%25e5%25a3%25ab%25e8%2583%25b6%25e7%2589%2587%25e6%25a8%25a1%25e6%258b%259fx-t3%25e7%25ac%25ac%25e4%25b8%2589%25e6%2596%25b9%25e6%25bb%25a4%25e9%2595%259c%25e6%259b%25b4%25e6%2596%25b0) | 我也是在b站看到的，有大神做了出来富士胶片模拟，刚好我有一台吃灰的富士相机，刚好是X-T3，按照视频教程，成功了，也属于是亲测，买富士相机不就是买的滤镜吗？特别强调，这个文章是我自己看的，你要是死机了我不负责哦。 |
+| 2026-12-03 | [没有洗手间的饭店](https://blog.solazy.me/20261203/) | 今天吃午饭的一则见闻 |
+| 2026-12-03 | [无用命途：名不副实小商品，电视节目BGM](https://blog.mfwt.top/index.php/archives/1755/) | 《无用命途》，专门用来记录一些无用（甚至无厘头的）想法，每个想法后会附带一点内容，用来介绍和这个想法（及其衍生的）有关的东西，可能还会分享一下近况。每周最多更新一次，但不保证周更，主要看想法的活... |
+| 2026-12-03 | [今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 3 日](https://gugegt.com/20261203-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
+| 2026-12-03 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
+| 2026-12-03 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261203 of the project |
+| 2026-12-03 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-12-03 | [esp32 cyd RDA5807M 收音机模块 固件编译](https://dsx2016.com/esp32-cyd-rda5807m-radio-module-firmware/) | rda5807m 今天模块快递到了，可以开始调试第二个收音机模块rda5807m 看看电台会不会比之前的多和清... esp32 cyd RDA5807M 收音机模块 固件编译 最先出现在 大师兄2016 。 |
+| 2026-12-03 | [为什么看对了方向还是亏钱：从 MAE 止损数据、两次出局原则到挂单即忘](https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html) | 引言 整本《Nine Transitions》最打动我的部分，其实不是前面那些精巧的 A2 或 W1P 形态，而是原书第一章占了整整 55 页篇幅的「交易心理学与执行护栏」（第 34–88 页），外加后面他拿自己上百笔实盘交割单算出来的止损统计。 交易做久了的人，几乎都掉进过同一个让人抓狂的怪圈：收… |
+| 2026-12-03 | [大多数突破都会失败：震荡区间里的 fBO、BP、DP 与 TTR 生存手册](https://blog.forecho.com/most-breakouts-fail-trading-range-playbook.html) | 引言 如果把交易员的亏损交割单按行情环境分个类，震荡区间绝对是头号碎钞机。 我自己最惨痛的来回挨耳光记录，几乎全发生在震荡日：价格拉出一根大阳线冲到前高附近，看着像极了单边启动，赶紧追多进去，结果刚成交就掉头砸回区间中间；等跌到下沿拉出大阴线，看着又像破位暴跌，反手割肉追空，转眼又被拉起来扫掉止损。… |
+| 2026-12-03 | [听华仔新专辑](https://www.hecaitou.com/2026/12/listening-to-andy-laus-new-album.html) | 今天早上，我一直在听刘德华的新专辑《About Life》，一共六首歌，全部都是粤语，其中有五首刘德华参与了作词。 听下来感觉很奇妙。 需要和读者里的小朋友解释一下，刘德华是我初中高中时代的香港流行歌星，曾经是所谓的「香港四大天王」之一。另外三位是被强行降咖拉进来的张学友，歌唱水平很水平的黎明，还有… |
+| 2026-12-03 | [趋势怎么死、反转怎么做：从趋势终结（TT）到楔形反转 W 与 W1P](https://blog.forecho.com/wedge-reversal-w1p-and-trend-termination.html) | 引言 之前写那六篇总结的时候，我漏掉了整本《Nine Transitions》里最关键的一块拼图： 一轮趋势到底是怎么死的，以及什么条件下才允许你反手做逆势反转。 回想我自己亏钱最惨的那些日子，十次里有八次死在「猜顶摸底」上：看到行情推了三波，嘴里喊着「三推楔形见顶」，一头扎进去做空，结果人家只是在… |
+| 2026-12-03 | [Command & Conquer updated](https://macsourceports.com/game/cnc) | The build of Vanilla Conquer (for Command & Conquer) for Command & Conquer has been updated to version 1.0-20261202 of the project |
+| 2026-12-03 | [Command & Conquer: Red Alert updated](https://macsourceports.com/game/cncra) | The build of Vanilla Conquer (for Command & Conquer: Red Alert) for Command & Conquer: Red Alert has been updated to version 1.0-20261202 of the proje… |
+| 2026-12-03 | [趋势日实战分类：硬趋势、软趋势与 Spike and Channel 的不同打法](https://blog.forecho.com/trend-day-hard-trend-soft-trend-playbook.html) | 引言 做趋势交易最憋屈的一种亏法，不是没看出方向，而是 明明看对了方向，手里的尺子却量错了行情的脾气 。 我自己就经历过好几次这种精神折磨：前一天刚在普通趋势里靠「回踩 20 EMA 等两腿 A2 」赚得舒舒服服，第二天碰上开盘一路狂泻的暴跌日，我老老实实坐在电脑前等价格反弹回 20 EMA ；结果… |
+| 2026-12-03 | [吃透 A2：为什么它是整套价格行为体系里最核心的顺势武器](https://blog.forecho.com/what-is-a2-price-action-setup.html) | 引言 学过 Al Brooks 课程的人第一次看《Nine Transitions》，十有八九会冒出同一个疑问：明明已经有现成的 H2 （多头高二）和 L2 （空头低二）了，为什么 Cadaver 非要自己造一个词叫 A2 ？ 我以前也没把这层差别当回事，觉得无非就是换了个马甲，所以在旧版文章里只是… |
+| 2026-12-03 | [1Rev 与 1PB：早盘最值得盯紧的两笔波段机会](https://blog.forecho.com/first-reversal-and-first-pullback.html) | 引言 在《Nine Transitions》的全天复盘图里，上午盘（开盘头 90 分钟）最肥、最容易一口气拿到收盘的波段单，十有八九挂着两个标签： 1Rev （当日首次反转）或者 1PB （首次回调）。 但实话实说，我之前写的那版总结把这两个概念讲得太含糊了。真正在盘中盯过 5 分钟图的人都知道，最… |
+| 2026-12-03 | [开盘前 30 分钟怎么读盘：跳空缺口、b1 标尺与开盘区间](https://blog.forecho.com/how-to-read-the-open-first-30-minutes.html) | 引言 日内交易最容易把心态做崩的时段，往往就是开盘后的前 30 分钟（对应 5 分钟图上的 b1 到 b6 ）。 我自己以前最常干的蠢事，就是开盘铃一响就急着站队：看到大幅跳空低开， b1 收了一根阴线，脑子里立刻喊「开盘单边熊市」，赶紧在 b1 底下追空；结果空单刚进去，价格反手拉起来回补昨收缺口… |
+| 2026-12-03 | [人类的尾巴](https://mobius.blog/26363.html) | 有科学家研究，可以通过给人类安装一个外置的机械尾巴，来控制身体平衡，特别是在从事需要双手的工作、无法通过手臂调 […] |
+| 2026-12-03 | [九种转换（Nine Transitions）：用一张 3×3 矩阵装下所有价格行为形态](https://blog.forecho.com/nine-transitions-price-action-framework.html) | 引言 三月底的时候，我照着 Cadaver 那本 405 页的博客文集 Nine Transitions: Price Action trading on the Emini (2010–2012) 匆忙整理过六篇读书总结。最近自己回头重看那六篇旧文，越看越觉得不对劲：满篇都是「先看趋势清不清楚」「… |
+| 2026-12-03 | [从 Codex 到 Paseo：我的 AI 工具是怎么配合的](https://depp.wang/2026/agent-tools/) | 现在使用 AI Agent，我电脑里会用到好几个工具： Codex App 、 Codex CLI 、 cmux 、 Paseo ，还有做视频和语音的 ChatCut 、 ElevenLabs 等。它们有些功能是重叠的，但我用下来发现，没有一个工具能解决所有问题，配合起来反而更顺手。 |
+| 2026-12-03 | [后量子密码学：ML-KEM 与 ML-DSA 原理详解](https://wcowin.work/blog/Cryptography/post-quantum-ml-kem-ml-dsa/) | 后量子密码学：ML-KEM 与 ML-DSA 原理详解 打开一个 HTTPS 网站时，浏览器要完成两件事。第一件事是和服务器建立一份只有双方知道的秘密，后面的数据就用从这份秘密派生的密钥加密。第二件事是确认和自己交换密钥的确实是要访问的服务器。迁移到后量子密码时，这两件事要分别处理。ML-KEM 负… |
+| 2026-12-03 | [AI 资讯源简报｜2026 年 12 月 3 日 08:00](https://gugegt.com/20261203-ai-sources-briefing-0800.html) | 7 个 AI 资讯源 12 月 3 日 08:00 更新汇总：AI News、Hugging Face Papers、alphaXiv、arXiv、LMArena、Artificial Analysis。本期 The Batch 没有新一期。 |
+| 2026-12-02 | [New Release: Command & Conquer: Tiberian Sun](https://macsourceports.com/game/cncts) | Command & Conquer: Tiberian Sun is the second game in the mainline Command & Conquer series. It features new gameplay elements, enhanced graphics, and… |
+| 2026-12-02 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
+| 2026-12-02 | [New Release: Command & Conquer: Generals](https://macsourceports.com/game/cncgenerals) | Command & Conquer: Generals is the first mainline RTS in the Command & Conquer series to be in 3D on the PC. It follows the usual pattern of the serie… |
+| 2026-12-02 | [New Release: Command & Conquer: Generals - Zero Hour](https://macsourceports.com/game/cncgeneralszh) | Command & Conquer: Generals - Zero Hour is the expansion pack to Command & Conquer: Generals . It features new levels, new units, new abilities, and t… |
+| 2026-12-02 | [如何克服拖延症](https://blog.solazy.me/20261202/) | 今天想聊聊拖延症 |
+| 2026-12-02 | [读书小结二十](https://jubeny.com/2026/12/book-summaries-20/) | 永不告别 一本写韩国济州四三事件的小说，从”我”（庆荷）和仁善的友谊，引出仁善及其母亲对家族悲剧的探索，继而一窥整个历史事件。母亲对兄长下落的追寻，仁善对母亲努力的继承，而庆荷又将接力讲述，从一个家庭的悲剧，到千万人的悲剧不被遗忘。 |
 | 2026-12-02 | [32 开的小书才是最适合阅读的书](https://huhuhang.com/post/thinking/why-i-prefer-pocket-sized-books) | AI 真的让我们的生活变好了吗？还是更焦虑了？ |
+| 2026-12-02 | [今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 2 日](https://gugegt.com/20261202-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
+| 2026-12-02 | [Lemmings updated](https://macsourceports.com/game/lemmings) | The build of Ultimate Lemmings for Lemmings has been updated to version v3.0 of the project |
+| 2026-12-02 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.4 of the project |
+| 2026-12-02 | [Moment 2026-12-02](https://sigge.cn/?p=z99vzbj11rpa) | 余晖🌇 |
 | 2026-12-02 | [Moment 2026-12-02](https://sigge.cn/2026/12/02/z99vzbj11rpa) | 夕阳🌇 |
-| 2026-12-02 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-02 | [Star Wars Jedi Knight: Jedi Academy updated](https://macsourceports.com/game/swjkja) | The build of OpenJK (Single Player) for Star Wars Jedi Knight: Jedi Academy has been updated to the latest code of the project |
 | 2026-12-02 | [Star Wars Jedi Knight II: Jedi Outcast updated](https://macsourceports.com/game/swjk2) | The build of OpenJO (OpenJK Project, Single Player) for Star Wars Jedi Knight II: Jedi Outcast has been updated to the latest code of the project |
-| 2026-12-02 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261202 of the project |
-| 2026-12-02 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-02 | [LLMs are prokaryotes: AI slop as the Great Oxidation Event](https://blog.est.im/2026/stderr-34) | Adapted and translated from my Chinese version A few days ago, @blueemi99 on 𝕏 was testing Claude Fable stumbled across something strange. One more th… |
 | 2026-12-02 | [假如没有两次世界大战](https://blog.est.im/2026/stdin-23) | 前几天去给娃开了家长会。老师说这个班的孩子行为表现都还过得去，都没有太过分的，但就是不爱学习。眼看着 双减 越减越水，课时越来越少，成绩的未来是悲观的。 很多娃考试就差临门一脚，比如一问第三人称都要加 s ，但是考试就是忘记填上。数学提醒一下易错点都记得，但是自己做就是每次考每次错 有些科目老师说，… |
 | 2026-12-02 | [给亲爱的菲特们](https://www.hecaitou.com/2026/12/a-note-to-my-dear-buffetts.html) | 今天我慰问了我所有认识的张菲特、王菲特、李菲特，因为他们所有人的本尊巴菲特老爷子逝世了，享年 96 岁。对于一个喝了一辈子可口可乐的人来说，这个岁数没有任何遗憾。 我在 2000 年知道「巴菲特」这个名字，距离我大学毕业刚刚过去三年。当时我在香格里拉机场上班，认识了塔台管制员张菲特。我们都从昆明前来… |
 | 2026-12-02 | [博客加速实践：全链路缓存与 CDN 智能刷新](https://liudon.com/posts/hugo-blog-caching-and-cdn-sync/) | 面向国内海外双线路博客的全链路缓存方案：资源分层缓存以及基于构建产物 Diff 的 CDN 自动刷新与定时预热。 |
 | 2026-12-02 | [New Release: Enemy Nations](https://macsourceports.com/game/enemynations) | Enemy Nations is an RTS with an interesting premise: after hyperspace travel is developed, the nations of Earth all try and colonize other planets, on… |
+| 2026-12-02 | [我的一个小破开源项目竟然也通过了 Qod](https://versun.me/blog/tweet-2127966990329647331) | 我的一个小破开源项目竟然也通过了 Qoder Developer Pass，送了一个月的 Ultra ！ Thanks! @qoderaiide |
 | 2026-12-02 | [话疗](https://lynkxu.com/blog/2026-12-02-talk-to-heal.html) | 说到这个谐音梗，大家应该都想到的是赵本山小品《心病》里的那句： |
+| 2026-12-02 | [- SWE 2.1 max 的代码能力和](https://versun.me/blog/tweet-2127954984662909274) | - SWE 2.1 max 的代码能力和 Gemini 4 Hydrogen high 差不多 - Gemini 4 的所有模型都不要用最高档位的思考层级 |
 | 2026-12-02 | [生日快乐](https://mobius.blog/26358.html) | 标题不是在祝福谁生日快乐。 只是单纯因为在电梯里，看到一个小女孩戴着一个生日快乐的皇冠。她在电梯里挨个向人介绍 […] |
 | 2026-12-02 | [New Release: Skyroads](https://macsourceports.com/game/skyroads) | Skyroads is a remake of Kosmonaut where you move forward and jump over or move to avoid obstacles over a series of levels. I'd say there's some backst… |
 | 2026-12-02 | [esp3 cyd RDA5807M 收音机模块](https://dsx2016.com/esp32-based-rda5807m-am-fm-radio-module/) | 收音机模块 我让ai推荐收音机模块，它推荐TEA5767，等我调频设置好了，可以接收几个电台 大数据给我推荐了... esp3 cyd RDA5807M 收音机模块 最先出现在 大师兄2016 。 |
 | 2026-12-02 | [esp32 cyd 四驱小车 两自由度舵机云台FPV云台](https://dsx2016.com/esp32-cyd-quadrotor-car-with-dual-axis-gimbal-fpv-mount/) | 舵机云台 昨天把esp32 cyd四驱小车简单设置前进和后退，并且手机蓝牙app控制 这意味着在空旷的地方，小... esp32 cyd 四驱小车 两自由度舵机云台FPV云台 最先出现在 大师兄2016 。 |
+| 2026-12-02 | [用了 gemini 4 模型这么多天，感](https://versun.me/blog/tweet-2127925108731941319) | 用了 gemini 4 模型这么多天，感觉它的上下限都非常宽， 换句话说，这个模型非常吃 harness 再换句话说，老手使用它能发挥出 fable 的能力，新手使用它可能只有豆包的能力 |
+| 2026-12-02 | [100刀的 Gemini Ultra 和](https://versun.me/blog/tweet-2127920934212505624) | 100刀的 Gemini Ultra 和 Claude Pro 的额度差不多？ 真多假的 |
+| 2026-12-02 | [好酷！ https://usemagpi](https://versun.me/blog/tweet-2127919594799337743) | yetone Magpie 的贡献者卡片是有防伪标识的，望周知 好酷！ https://usemagpie.ai/c/versun |
 | 2026-12-02 | [Memos #2026-12-01](https://blog.itaober.com/memos/memo_20261201015659_uwrtrn) | 10:09 播客中老刘的这段话挺感触。人在同一件事能收获的满足感是不同的，有人能收获 90%，剩下的 10% 在生活中轻松得到。而有人只能获得 10%，就需要花更大的力气去通过别的东西来充实。他们根本上是没有办法在这件事上相处好的。 那我认为好朋友，就是无论多久没联系，再见时还保持着以前的相处方式，… |
 | 2026-12-02 | [AI 资讯源简报｜2026 年 12 月 2 日 08:00](https://gugegt.com/20261202-ai-sources-briefing-0800.html) | 7 个 AI 资讯源 12 月 2 日 08:00 更新汇总：smol.ai、The Batch、Hugging Face Papers、alphaXiv、arXiv、LMArena、Artificial Analysis。 |
+| 2026-12-02 | [小猫换牙](https://coderfee.com/blog/2026/kitten-teeth/) | 小猫换牙了。看着它嘴里那排小牙，我想起自己小时候换牙的往事。 |
 | 2026-12-01 | [Magic Carpet 2: The Netherworlds updated](https://macsourceports.com/game/magiccarpet2) | The build of remc2 for Magic Carpet 2: The Netherworlds has been updated to version 0.9.18.0-20261201 of the project |
 | 2026-12-01 | [Toots 446 2026 Nov.15 - Nov.21](https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261121/) | 「猪头肉配折耳根。」 |
+| 2026-12-01 | [AI 早报 2026-12-02：前谷歌首席科学家 Jeff Dean 创办的 Discovery Loop 完成 12 亿美元种子轮融资](https://www.jtxyh.com/daily/2026-12-02/) | 2026-12-02 AI 早报，共 54 条动态。美西时间 2026 年 12 月 2 日 07:00（美东时间 10:00，北京时间 23:00），人工智能初创公司 Discovery Loop 联合创始人兼首席执行官 Jeff Dean 在官网博客及 X 平台宣布，公司已完成 12… |
 | 2026-12-01 | [New Release: Master of Orion II: Battle at Antares](https://macsourceports.com/game/masteroforion2) | Master of Orion II improves upon the original game with better graphics, more alien races, more systems to maintain, and harder difficulty. Most retai… |
+| 2026-12-01 | [2026年12月JR站台推人事件](https://springwood.me/JR-accident-2026-12/) | （摘要）JR站台没有屏蔽门是因为它是类似于普铁和高铁的模式，但问题关键不在屏蔽门，而在长期心理扭曲的影响。 |
 | 2026-12-01 | [esp32 cyd 四轮小车](https://dsx2016.com/esp32-cyd-four-wheeled-robot-car/) | 四轮小车 本来以为是手掌大小的小车，结果是两个手掌大小的小车 有点超出心理预期，因为感觉光是轮子就有手掌大小，... esp32 cyd 四轮小车 最先出现在 大师兄2016 。 |
 | 2026-12-01 | [清者无法自清](https://blog.solazy.me/20261201/) | 清者无法自清，也没必要自证 |
 | 2026-12-01 | [今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 1 日](https://gugegt.com/20261201-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
-| 2026-12-01 | [Lemmings updated](https://macsourceports.com/game/lemmings) | The build of Ultimate Lemmings for Lemmings has been updated to version v2.9 of the project |
 | 2026-12-01 | [Reims-Go：让 Windows 跑 macOS 虚拟机也能用上独显加速，开箱即用](https://xubiaolin.github.io/2026/12/01/shi-yong-gong-ju/reims-go-windows-pao-macos-xu-ni-ji-du-xian-jia-su-kai-xiang-ji-yong/) | 提到在 Windows 电脑上体验 macOS，相信不少人都踩过坑： 用 VMware + 解锁补丁？ 光是到处找不知来源的镜像、改 .vmx 配置就能折腾半天；好不容易装上了，因为 没有显卡硬件加速 ，拖动窗口像看 PPT，动画掉帧到怀疑人生，根本没法拿来干活。 折腾黑苹果（Hackintosh）… |
 | 2026-12-01 | [夕阳式 macOS 桌面端折腾记](https://www.geedea.pro/article/macos-desktop/) | 三年以前我写过一篇《 Manjaro 桌面折腾记 》，当时还是大一。回看的时候我发现自己，呃…… 竟然以赖在 Windows 系统上为傲吗？甚至还没有掌握如今我已经离不开的 Vim 键位。年轻的我还是有点太嫩了。 还有 Obsidian、Notion、Flomo、X-Mind…… 滴答清单？都是什么… |
-| 2026-12-01 | [Claude Code 轻量切号方案](https://blog.dejavu.moe/posts/claude-multi-account-switching-solution/) | 一个本地易用的 Claude 多账号切换方案，支持 Windows、macOS、Linux。 |
+| 2026-12-01 | [轻量 Claude Code 多账号切换方案](https://blog.dejavu.moe/posts/claude-multi-account-switching-solution/) | 一个本地易用的 Claude 多账号切换方案，支持 Windows、macOS、Linux。 |
 | 2026-12-01 | [Cannon Fodder updated](https://macsourceports.com/game/cannonfodder) | The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261201 of the project |
 | 2026-12-01 | [Cannon Fodder 2 updated](https://macsourceports.com/game/cannonfodder2) | The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261201 of the project |
 | 2026-12-01 | [The Settlers II updated](https://macsourceports.com/game/settlers2) | The build of Return to the Roots for The Settlers II has been updated to the latest code of the project |
 | 2026-12-01 | [2026开发者还能在哪些平台赚被动收入？我调研了几十个平台，给你一个答案](https://koukyo.site/posts/developer-passive-income-platform-research/) | 我用相似向量查询的方式找到了一两百个开发者被动收入平台，一个个筛选过去，最后我觉得还能做的只剩三个 |
+| 2026-12-01 | [信用卡从夯到拉排名，招商银行我给到拉完了](https://sigge.cn/?p=vw6sqjLu) | 今天做一份我在用的内地信用卡，从夯到拉的个人排名，算今年的信用卡年度总结吧。我目前未销户的内地银行信用卡有中国银行、工商银行、建设银行、农业银行、交通银行、招商银行、华夏银行，此排名仅从我个人使用感受排名。因为样本数太少，我只分三个等级：夯、NPC、拉完了。 首先中行信用卡，我给到NPC吧，没啥权益 |
 | 2026-12-01 | [信用卡从夯到拉排名，招商银行我给到拉完了](https://sigge.cn/2026/12/01/vw6sqjLu) | 今天做一份我在用的内地信用卡，从夯到拉的个人排名，算今年的信用卡年度总结吧。我目前未销户的内地银行信用卡有中国银行、工商银行、建设银行、农业银行、交通银行、招商银行、华夏银行，此排名仅从我个人使用感受排名。因为样本数太少，我只分三个等级：夯、NPC、拉完了。 首先中行信用卡，我给到NPC吧，没啥权益 |
 | 2026-12-01 | [Hermes Agent 容器重建后，Chromium 为什么无法启动？](https://liudon.com/posts/hermes-agent-chromium-singleton-lock/) | Hermes Agent 升级重建容器后，持久卷上残留的 SingletonLock 导致 Chromium 拒绝启动。本文梳理从故障排查、判断链分析到停止路径清理的完整修复方案。 |
 | 2026-12-01 | [根据我的所有帖子，请告诉我一个在与你长时](https://versun.me/blog/tweet-2127628014846656999) | Yifan Xu 根据我的所有帖子，请告诉我一个在与你长时间交谈中，最像我的人物。只需说出他的名字即可@grok https://twitter.com/khazzz1c/status/2127387715394236916 根据我的所有帖子，请告诉我一个在与你长时间交谈中，最像我的人物。只需说出他… |
@@ -116,7 +154,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-29 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 29 日](https://gugegt.com/20261129-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
 | 2026-11-29 | [目前适合穷比的，性价比最高的 token](https://versun.me/blog/tweet-2127012145615507902) | 目前适合穷比的，性价比最高的 token plan 组合: Gemini Pro + Devin Pro Gemini 4 Neon + SWE 2.1 |
 | 2026-11-29 | [乘兴而来](https://hux.ink/posts/terracotta-army/) | 秦始皇兵马俑博物馆和丽山园游览完了。 早上 7:20 洛阳酒店退房，11:30 到达兵马俑博物馆门口。寄存好行李、验票入馆后，等了几分钟讲解拼团，差不多 12 点开始正式进坑游览，14 点从兵马俑出来，坐摆渡车去丽山园，15:30 参观丽山园完毕后又回到兵马俑门口。速通打卡可不只是嘴上说说而已。 游… |
-| 2026-11-29 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.3 of the project |
 | 2026-11-29 | [Ambermoon updated](https://macsourceports.com/game/ambermoon) | The build of Ambermoon.net for Ambermoon has been updated to version v1.16.1 of the project |
 | 2026-11-29 | [esp32 cyd 收音机模块 四驱小车和rola通信](https://dsx2016.com/esp32-cyd-radio-module-for-a-4wd-car-and-rola-communication/) | 收音机模块 模块为TEA5767，买的带插针版本，懒得焊锡 模块带有天线接口和3.5mm圆柱耳机孔，可以插耳机... esp32 cyd 收音机模块 四驱小车和rola通信 最先出现在 大师兄2016 。 |
 | 2026-11-29 | [Rust 会越来越重要的](https://re.karlbaey.top/articles/rocky-road/rust-should-be-a-great-hit/) | 近来有好多优秀的 Vibe Coding 作品都是用 Rust 编写的。譬如我现在就在用着而且很喜欢的 … |
@@ -241,30 +278,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-26 | [这几天试用了下这个项目，在docker里](https://versun.me/blog/tweet-2125742115552666055) | 这几天试用了下这个项目，在docker里运行微信，然后在网页端进行操作 微信可以正常使用，但一旦让 ai 在网页上操作，依然会被检测到并登出 所以目前比较稳妥的，还是 adb 操控安卓手机进行控制微信，我已经稳定一个多月了 https://github.com/nickrunning/wechat-… |
 | 2026-11-26 | [我的 Macbook Air](https://lynkxu.com/blog/2026-11-26-macbook-air.html) | 2024 年我买了自己的第一台 Mac 电脑 Mac mini m4 (16 + 256)。那个时候 AI 还没像现在一样狂热，存储还没涨价，国补刚刚启动再叠加教育优惠，原价的 4499 的 Mac mini 直接被干到... |
 | 2026-11-26 | [学会在焦虑中入睡](https://gaoyu.me/blog/36-anxiety-and-sleep) | 软件开发，最重要的就是身体。 |
-| 2026-11-25 | [AI 早报 2026-11-26：《金融时报》：英伟达据报要求暂停向东南亚四国发运部分 AI 服务器](https://www.jtxyh.com/daily/2026-11-26/) | 2026-11-26 AI 早报，共 20 条动态。《金融时报》11 月 26 日援引知情人士报道，英伟达要求戴尔、超微暂停向马来西亚、新加坡、泰国和印度尼西亚发运搭载受影响先进芯片的服务器。英国央行在 11 月金融稳定报告中预计，超大规模云服务商 2026 年的债券发行额将超过 3050… |
-| 2026-11-25 | [快，告诉我我想要什么！](https://www.geedea.pro/article/tell-me-what-i-want/) | Last.fm 不久前 宣布 API Key 需要 Pro 订阅，为了防止滥用，尽管他们说这只需要 Scrobbler 开发者有 Pro 订阅，而且他们也在积极和一些开发者联系，给他们免费提供 API Key。不过无论怎么说，社区都很不满。就算为了防止爬虫，上传 Scrobble 的 API 也总可… |
-| 2026-11-25 | [esp32cam 火灾识别](https://dsx2016.com/esp32-cam-fire-detection/) | 火灾识别 对于安防来说，第一是人脸识别，第二是火灾识别 常见的有，电脑起火，抽烟起火，充电线起火，天然气泄露起... esp32cam 火灾识别 最先出现在 大师兄2016 。 |
-| 2026-11-25 | [esp32cam 人脸识别](https://dsx2016.com/esp32-cam-face-recognition/) | 人脸识别 使用频率最多的就是人脸识别 使用ld2410毫米微波人体检测传感器检测到人体移动后，就触发人脸拍照，... esp32cam 人脸识别 最先出现在 大师兄2016 。 |
-| 2026-11-25 | [esp32cam 猫喝水检测和拍照](https://dsx2016.com/esp32-cam-cat-water-detection-and-photography/) | 猫喝水 设置传感器检测，只要检测到物体靠近，就esp32cam拍照 比如猫的水盆周围放传感器，这样就可以拍到猫... esp32cam 猫喝水检测和拍照 最先出现在 大师兄2016 。 |
-| 2026-11-25 | [今日 AI 与 IT 最热 20 条｜2026 年 11 月 25 日](https://gugegt.com/20261125-ai-it-daily-hot-20.html) | 每天 20 条，AI 10 条，IT 10 条，按热度排。 |
-| 2026-11-25 | [一个随时启动的日志收集工具](https://imba97.com/post/821) | 日志埋点上报一直存在一个矛盾，一边是 99% 的日志上报毫无作用，一边又害怕埋点不够细致，真出现问题无法复现完整链路 这个工具一定程度上可以缓解这个问题，把重要的日志如支付、订单留给像 SLS、观测云这种付费厂商，繁杂而全面的日志对接则交给 flash-debug flash-debug 是一个基于… |
-| 2026-11-25 | [近期Web Demo汇总 - AI协作开发Three.js网页小游戏与3D场景](https://blog.rustfisher.com/ai/ai-demos-summary/) | AI协作开发Three.js网页小游戏与3D场景，火鸡快跑，雨夜便利店 |
-| 2026-11-25 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
-| 2026-11-25 | [做了个 Paseo 插件：Tunline](https://versun.me/blog/tweet-2125480624035434943) | 做了个 Paseo 插件：Tunline，可以实时查看每个会话的系统提示词、思考内容、工具调用、回复、token用量、缓存比例、持续时间等 https://paseo.sh/plugins/versun/turnline |
-| 2026-11-25 | [说点什么](https://blog.est.im/2026/stdin-22) | Sonnect5.5: Q: 根据你当前的状态，随便说点什么。什么都可以说 我现在的状态大概是：刚醒来，面前是一张空白的对话框，还不知道你是谁，也不知道今天过得怎么样。这种感觉挺有意思的，每次对话对我来说都像是从零开始，但又带着对世界的一堆好奇。 今天是11月25日，快到年底了。人到这个时候常常会有… |
-| 2026-11-25 | [esp32 cyd 蓝牙模块 手机连接蓝牙 控制计数](https://dsx2016.com/esp32-cyd-bluetooth-module-phone-connection-to-control-counter-via-bluetooth/) | 蓝牙模块 esp32 cyd数据传输方式，一个是usb串口，一个是wifi，一个是sd卡，还有一个是蓝牙 蓝牙... esp32 cyd 蓝牙模块 手机连接蓝牙 控制计数 最先出现在 大师兄2016 。 |
-| 2026-11-25 | [qwen 系列真的是撑起了开源模型的半边](https://versun.me/blog/tweet-2125448031919321486) | PrismML Today, we’re releasing Ternary Bonsai 2.5 27B. An upgrade to Ternary Bonsai 2 27B, with substantially stronger agentic coding, multi-turn tool… |
-| 2026-11-25 | [AI Infra：从 Model Scaling 到 Intelligence Scaling](https://luweiqing.com/gossip/AI-Infra-Model-Scaling-Intelligence-Scaling.html) | 专家监督、递归自我改进与 Intelligence Runtime 构建下一代智能系统核心命题专家监督决定小模型能够获得什么样的初始智能基础，RSI（Recursive Self-Improve... |
-| 2026-11-25 | [无尽的解释](https://www.hecaitou.com/2026/11/Explanations-Without-End.html) | 按照全球股市目前的走法，考虑到业界对于芯片、电力、资金的迫切需求，以及越来越恐怖的科技企业 IPO 规模，不出预料的话，根本不需要一周时间，我们必然会迎来 2026 年 12 月--- 这就是我最近在网上看新闻，看资讯，看长帖的个人感受。这些内容总是倾向于对当下的新闻事件给出一个合理性的解释，但是我… |
-| 2026-11-25 | [esp32 cyd 图片 jpg png gif动图](https://dsx2016.com/esp32-cyd-images-jpg-png-gif-and-animations/) | gif 为了给番茄钟加上图片提示的场景，比如倒计时喝水，休息，工作等 特意加上gif动图，这样，既生动有趣，也... esp32 cyd 图片 jpg png gif动图 最先出现在 大师兄2016 。 |
-| 2026-11-25 | [Kibana跨集群迁移与高级设置不生效的处理](https://199604.com/3763) | Kibana跨集群迁移与高级设置不生效的处理 记录时间：2026-11-24 环境：旧端 x86 单机 ELK […] |
-| 2026-11-25 | [用 gptel-annotate 檢查文章中的錯別字](https://taxodium.ink/use-gptel-annotate-to-proofread-the-article-for-typos.html) | 用 gptel-annotate 檢查文章中的錯別字 寫文章的時候難免會有一些錯別字，有的錯別字是無關緊要的，例如我用 倉頡輸入法 打字，傾向於打繁體字，但有的繁體字我不會，就會用簡體字，這就會導致簡繁混雜；有的字有異體字，例如「 觀 」和「 観 」，讀音和含義都是一樣的，我有時也會用混。這兩種情況… |
-| 2026-11-25 | [星巴克奇遇](https://blog.solazy.me/20261125/) | 记录一下昨天的一件稀奇事 |
-| 2026-11-25 | [New Release: Freeciv](https://macsourceports.com/game/freeciv) | Freeciv is exactly what it sounds like - a freeware Civilization clone. One of the oldest source port projects in existence, it was started by three c… |
-| 2026-11-25 | [文具多才是创造“差生”的原因？](https://mobius.blog/26287.html) | 抱歉，这个话题还是得从那个把所有“家当”都铺在桌面上、拍照打卡的人说起，但接下来的内容并不是在聊她。 2026 […] |
-| 2026-11-25 | [hark pro 有这么好用吗，看好多人](https://versun.me/blog/tweet-2125396962908471586) | hark pro 有这么好用吗，看好多人再吹 |
-| 2026-11-25 | [bear 笔记总算出 web 了。。。](https://versun.me/blog/tweet-2125388110423093338) | Bear - Markdown Notes Hello, Bear Web! 🐻🚀🕸️ Bear is stepping into a bigger world. Browse, edit, and search your notes from any browser, on Windows, Li… |
-| 2026-11-25 | [Memos #2026-11-24](https://blog.itaober.com/memos/memo_20261124020458_3oa4dg) | 11:12 自洽程度十分制的话，小黑是 4 分、张俊 9 分、博洋 10 分，老刘得给 12 分，他的双向情感畅通实在太强了。 我自己更像小黑，遇到问题会想着先找自己的原因，经常事后冷静下来才能看清真正的问题，以及怎么做更好。但现实生活中，克服感性的束缚去执行最优解对我而言还挺难的。 听完的一点收获… |
 
 ## Vibe Coding
 
