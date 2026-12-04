@@ -27,6 +27,19 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-04 | [逃离直男大省](https://www.geedea.pro/article/bye-shandong/) | 我怎么又搬家了？ 不到五个月前 ，我从重庆的出租屋搬到了济南。之所以是出租屋而不是学校宿舍，是因为我在 去年五月 成为了走读生（顺带一提那篇文章的怨气太重，现在我都不太受得了）。这次是从济南搬到北京，还没毕业就提前开始北漂，有点不知道是命苦还是兴奋。 正式开始之前写插入一段话。我最近为搬家忙得焦头烂… |
+| 2026-12-04 | [wordpress独立博客外部链接索引](https://dsx2016.com/external-backlink-index-for-independent-wordpress-blogs/) | 外部链接 wordpress独立博客之所以独立，是因为对搜索引擎，新网站都会进入几个月的考察期 没有外部链接的... wordpress独立博客外部链接索引 最先出现在 大师兄2016 。 |
+| 2026-12-04 | [今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 4 日](https://gugegt.com/20261204-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
+| 2026-12-04 | [wordpress独立博客发布数量和内容质量](https://dsx2016.com/publication-volume-and-content-quality-on-independent-wordpress-blogs/) | 独立博客 首先，折腾wordpress独立博客的意义是什么？ 意义就是平台不能说的，独立博客可以说，哪怕不收录... wordpress独立博客发布数量和内容质量 最先出现在 大师兄2016 。 |
+| 2026-12-04 | [用 git-filter-repo 拆分仓库历史](https://www.wdssmq.com/post/20221027545.html) | 有时需要把一个大仓库中的插件或子目录拆出来，作为独立仓库继续维护。 git-filter-repo 可以筛选历史记录中的指定路径，并按需保留、改写或移除目录层级。 安装 git-filter-repo 仓库如下，怎么安装问 AI 吧，这篇文章也是 AI 整理的…… newren/git-filter… |
+| 2026-12-04 | [Lemmings updated](https://macsourceports.com/game/lemmings) | The build of Ultimate Lemmings for Lemmings has been updated to version v3.0.1 of the project |
+| 2026-12-04 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.5 of the project |
+| 2026-12-04 | [wordpress博客一些常见的问题汇总](https://dsx2016.com/common-wordpress-blog-issues-and-solutions/) | 子域名 如果你有一个sass网站和一个博客，是用主域名把两个放在一起 比如 主域名是业务站，然后xxx.com... wordpress博客一些常见的问题汇总 最先出现在 大师兄2016 。 |
+| 2026-12-04 | [又被大 A 焦作人](https://hux.ink/posts/a-chu/) | 叕是极度扫兴的一天，尤其是周五这种走法，跌一天相当于跌三天。今天的水花真是壮观，上午十点我还在笑嘻嘻，下午两点 MMP。 只能又一次重复：「A股在让人失望这件事上从来没有让人失望过」。 9 月底刚割肉离场，这一轮的持仓是从 10 月最后一天抄底充值 159967 开始的。第一波在双十一前后落袋，刚好… |
+| 2026-12-04 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
+| 2026-12-04 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261204 of the project |
+| 2026-12-04 | [静态网站通过代设置谷歌分析](https://dsx2016.com/setting-up-google-analytics-for-static-websites/) | 谷歌分析 光只顾着聊wordpress，突然想起来我的工具站是一个自己开发的静态网站 提交了谷歌站长，但是还没... 静态网站通过代设置谷歌分析 最先出现在 大师兄2016 。 |
+| 2026-12-04 | [5个喝咖啡的习惯](https://www.uncoverman.com/daily-coffee-habits.html) | 平时喝咖啡，主要是为了水替和提神，以及第三空间。工作日偶尔想喝了会点一杯，周末一般是去咖啡馆才会喝。目前有一些喝咖啡的小习惯。 # 习惯 1：下午喝咖啡 我通常在下午喝咖啡。 以前没有在意时段，喝了几次，常常喝完胃都会痛，感觉身体是咖啡不耐受。 试了多次后，总结发现，只要当天水摄入不多，喝完就会胃痛… |
 | 2026-12-04 | [wordpress独立博客seo一开始就需要完成的事情](https://dsx2016.com/first-things-to-do-for-wordpress-blog-seo/) | wordpress博客设置 以下是本文的操作记录 安装搭建好wordpress独立博客之后，域名访问wordp... wordpress独立博客seo一开始就需要完成的事情 最先出现在 大师兄2016 。 |
 | 2026-12-04 | [wordpress独立博客和astrojs静态博客对比](https://dsx2016.com/comparing-wordpress-self-hosted-blogs-and-astro-js-static-sites/) | 博客对比 我有一个独立博客使用astrojs，因为我需要把它部署到免费的cloudflare pages上，a... wordpress独立博客和astrojs静态博客对比 最先出现在 大师兄2016 。 |
 | 2026-12-04 | [别人也是那么想我的](https://www.hecaitou.com/2026/12/others-think-the-same-of-me.html) | 我读过许多金刚乘的小故事，其中有一个让我印象深刻。故事说，有一位非常虔敬的弟子，多年来一直侍奉在上师左右。周围的人发现了一件很奇怪的事：他对自己上师如此熟悉，却从来没有听过他在人前评价过一句。不止是一句坏话都没有，许多年来连一句好话也没有。 人们就去问他，这位弟子回答说：我只是个凡俗之人，我的眼睛并… |
@@ -42,6 +55,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-03 | [Minimax 雄起了？ 这跑分看起来和](https://versun.me/blog/tweet-2128622297988956472) | MiniMax (official) Introducing MiniMax M4: Scaling Intelligence Under Compute Constraints 2.74T parameters. 66B active. 1M context. Beyond a Single Ch… |
 | 2026-12-03 | [文件末尾到底要不要空一行？](https://blog.mxdyeah.com/post/eof-newline-why-it-matters) | 结论：大多数文本文件和代码文件，末尾应该有一个换行符，而且最好恰好只有一个。注意，这里说的不是“空一行”，而是“最后一行以换行符结束”。这两个说法看着差不多，实际含义不太一样。文件末尾有一个换行... |
 | 2026-12-03 | [可能不可能](https://tianheg.co/posts/possible-impossible/) | 可能不可能 04 Dec, 2026 你不可能一夜暴富 你可能一年攒够一次旅行的钱 不可能每件事都做好 你可能挑几件事把它做好 你不可能是世界上最幸福的人 你可能比昨天更快乐 你不可能速成你想做的事情 你可能每天点滴累积，时间越长越能掌握你想做的事情 可是，你没有做到——每天让自己进步 为什么呢 因… |
+| 2026-12-03 | [AI 早报 2026-12-04：白宫与六家 AI 巨头定下安全期限：年底前配齐外部审计，明年 1 月底完成内控审查](https://www.jtxyh.com/daily/2026-12-04/) | 2026-12-04 AI 早报，共 20 条动态。白宫 12 月 4 日表示，特朗普政府 AI 工作组当天与签署《AI 协议》的企业代表会面，敲定了协议落地的具体时间表。澳大利亚超大规模数据中心运营商 AirTrunk 12 月 4 日宣布，计划在日本新增投资约 3 万亿日元（约 200 亿美元）… |
 | 2026-12-03 | [与 AI 结对编程](https://zhangke.space/%e4%b8%8e-ai-%e7%bb%93%e5%af%b9%e7%bc%96%e7%a8%8b/?utm_source=rss&utm_medium=rss&utm_campaign=%25e4%25b8%258e-ai-%25e7%25bb%2593%25e5%25af%25b9%25e7%25bc%2596%25e7%25a8%258b) | 今年同时做了很多个项目，其中有一些是公司的，也有一些是自己的，大部分的代码都还是手写，但有些赶工期的项目使用 […] |
 | 2026-12-03 | [我要一生修行的功课：合，合作，合人](https://wenfeixiang.com/2026/12/tongzhougongjitianxiakuan/) | 今年参加了相识多年的扁鹊老师的“穿越周期学院”系列课程，主要围绕企业转型、进退转守迁、穿越周期、商业排列等开展 […] |
 | 2026-12-03 | [富士胶片模拟x-T3第三方滤镜更新](https://www.quji.org/archives/8989?pk_campaign=feed&pk_kwd=%25e5%25af%258c%25e5%25a3%25ab%25e8%2583%25b6%25e7%2589%2587%25e6%25a8%25a1%25e6%258b%259fx-t3%25e7%25ac%25ac%25e4%25b8%2589%25e6%2596%25b9%25e6%25bb%25a4%25e9%2595%259c%25e6%259b%25b4%25e6%2596%25b0) | 我也是在b站看到的，有大神做了出来富士胶片模拟，刚好我有一台吃灰的富士相机，刚好是X-T3，按照视频教程，成功了，也属于是亲测，买富士相机不就是买的滤镜吗？特别强调，这个文章是我自己看的，你要是死机了我不负责哦。 |
@@ -51,7 +65,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-03 | [今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 3 日](https://gugegt.com/20261203-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
 | 2026-12-03 | [Hark Pro 的 CEO 太拼了吧，](https://versun.me/blog/tweet-2128447396158033996) | Hark Pro 的 CEO 太拼了吧，为了证明 Hark 的数据安全问题，都上测谎仪了😂，第一次见到这么认真的 CEO https://www.youtube.com/watch?v=tWBmrlKqlRs |
 | 2026-12-03 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
-| 2026-12-03 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261203 of the project |
 | 2026-12-03 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-03 | [esp32 cyd RDA5807M 收音机模块 固件编译](https://dsx2016.com/esp32-cyd-rda5807m-radio-module-firmware/) | rda5807m 今天模块快递到了，可以开始调试第二个收音机模块rda5807m 看看电台会不会比之前的多和清... esp32 cyd RDA5807M 收音机模块 固件编译 最先出现在 大师兄2016 。 |
 | 2026-12-03 | [为什么看对了方向还是亏钱：从 MAE 止损数据、两次出局原则到挂单即忘](https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html) | 引言 整本《Nine Transitions》最打动我的部分，其实不是前面那些精巧的 A2 或 W1P 形态，而是原书第一章占了整整 55 页篇幅的「交易心理学与执行护栏」（第 34–88 页），外加后面他拿自己上百笔实盘交割单算出来的止损统计。 交易做久了的人，几乎都掉进过同一个让人抓狂的怪圈：收… |
@@ -79,8 +92,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-02 | [读书小结二十](https://jubeny.com/2026/12/book-summaries-20/) | 永不告别 一本写韩国济州四三事件的小说，从”我”（庆荷）和仁善的友谊，引出仁善及其母亲对家族悲剧的探索，继而一窥整个历史事件。母亲对兄长下落的追寻，仁善对母亲努力的继承，而庆荷又将接力讲述，从一个家庭的悲剧，到千万人的悲剧不被遗忘。 |
 | 2026-12-02 | [32 开的小书才是最适合阅读的书](https://huhuhang.com/post/thinking/why-i-prefer-pocket-sized-books) | AI 真的让我们的生活变好了吗？还是更焦虑了？ |
 | 2026-12-02 | [今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 2 日](https://gugegt.com/20261202-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
-| 2026-12-02 | [Lemmings updated](https://macsourceports.com/game/lemmings) | The build of Ultimate Lemmings for Lemmings has been updated to version v3.0 of the project |
-| 2026-12-02 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.4 of the project |
 | 2026-12-02 | [Moment 2026-12-02](https://sigge.cn/?p=z99vzbj11rpa) | 余晖🌇 |
 | 2026-12-02 | [Moment 2026-12-02](https://sigge.cn/2026/12/02/z99vzbj11rpa) | 夕阳🌇 |
 | 2026-12-02 | [Star Wars Jedi Knight: Jedi Academy updated](https://macsourceports.com/game/swjkja) | The build of OpenJK (Single Player) for Star Wars Jedi Knight: Jedi Academy has been updated to the latest code of the project |

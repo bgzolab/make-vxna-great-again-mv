@@ -1,5 +1,96 @@
 [
   {
+    "title": "逃离直男大省",
+    "url": "https://www.geedea.pro/article/bye-shandong/",
+    "date": "2026-12-04T15:22:52Z",
+    "description": "我怎么又搬家了？ 不到五个月前 ，我从重庆的出租屋搬到了济南。之所以是出租屋而不是学校宿舍，是因为我在 去年五月 成为了走读生（顺带一提那篇文章的怨气太重，现在我都不太受得了）。这次是从济南搬到北京，还没毕业就提前开始北漂，有点不知道是命苦还是兴奋。 正式开始之前写插入一段话。我最近为搬家忙得焦头烂额，没时间打理 iiwd 的事情，也没时间写文章谈我对社群的构想和理念。如果你对独立万维网（indie web）感兴趣，可以到网站上看看。另外，我们的第一次 主题活动 也开启了，类似 IndieWeb Carnival ，但投稿形式不限于博客文章，欢迎参加！ 乏味的生活 济南是座老派的城市，老派到出租车广告全是辅导班、高考复读和考研考公班。其实我想用「无聊」这个词，因为我在这四个月里从不出门，完全不知道去哪儿。我对大明湖、趵突泉和各种泉水景点完全不感兴趣。从我家窗户就能看到泰山的某条山脉，我也从来没去爬过。唯一感兴趣的是山东美术馆，但不知道为什么我一直没打起劲儿去看。 兴许我和这座城市没能对上电波吧。不知道是生活环境还是工作给我带来的影响，我的生活也变得乏味了，我甚至连续两三个月都没有用 V",
+    "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "wordpress独立博客外部链接索引",
+    "url": "https://dsx2016.com/external-backlink-index-for-independent-wordpress-blogs/",
+    "date": "2026-12-04T12:48:57Z",
+    "description": "外部链接 wordpress独立博客之所以独立，是因为对搜索引擎，新网站都会进入几个月的考察期 没有外部链接的... wordpress独立博客外部链接索引 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 4 日",
+    "url": "https://gugegt.com/20261204-world-ai-it-daily-hot-30.html",
+    "date": "2026-12-04T12:30:00Z",
+    "description": "每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。",
+    "source_root_domain": "gugegt.com"
+  },
+  {
+    "title": "wordpress独立博客发布数量和内容质量",
+    "url": "https://dsx2016.com/publication-volume-and-content-quality-on-independent-wordpress-blogs/",
+    "date": "2026-12-04T12:26:52Z",
+    "description": "独立博客 首先，折腾wordpress独立博客的意义是什么？ 意义就是平台不能说的，独立博客可以说，哪怕不收录... wordpress独立博客发布数量和内容质量 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "用 git-filter-repo 拆分仓库历史",
+    "url": "https://www.wdssmq.com/post/20221027545.html",
+    "date": "2026-12-04T12:24:31Z",
+    "description": "有时需要把一个大仓库中的插件或子目录拆出来，作为独立仓库继续维护。 git-filter-repo 可以筛选历史记录中的指定路径，并按需保留、改写或移除目录层级。 安装 git-filter-repo 仓库如下，怎么安装问 AI 吧，这篇文章也是 AI 整理的…… newren/git-filter-repo: Quickly rewrite git repository history (filter-branch replacement) https://github.com/newren/git-filter-repo 提取目录并调整路径 先设置插件名并克隆核心仓库，再按需求选择一种过滤方式执行。以下示例会把插件目录放到仓库根目录下的同名目录；其他两种方式请替换最后的过滤命令，不要连续执行。 PLUGINNAME=\"Gravatar\" git clone git@github.com:zblogcn/zblogphp.git \"zbp${PLUGINNAME}\" cd \"zbp${PLUGINNAME}\" # 筛选插件目录，并将它移动到新仓库根目录下的同名目录 git filte",
+    "source_root_domain": "wdssmq.com"
+  },
+  {
+    "title": "Lemmings updated",
+    "url": "https://macsourceports.com/game/lemmings",
+    "date": "2026-12-04T12:13:10Z",
+    "description": "The build of Ultimate Lemmings for Lemmings has been updated to version v3.0.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Total Annihilation updated",
+    "url": "https://macsourceports.com/game/totalannihilation",
+    "date": "2026-12-04T12:13:09Z",
+    "description": "The build of Open Annihilation for Total Annihilation has been updated to version v0.9.5 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "wordpress博客一些常见的问题汇总",
+    "url": "https://dsx2016.com/common-wordpress-blog-issues-and-solutions/",
+    "date": "2026-12-04T11:13:50Z",
+    "description": "子域名 如果你有一个sass网站和一个博客，是用主域名把两个放在一起 比如 主域名是业务站，然后xxx.com... wordpress博客一些常见的问题汇总 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "又被大 A 焦作人",
+    "url": "https://hux.ink/posts/a-chu/",
+    "date": "2026-12-04T10:56:43Z",
+    "description": "叕是极度扫兴的一天，尤其是周五这种走法，跌一天相当于跌三天。今天的水花真是壮观，上午十点我还在笑嘻嘻，下午两点 MMP。 只能又一次重复：「A股在让人失望这件事上从来没有让人失望过」。 9 月底刚割肉离场，这一轮的持仓是从 10 月最后一天抄底充值 159967 开始的。第一波在双十一前后落袋，刚好把买 MacBook Pro 和双十一的花销赚了回来。当时嘴上还说着知足，但赌狗的话怎么能信呢——眼看 159967 调头往东南方向去，手又痒了。从 0.496 一路跌、一路补，跌到 0.440 就把仓位全打满了，满融满仓。 在一路买买买的时候，我还故作镇定，心里想着你继续跌吧，我还有几张年化 3% 的利率券，可以提用子弹继续加杠杆。人家说不要加杠杆，我全是杠杆。 可心里想是一回事，真到了盘面上又是另一回事。真跌到 0.430 的时候，毫无意外地慌了。11 月 25 日那天，慌不择路，在 0.437 割掉了一半。 两天后，在洛阳旅行途中，神经病 A 股千股涨停，一把回本。不割那一半的话，小半年工资。 进入 12月，把 159967 清仓了，转头抄了点太辰光，但还没吃上大肉，就急匆匆卖飞了。顶",
+    "source_root_domain": "hux.ink"
+  },
+  {
+    "title": "Might and Magic VII: For Blood and Honor updated",
+    "url": "https://macsourceports.com/game/mightandmagic7",
+    "date": "2026-12-04T09:21:49Z",
+    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-04T09:18:16Z",
+    "description": "The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261204 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "静态网站通过代设置谷歌分析",
+    "url": "https://dsx2016.com/setting-up-google-analytics-for-static-websites/",
+    "date": "2026-12-04T09:07:15Z",
+    "description": "谷歌分析 光只顾着聊wordpress，突然想起来我的工具站是一个自己开发的静态网站 提交了谷歌站长，但是还没... 静态网站通过代设置谷歌分析 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "5个喝咖啡的习惯",
+    "url": "https://www.uncoverman.com/daily-coffee-habits.html",
+    "date": "2026-12-04T08:50:00Z",
+    "description": "平时喝咖啡，主要是为了水替和提神，以及第三空间。工作日偶尔想喝了会点一杯，周末一般是去咖啡馆才会喝。目前有一些喝咖啡的小习惯。 # 习惯 1：下午喝咖啡 我通常在下午喝咖啡。 以前没有在意时段，喝了几次，常常喝完胃都会痛，感觉身体是咖啡不耐受。 试了多次后，总结发现，只要当天水摄入不多，喝完就会胃痛，大概是咖啡因刺激到了胃黏膜。所以现在我不会一大早喝咖啡提神，只在摄入足够的水分后，如果还想刺激一下大脑，12:00-14:00 之间点咖啡。 # 习惯 2：平时点瑞幸、 Manner 我的听觉属于「木耳」一派，听不出高低品质音乐源的差别，对 HiFi 无感。味觉也是如此",
+    "source_root_domain": "uncoverman.com"
+  },
+  {
     "title": "wordpress独立博客seo一开始就需要完成的事情",
     "url": "https://dsx2016.com/first-things-to-do-for-wordpress-blog-seo/",
     "date": "2026-12-04T08:38:59Z",
@@ -105,6 +196,13 @@
     "source_root_domain": "tianheg.co"
   },
   {
+    "title": "AI 早报 2026-12-04：白宫与六家 AI 巨头定下安全期限：年底前配齐外部审计，明年 1 月底完成内控审查",
+    "url": "https://www.jtxyh.com/daily/2026-12-04/",
+    "date": "2026-12-03T16:00:00Z",
+    "description": "2026-12-04 AI 早报，共 20 条动态。白宫 12 月 4 日表示，特朗普政府 AI 工作组当天与签署《AI 协议》的企业代表会面，敲定了协议落地的具体时间表。澳大利亚超大规模数据中心运营商 AirTrunk 12 月 4 日宣布，计划在日本新增投资约 3 万亿日元（约 200 亿美元），新增约 900…",
+    "source_root_domain": "jtxyh.com"
+  },
+  {
     "title": "与 AI 结对编程",
     "url": "https://zhangke.space/%e4%b8%8e-ai-%e7%bb%93%e5%af%b9%e7%bc%96%e7%a8%8b/?utm_source=rss&utm_medium=rss&utm_campaign=%25e4%25b8%258e-ai-%25e7%25bb%2593%25e5%25af%25b9%25e7%25bc%2596%25e7%25a8%258b",
     "date": "2026-12-03T15:40:41Z",
@@ -165,13 +263,6 @@
     "url": "https://macsourceports.com/game/dungeonkeeper",
     "date": "2026-12-03T09:12:26Z",
     "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Dune II updated",
-    "url": "https://macsourceports.com/game/dune2",
-    "date": "2026-12-03T09:08:59Z",
-    "description": "The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261203 of the project",
     "source_root_domain": "macsourceports.com"
   },
   {
@@ -362,20 +453,6 @@
     "date": "2026-12-02T12:30:00Z",
     "description": "每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。",
     "source_root_domain": "gugegt.com"
-  },
-  {
-    "title": "Lemmings updated",
-    "url": "https://macsourceports.com/game/lemmings",
-    "date": "2026-12-02T12:00:44Z",
-    "description": "The build of Ultimate Lemmings for Lemmings has been updated to version v3.0 of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Total Annihilation updated",
-    "url": "https://macsourceports.com/game/totalannihilation",
-    "date": "2026-12-02T12:00:43Z",
-    "description": "The build of Open Annihilation for Total Annihilation has been updated to version v0.9.4 of the project",
-    "source_root_domain": "macsourceports.com"
   },
   {
     "title": "Moment 2026-12-02",
