@@ -27,10 +27,29 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-04 | [wordpress独立博客seo一开始就需要完成的事情](https://dsx2016.com/first-things-to-do-for-wordpress-blog-seo/) | wordpress博客设置 以下是本文的操作记录 安装搭建好wordpress独立博客之后，域名访问wordp... wordpress独立博客seo一开始就需要完成的事情 最先出现在 大师兄2016 。 |
+| 2026-12-04 | [wordpress独立博客和astrojs静态博客对比](https://dsx2016.com/comparing-wordpress-self-hosted-blogs-and-astro-js-static-sites/) | 博客对比 我有一个独立博客使用astrojs，因为我需要把它部署到免费的cloudflare pages上，a... wordpress独立博客和astrojs静态博客对比 最先出现在 大师兄2016 。 |
+| 2026-12-04 | [别人也是那么想我的](https://www.hecaitou.com/2026/12/others-think-the-same-of-me.html) | 我读过许多金刚乘的小故事，其中有一个让我印象深刻。故事说，有一位非常虔敬的弟子，多年来一直侍奉在上师左右。周围的人发现了一件很奇怪的事：他对自己上师如此熟悉，却从来没有听过他在人前评价过一句。不止是一句坏话都没有，许多年来连一句好话也没有。 人们就去问他，这位弟子回答说：我只是个凡俗之人，我的眼睛并… |
+| 2026-12-04 | [博客加速实践：快不快，用数据说话](https://liudon.com/posts/hugo-blog-ga4-observability/) | 通过 Google Analytics 打造博客可观测性体系：零依赖采集 Web Vitals 真实性能、文章有效阅读与 Twikoo 评论性能。 |
+| 2026-12-04 | [esp32 cyd 硬件信息图表 win副屏](https://dsx2016.com/esp32-cyd-hardware-chart-with-secondary-screen/) | 硬件信息 esp32 cyd实时显示电脑的cpu，gpu，ram，disk等使用情况 客户端 之前使用pyth... esp32 cyd 硬件信息图表 win副屏 最先出现在 大师兄2016 。 |
+| 2026-12-04 | [好好刷牙](https://depp.wang/2026/brush-teeth/) | 上大学之前，我刷牙刷得不太好，积累了不少牙垢，后来上大学时还去洗过牙。牙齿每天都要用到，平时可能不觉得有什么，一旦出了问题，吃东西会受影响，看牙的费用也是一笔不小的开支。 |
+| 2026-12-04 | [屎里有玉米很正常，但玉米沾屎就说不过去了](https://mobius.blog/26371.html) | 本着标题越无厘头，越是在聊正经事儿的原则，今天来聊聊这段时间有些争议话题的女明星 AI 换脸港片风格摄影照的事 […] |
+| 2026-12-04 | [esp32 cyd 比特币 价格和走势图](https://dsx2016.com/esp32-cyd-bitcoin-prices-and-chart-analysis/) | 比特币 最近传闻加密算法可能会有一些被ai破解，比如路由器，WiFi，和其他使用到加密算法的场景 密码不再安全... esp32 cyd 比特币 价格和走势图 最先出现在 大师兄2016 。 |
+| 2026-12-04 | [先做出来看看](https://www.linggandianbo.com/newsletter-142/) | 从一个做给朋友玩的纸牌游戏，到一句「不行」之后还能问什么，再到两位诗人一起珍爱的「第三件事」。｜灵感电波 #142 |
+| 2026-12-04 | [科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html) | 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都的蜀锦文化馆，用红砖模拟锦缎的纹理，远看像布帘一样。（ via ） Anthropic 员工怎么看待… |
+| 2026-12-04 | [AI 资讯源简报｜2026 年 12 月 4 日 08:00](https://gugegt.com/20261204-ai-sources-briefing-0800.html) | 7 个 AI 资讯源 12 月 4 日 08:00 更新汇总：AI News、Hugging Face Papers、alphaXiv、arXiv、LMArena。本期 The Batch 没有新一期，Artificial Analysis 智力指数仍为 v5.0.2，前五名没有变化。 |
+| 2026-12-03 | [学习周刊-总第292期-2026年第49周](https://wiki.eryajf.net/pages/9b54c3/) | 如要阅读全文，点击标题跳转。 学习周刊-总第292期 &#124; duetlens &#124; catdb &#124; birth &#124; Wink &#124; iGestures &#124; lapian-notes &#124; metrik |
+| 2026-12-03 | [Minimax 雄起了？ 这跑分看起来和](https://versun.me/blog/tweet-2128622297988956472) | MiniMax (official) Introducing MiniMax M4: Scaling Intelligence Under Compute Constraints 2.74T parameters. 66B active. 1M context. Beyond a Single Ch… |
+| 2026-12-03 | [文件末尾到底要不要空一行？](https://blog.mxdyeah.com/post/eof-newline-why-it-matters) | 结论：大多数文本文件和代码文件，末尾应该有一个换行符，而且最好恰好只有一个。注意，这里说的不是“空一行”，而是“最后一行以换行符结束”。这两个说法看着差不多，实际含义不太一样。文件末尾有一个换行... |
+| 2026-12-03 | [可能不可能](https://tianheg.co/posts/possible-impossible/) | 可能不可能 04 Dec, 2026 你不可能一夜暴富 你可能一年攒够一次旅行的钱 不可能每件事都做好 你可能挑几件事把它做好 你不可能是世界上最幸福的人 你可能比昨天更快乐 你不可能速成你想做的事情 你可能每天点滴累积，时间越长越能掌握你想做的事情 可是，你没有做到——每天让自己进步 为什么呢 因… |
+| 2026-12-03 | [与 AI 结对编程](https://zhangke.space/%e4%b8%8e-ai-%e7%bb%93%e5%af%b9%e7%bc%96%e7%a8%8b/?utm_source=rss&utm_medium=rss&utm_campaign=%25e4%25b8%258e-ai-%25e7%25bb%2593%25e5%25af%25b9%25e7%25bc%2596%25e7%25a8%258b) | 今年同时做了很多个项目，其中有一些是公司的，也有一些是自己的，大部分的代码都还是手写，但有些赶工期的项目使用 […] |
+| 2026-12-03 | [我要一生修行的功课：合，合作，合人](https://wenfeixiang.com/2026/12/tongzhougongjitianxiakuan/) | 今年参加了相识多年的扁鹊老师的“穿越周期学院”系列课程，主要围绕企业转型、进退转守迁、穿越周期、商业排列等开展 […] |
 | 2026-12-03 | [富士胶片模拟x-T3第三方滤镜更新](https://www.quji.org/archives/8989?pk_campaign=feed&pk_kwd=%25e5%25af%258c%25e5%25a3%25ab%25e8%2583%25b6%25e7%2589%2587%25e6%25a8%25a1%25e6%258b%259fx-t3%25e7%25ac%25ac%25e4%25b8%2589%25e6%2596%25b9%25e6%25bb%25a4%25e9%2595%259c%25e6%259b%25b4%25e6%2596%25b0) | 我也是在b站看到的，有大神做了出来富士胶片模拟，刚好我有一台吃灰的富士相机，刚好是X-T3，按照视频教程，成功了，也属于是亲测，买富士相机不就是买的滤镜吗？特别强调，这个文章是我自己看的，你要是死机了我不负责哦。 |
+| 2026-12-03 | [BTC都跌倒5万了。。。 果然，及时止损](https://versun.me/blog/tweet-2128475879169015939) | Versun 我前几天在 75700 平了😩，入了 VWRA，果然是韭菜命🤡 https://twitter.com/wolfyxbt/status/2118372499847254459 BTC都跌倒5万了。。。 果然，及时止损就是赚了🥹🥹 |
 | 2026-12-03 | [没有洗手间的饭店](https://blog.solazy.me/20261203/) | 今天吃午饭的一则见闻 |
 | 2026-12-03 | [无用命途：名不副实小商品，电视节目BGM](https://blog.mfwt.top/index.php/archives/1755/) | 《无用命途》，专门用来记录一些无用（甚至无厘头的）想法，每个想法后会附带一点内容，用来介绍和这个想法（及其衍生的）有关的东西，可能还会分享一下近况。每周最多更新一次，但不保证周更，主要看想法的活... |
 | 2026-12-03 | [今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 3 日](https://gugegt.com/20261203-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
+| 2026-12-03 | [Hark Pro 的 CEO 太拼了吧，](https://versun.me/blog/tweet-2128447396158033996) | Hark Pro 的 CEO 太拼了吧，为了证明 Hark 的数据安全问题，都上测谎仪了😂，第一次见到这么认真的 CEO https://www.youtube.com/watch?v=tWBmrlKqlRs |
 | 2026-12-03 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-03 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261203 of the project |
 | 2026-12-03 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
@@ -47,6 +66,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-03 | [开盘前 30 分钟怎么读盘：跳空缺口、b1 标尺与开盘区间](https://blog.forecho.com/how-to-read-the-open-first-30-minutes.html) | 引言 日内交易最容易把心态做崩的时段，往往就是开盘后的前 30 分钟（对应 5 分钟图上的 b1 到 b6 ）。 我自己以前最常干的蠢事，就是开盘铃一响就急着站队：看到大幅跳空低开， b1 收了一根阴线，脑子里立刻喊「开盘单边熊市」，赶紧在 b1 底下追空；结果空单刚进去，价格反手拉起来回补昨收缺口… |
 | 2026-12-03 | [人类的尾巴](https://mobius.blog/26363.html) | 有科学家研究，可以通过给人类安装一个外置的机械尾巴，来控制身体平衡，特别是在从事需要双手的工作、无法通过手臂调 […] |
 | 2026-12-03 | [九种转换（Nine Transitions）：用一张 3×3 矩阵装下所有价格行为形态](https://blog.forecho.com/nine-transitions-price-action-framework.html) | 引言 三月底的时候，我照着 Cadaver 那本 405 页的博客文集 Nine Transitions: Price Action trading on the Emini (2010–2012) 匆忙整理过六篇读书总结。最近自己回头重看那六篇旧文，越看越觉得不对劲：满篇都是「先看趋势清不清楚」「… |
+| 2026-12-03 | [OpenDesign Go 最近活动有点](https://versun.me/blog/tweet-2128301289931202628) | OpenDesign Go 最近活动有点猛啊，购买任意套餐就可以有 7 天无限用 7 个模型，而且还是首个推出 MAGI-2 不限量使用的平台，还可以无限用 DeepSeek V4.1 Flash 和 GPT Image 等 60刀/月有780刀的额度，这羊毛有点香呐，有上车的同学吗，体验怎么样 h… |
 | 2026-12-03 | [从 Codex 到 Paseo：我的 AI 工具是怎么配合的](https://depp.wang/2026/agent-tools/) | 现在使用 AI Agent，我电脑里会用到好几个工具： Codex App 、 Codex CLI 、 cmux 、 Paseo ，还有做视频和语音的 ChatCut 、 ElevenLabs 等。它们有些功能是重叠的，但我用下来发现，没有一个工具能解决所有问题，配合起来反而更顺手。 |
 | 2026-12-03 | [后量子密码学：ML-KEM 与 ML-DSA 原理详解](https://wcowin.work/blog/Cryptography/post-quantum-ml-kem-ml-dsa/) | 后量子密码学：ML-KEM 与 ML-DSA 原理详解 打开一个 HTTPS 网站时，浏览器要完成两件事。第一件事是和服务器建立一份只有双方知道的秘密，后面的数据就用从这份秘密派生的密钥加密。第二件事是确认和自己交换密钥的确实是要访问的服务器。迁移到后量子密码时，这两件事要分别处理。ML-KEM 负… |
 | 2026-12-03 | [AI 资讯源简报｜2026 年 12 月 3 日 08:00](https://gugegt.com/20261203-ai-sources-briefing-0800.html) | 7 个 AI 资讯源 12 月 3 日 08:00 更新汇总：AI News、Hugging Face Papers、alphaXiv、arXiv、LMArena、Artificial Analysis。本期 The Batch 没有新一期。 |
@@ -54,6 +74,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-02 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
 | 2026-12-02 | [New Release: Command & Conquer: Generals](https://macsourceports.com/game/cncgenerals) | Command & Conquer: Generals is the first mainline RTS in the Command & Conquer series to be in 3D on the PC. It follows the usual pattern of the serie… |
 | 2026-12-02 | [New Release: Command & Conquer: Generals - Zero Hour](https://macsourceports.com/game/cncgeneralszh) | Command & Conquer: Generals - Zero Hour is the expansion pack to Command & Conquer: Generals . It features new levels, new units, new abilities, and t… |
+| 2026-12-02 | [AI 早报 2026-12-03：Anthropic 公布 Claude 给出的希尔伯特空间不变子空间问题反例](https://www.jtxyh.com/daily/2026-12-03/) | 2026-12-03 AI 早报，共 68 条动态。12 月 2 日，Anthropic 在公开的 formal-math 代码库中发布一篇署名 Claude 的论文及对应的 Lean 4 形式化证明。意法半导体（STMicroelectronics）于瑞士日内瓦时间 12 月 3… |
 | 2026-12-02 | [如何克服拖延症](https://blog.solazy.me/20261202/) | 今天想聊聊拖延症 |
 | 2026-12-02 | [读书小结二十](https://jubeny.com/2026/12/book-summaries-20/) | 永不告别 一本写韩国济州四三事件的小说，从”我”（庆荷）和仁善的友谊，引出仁善及其母亲对家族悲剧的探索，继而一窥整个历史事件。母亲对兄长下落的追寻，仁善对母亲努力的继承，而庆荷又将接力讲述，从一个家庭的悲剧，到千万人的悲剧不被遗忘。 |
 | 2026-12-02 | [32 开的小书才是最适合阅读的书](https://huhuhang.com/post/thinking/why-i-prefer-pocket-sized-books) | AI 真的让我们的生活变好了吗？还是更焦虑了？ |
@@ -244,40 +265,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-27 | [让 AI 代劳，也和 AI 一起创造](https://www.linggandianbo.com/newsletter-141/) | 从 AI 帮我挑酒店、帮数学家证明黎曼猜想，到一株会动的假植物和弹了八十年的巴赫｜灵感电波 #141 |
 | 2026-11-27 | [开始、取消、停止撞在一起时：Gecko 的录制会话管理](https://liudon.com/posts/gecko-recording-session-management/) | 一次录屏背后同时跑着双路采集流、媒体写入器和多路系统守护任务。面对异步准备不可撤销、外部事件乱序并发的复杂场景，Gecko 如何通过职责拆分、状态收敛与真实文件校验管好整轮录制生命周期。 |
 | 2026-11-27 | [科技爱好者周刊（第 421 期）：AI 的疯狂造富](http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html) | 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 本周，小鹏公司展示它的人形机器人。（ via ） AI 的疯狂造富 上周，模型公司 Anthropic… |
-| 2026-11-26 | [New Release: Prince of Persia](https://macsourceports.com/game/princeofpersia) | As of this writing the is one of the only games on this site from the 80's, and the first that's not a text adventure. It also started out on the Appl… |
-| 2026-11-26 | [学习周刊-总第291期-2026年第48周](https://wiki.eryajf.net/pages/fe434c/) | 如要阅读全文，点击标题跳转。 学习周刊-总第291期 ｜ nativ ｜ TokenHub ｜ opencodex ｜ StaffDeck ｜ CLI-Manager ｜ ricoui-design-md ｜ go-drive ｜ storageui |
-| 2026-11-26 | [esp32cam 水表电表气表识别](https://dsx2016.com/esp32-cam-for-recognizing-water-electricity-and-gas-meters/) | 电表水表 现在很多数据都已经数字化，但是还有一些需要从物理表盘读取，比如水表，电表，天然气表 如果表有异常，比... esp32cam 水表电表气表识别 最先出现在 大师兄2016 。 |
-| 2026-11-26 | [AI 早报 2026-11-27：美团预计 2027 年 AI 资本开支低于 2026 年](https://www.jtxyh.com/daily/2026-11-27/) | 2026-11-27 AI 早报，共 16 条动态。美团首席执行官王兴在 11 月 27 日的三季度业绩电话会上说，公司预计 2027 年的 AI 相关资本开支低于 2026 年。蚂蚁灵波发布了 LingBot-Navi 的推理代码和模型权重。美团在 11 月 27 日发布的三季度业绩新闻稿中披露，… |
-| 2026-11-26 | [从T3 code和黄仁勋的事，聊聊Asian的种族歧视](https://eduardoqian.com/archives/cong-t3-codehe-huang-ren-xun-de-shi-liao-liao-asiande-zhong-zu-qi-shi) | 最近X上两个比较热门的事件，都与亚裔有关。分别是黄仁勋出轨，离开英伟达又回去的事。还有就是T3 code被发现遥测的事。 黄仁勋的事情在这里就不赘述了，几乎人尽皆知。而T3 code的事，可能有些人不知道，我简单复述一下，时间线整理也是来源于X上： |
-| 2026-11-26 | [从古墓到古城](https://hux.ink/posts/travel-to-luoyang/) | 依计划来洛阳团建旅行。昨晚十一点多抵达洛阳，第一次踏上中原大地，足迹地图上又点亮了一个省份。 洛阳行的行程大致是：第一天上午参观洛阳古墓博物馆，下午在隋唐洛阳城自由 city walk；第二天去龙门石窟，第三天去老君山，第四天自由安排，晚上搭乘航班返回深圳。 今天天气晴朗，昼夜温差有点大。早上只有六… |
-| 2026-11-26 | [New Release: Tomb Raider II](https://macsourceports.com/game/tombraider2) | Tomb Raider II is the sequel to the original game that came out during that golden age of 90's gaming where a sequel could be released a year later. Y… |
-| 2026-11-26 | [New Release: Tomb Raider III](https://macsourceports.com/game/tombraider3) | Tomb Raider III is the third game in the series, coming out nearly one year to the day compared to the previous entry (man I miss the 90's). In this e… |
-| 2026-11-26 | [Tomb Raider updated](https://macsourceports.com/game/tombraider1) | The build of TRX (for Tomb Raider) for Tomb Raider has been updated to version 1.12 of the project |
-| 2026-11-26 | [你忘了的话，别人还记着](https://blog.solazy.me/20261126/) | 前阵子听播客意识到的一件事儿，这两天又在自己身上重现了，索性记录下来 |
-| 2026-11-26 | [纪伊半岛南部行 01](https://blog.pursuitus.com/journey-to-the-southern-part-of-the-kii-peninsula-part-1.html) | 终于去了心心念念的熊野古道徒步。原定要去的朋友有几位临时咕咕了，最后只有四人成行。 本次出行堪称近年来的绝对囧途，debuff叠满。先是连着加班三天，每天睡眠不足四小时，周四早上六点起来赶飞机，感觉人都是飘的。在机场的JR Office请工作人员帮忙改签车票，对方直接改到了15分钟后发车的班次，极限… |
-| 2026-11-26 | [esp32cam 车辆车牌识别](https://dsx2016.com/esp32-cam-vehicle-license-plate-recognition/) | 车牌识别 除了人脸识别，车牌识别使用场景很多 智慧停车，小区停车，停车场或者家门口 看看什么车什么时候停留或者... esp32cam 车辆车牌识别 最先出现在 大师兄2016 。 |
-| 2026-11-26 | [TIL: 漢字注音 - ㄏㄢˋㄗˋㄓㄨˋㄧㄣ](https://taxodium.ink/til-bopomofo.html) | TIL: 漢字注音 ㄏㄢˋㄗˋㄓㄨˋㄧㄣ 在逛一些部落格的時候，看到了一些看不明白的符號，例如在留言板的名稱上，會看到「你ㄉ大名」，這個「ㄉ」是什麼呢？憑感覺和上下文，它應該是「的」，讀音大概也是「de」，但它具體是什麼，怎麼讀呢？ 查一下不難知道，這是 注音符號 ，其實在一些字典和用 漢典 查字時… |
-| 2026-11-26 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 26 日](https://gugegt.com/20261126-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
-| 2026-11-26 | [多 Agents：分工不是目的，解决问题才是目的see](https://blog.lyric.im/p/division-is-not-the-purpose-solving-problems-is-the-purpose) | 本文纯手写，无 AI 添加 好久没写新文章了。 之前本来打算写一系列开发 Agent 的文章，但这半年高强度地开发 Agent 并且把它用在真实场景以后，我发现，单纯地介绍如何开发 Agent 意义不太大了。 让 code agent 去看看开源 agent 或 harness 项目的代码，关注方案… |
-| 2026-11-26 | [你知道的，雨风酒馆明天仍会开门](https://blog.mfwt.top/index.php/archives/1716/) | 大约是在一两个月之前吧，笔者到目前的学校就读专升本。某日晚上，在宿舍写博客的时候，正好碰上导员查寝，她看到我正在做的事情，问我这是什么。我说，这是我自己的博客。然后她问了这样的一个问题：『现在有... |
-| 2026-11-26 | [esp32 cyd nvs存储 读写和容量](https://dsx2016.com/esp32-cyd-nvs-read-write-and-capacity/) | nvs 一般只有20kb左右，而且对单次写入字节和类型有限制 不适合存储图片等，只适合简单的字符写入，比如wi... esp32 cyd nvs存储 读写和容量 最先出现在 大师兄2016 。 |
-| 2026-11-26 | [谷歌站长seo:自动化提交网页索引蜘蛛](https://dsx2016.com/google-search-console-automated-sitemap-submission-to-web-crawlers-2/) | 自动化提交 bing搜索引擎，bing站长可使用api的方式提交新发布的网页 通知搜索引擎快速查看和索引 因为... 谷歌站长seo:自动化提交网页索引蜘蛛 最先出现在 大师兄2016 。 |
-| 2026-11-26 | [需求雷达做了 48 天，聊聊数据和我接下来想做的事](https://koukyo.site/posts/reddit-radar-48-days/) | 需求雷达上线 48 天，五十来个人订阅了日报。来的人平均会认真看 1 分多钟，但之后回来的人不多。我在想，一个人看到需求之后，到底还要拿到多少证据，才会真的开始做。 |
-| 2026-11-26 | [esp32 cyd 番茄钟添加ntfy通知到手机](https://dsx2016.com/esp32-cyd-tomato-clock-with-ntify-mobile-notifications/) | ntfy通知 设置cyd番茄钟的本意是脱离手机，单独有一个不联网，不依赖手机的diy硬件 避免因为电话，短视频... esp32 cyd 番茄钟添加ntfy通知到手机 最先出现在 大师兄2016 。 |
-| 2026-11-26 | [再啰嗦几句减肥](https://www.hecaitou.com/2026/11/a-few-more-ramblings-on-weight-loss.html) | 减肥需要的是道，而不是术。 昨天因为我回复了一位读者感谢我的留言，读者蜂拥到后台询问我的 AI 助手，要求看减肥的系列文章。我当时的回复如下： 「 你能保持新的生活习惯下去，不因为过度锻炼而受伤，不因为情绪波动而再次暴食，这就是对我最大的感谢。都觉得拿到结果来感谢才对，不是啊，产生变化才更为重要一些… |
-| 2026-11-26 | [我的软考竟然过了，开心！！最近总算有个好](https://versun.me/blog/tweet-2125785332146966841) | Versun 软考中项终于考完了，不知道能不能过，有点忐忑，这几个月备考实在太累了😄😭 我的软考竟然过了，开心！！最近总算有个好消息了 |
-| 2026-11-26 | [esp32 cyd ldr环境光检测](https://dsx2016.com/esp32-cyd-ambient-light-detection/) | ldr环境光 类似光照传感器，cyd的ldr可以检测环境光，光的大致强度 无法像gy 30一样的稳定准确的数值... esp32 cyd ldr环境光检测 最先出现在 大师兄2016 。 |
-| 2026-11-26 | [2026黑色星期五-ColoCrossing物理服务器每月20美元起](https://www.cheshirex.com/11771.html) | ColoCrossing2026黑色星期五提供物理服务器的低价促销，每月20美元起。 促销配置 […] |
-| 2026-11-26 | [更新下，onekey 的订单信息我刚刚去](https://versun.me/blog/tweet-2125782837416935467) | Versun 有买过硬件钱包的注意了 最近 SafePal 爆出的订单信息泄露的安全问题，很容易被社工，这类问题很常见，包括我自己买的 OneKey 也存在这个问题 我2024年的订单链接和物流链接， 就能查看到完整的地址和物流信息，我记得在某个政策文档里有写1年后会删除，但很显然没有，现在我找不到… |
-| 2026-11-26 | [2026黑色星期五-RackNerd KVM VPS 特惠15.98 美元起](https://www.cheshirex.com/11767.html) | 2026黑色星期五-RackNerd KVM VPS 特惠15.98 美元起，除了VPS外RackNerd还做 […] |
-| 2026-11-26 | [2026黑色星期五-PureVoltage纽约物理服务器专属套餐60美元月起](https://www.cheshirex.com/11764.html) | PureVoltage2026黑色星期五提供3个配置的纽约物理服务器套餐。 官网：https://my.pur […] |
-| 2026-11-26 | [收到一封高保真的 SafePal 钓鱼邮](https://versun.me/blog/tweet-2125775520709439700) | 收到一封高保真的 SafePal 钓鱼邮件，订单日期、地址、手机号、姓名等都是准确的，可以确定 SafePal 出现信息泄漏了，各位小心点了，我已经把币全部转移出去了 @SafePalCN @SafePal @safepal_support |
-| 2026-11-26 | [那个在夏天执意空调开28℃的人，会在冬天执意开窗通风吗？](https://mobius.blog/26293.html) | 今天的标题很不正经，但是聊的话题也不那么正经，如果你是我题目所说的这类人，我劝你还是不要看下去。 虽然已经很久 […] |
-| 2026-11-26 | [又一个典型的“凭证供应链”攻击：1Pas](https://versun.me/blog/tweet-2125757464478118019) | 又一个典型的“凭证供应链”攻击：1Password 的一个员工 GitHub 账户失守，导致后端系统被入侵，客户账户元数据泄露，好在1Password 的端到端加密架构经受住了考验（保险库内容不可达），用户的密码不受影响，但元数据泄露仍可能被用来社工/钓鱼，各位最近注意下邮件，小心点 https:/… |
-| 2026-11-26 | [New Release: X-COM: Apocalypse](https://macsourceports.com/game/xcomapoc) | X-COM: Apocalypse is the third game in the X-COM series and added several things to the formula, including real-time tactical combat, and a detailed c… |
-| 2026-11-26 | [这几天试用了下这个项目，在docker里](https://versun.me/blog/tweet-2125742115552666055) | 这几天试用了下这个项目，在docker里运行微信，然后在网页端进行操作 微信可以正常使用，但一旦让 ai 在网页上操作，依然会被检测到并登出 所以目前比较稳妥的，还是 adb 操控安卓手机进行控制微信，我已经稳定一个多月了 https://github.com/nickrunning/wechat-… |
-| 2026-11-26 | [我的 Macbook Air](https://lynkxu.com/blog/2026-11-26-macbook-air.html) | 2024 年我买了自己的第一台 Mac 电脑 Mac mini m4 (16 + 256)。那个时候 AI 还没像现在一样狂热，存储还没涨价，国补刚刚启动再叠加教育优惠，原价的 4499 的 Mac mini 直接被干到... |
-| 2026-11-26 | [学会在焦虑中入睡](https://gaoyu.me/blog/36-anxiety-and-sleep) | 软件开发，最重要的就是身体。 |
 
 ## Vibe Coding
 
