@@ -1,0 +1,450 @@
+[
+  {
+    "title": "php2shell在nginx+fpm下如何实现RCE (CVE-2026-109619)",
+    "url": "https://m4p1e.com/2026/12/05/php2shell/",
+    "date": "2026-12-05T03:45:44Z",
+    "description": "php2shell 描述的是怎样一种漏洞呢？ 用最精简且通俗易懂的话来说就是: 常用的PHP SAPI (Web服务器和PHP内核交互的接口)，例如Apache mod_php和PHP-FPM，都拥有单个进程内重复处理多个请求的能力，这样的进程我们简单称其为 PHP wor",
+    "source_root_domain": "m4p1e.com"
+  },
+  {
+    "title": "科技资讯中文早报｜2026-12-05",
+    "url": "https://versun.me/blog/tech-news-daily-2026-12-05",
+    "date": "2026-12-05T00:53:00Z",
+    "description": "值得关注 AI 数学发现触发全行业后量子加密迁移警报，Chrome 给出 100 天倒计时 苹果、Google、OpenAI 等科技巨头罕见联合呼吁各组织\"尽快\"迁移到后量子加密。导火索是 OpenAI 和 Anthropic 向美国机构披露的数学新发现——虽然没有破解 RSA-2048，也没有构成\"即时广泛威胁\"（英国网安机构称发现\"新颖且有效\"），但信号表明 AI...",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "AI 资讯源简报｜2026 年 12 月 5 日 08:00",
+    "url": "https://gugegt.com/20261205-ai-sources-briefing-0800.html",
+    "date": "2026-12-05T00:00:00Z",
+    "description": "7 个 AI 资讯源 12 月 5 日 08:00 更新汇总：AI News、The Batch、Hugging Face Papers、alphaXiv、arXiv、LMArena。本期 Artificial Analysis 智力指数仍为 v5.0.2，前五名没有变化。",
+    "source_root_domain": "gugegt.com"
+  },
+  {
+    "title": "Cave Story updated",
+    "url": "https://macsourceports.com/game/cavestory",
+    "date": "2026-12-04T21:15:27Z",
+    "description": "The build of doukutsu-rs for Cave Story has been updated to version 1.0.0 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "逃离直男大省",
+    "url": "https://www.geedea.pro/article/bye-shandong/",
+    "date": "2026-12-04T15:22:52Z",
+    "description": "我怎么又搬家了？ 不到五个月前 ，我从重庆的出租屋搬到了济南。之所以是出租屋而不是学校宿舍，是因为我在 去年五月 成为了走读生（顺带一提那篇文章的怨气太重，现在我都不太受得了）。这次是从济南搬到北京，还没毕业就提前开始北漂，有点不知道是命苦还是兴奋。 正式开始之前写插入一段话。我最近为搬家忙得焦头烂额，没时间打理 iiwd 的事情，也没时间写文章谈我对社群的构想和理念。如果你对独立万维网（indie web）感兴趣，可以到网站上看看。另外，我们的第一次 主题活动 也开启了，类似 IndieWeb Carnival ，但投稿形式不限于博客文章，欢迎参加！ 乏味的生活 济南是座老派的城市，老派到出租车广告全是辅导班、高考复读和考研考公班。其实我想用「无聊」这个词，因为我在这四个月里从不出门，完全不知道去哪儿。我对大明湖、趵突泉和各种泉水景点完全不感兴趣。从我家窗户就能看到泰山的某条山脉，我也从来没去爬过。唯一感兴趣的是山东美术馆，但不知道为什么我一直没打起劲儿去看。 兴许我和这座城市没能对上电波吧。不知道是生活环境还是工作给我带来的影响，我的生活也变得乏味了，我甚至连续两三个月都没有用 V",
+    "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "wordpress独立博客外部链接索引",
+    "url": "https://dsx2016.com/external-backlink-index-for-independent-wordpress-blogs/",
+    "date": "2026-12-04T12:48:57Z",
+    "description": "外部链接 wordpress独立博客之所以独立，是因为对搜索引擎，新网站都会进入几个月的考察期 没有外部链接的... wordpress独立博客外部链接索引 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 4 日",
+    "url": "https://gugegt.com/20261204-world-ai-it-daily-hot-30.html",
+    "date": "2026-12-04T12:30:00Z",
+    "description": "每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。",
+    "source_root_domain": "gugegt.com"
+  },
+  {
+    "title": "wordpress独立博客发布数量和内容质量",
+    "url": "https://dsx2016.com/publication-volume-and-content-quality-on-independent-wordpress-blogs/",
+    "date": "2026-12-04T12:26:52Z",
+    "description": "独立博客 首先，折腾wordpress独立博客的意义是什么？ 意义就是平台不能说的，独立博客可以说，哪怕不收录... wordpress独立博客发布数量和内容质量 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "用 git-filter-repo 拆分仓库历史",
+    "url": "https://www.wdssmq.com/post/20221027545.html",
+    "date": "2026-12-04T12:24:31Z",
+    "description": "有时需要把一个大仓库中的插件或子目录拆出来，作为独立仓库继续维护。 git-filter-repo 可以筛选历史记录中的指定路径，并按需保留、改写或移除目录层级。 安装 git-filter-repo 仓库如下，怎么安装问 AI 吧，这篇文章也是 AI 整理的…… newren/git-filter-repo: Quickly rewrite git repository history (filter-branch replacement) https://github.com/newren/git-filter-repo 提取目录并调整路径 先设置插件名并克隆核心仓库，再按需求选择一种过滤方式执行。以下示例会把插件目录放到仓库根目录下的同名目录；其他两种方式请替换最后的过滤命令，不要连续执行。 PLUGINNAME=\"Gravatar\" git clone git@github.com:zblogcn/zblogphp.git \"zbp${PLUGINNAME}\" cd \"zbp${PLUGINNAME}\" # 筛选插件目录，并将它移动到新仓库根目录下的同名目录 git filte",
+    "source_root_domain": "wdssmq.com"
+  },
+  {
+    "title": "Lemmings updated",
+    "url": "https://macsourceports.com/game/lemmings",
+    "date": "2026-12-04T12:13:10Z",
+    "description": "The build of Ultimate Lemmings for Lemmings has been updated to version v3.0.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Total Annihilation updated",
+    "url": "https://macsourceports.com/game/totalannihilation",
+    "date": "2026-12-04T12:13:09Z",
+    "description": "The build of Open Annihilation for Total Annihilation has been updated to version v0.9.5 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "wordpress博客一些常见的问题汇总",
+    "url": "https://dsx2016.com/common-wordpress-blog-issues-and-solutions/",
+    "date": "2026-12-04T11:13:50Z",
+    "description": "子域名 如果你有一个sass网站和一个博客，是用主域名把两个放在一起 比如 主域名是业务站，然后xxx.com... wordpress博客一些常见的问题汇总 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "又被大 A 焦作人",
+    "url": "https://hux.ink/posts/a-chu/",
+    "date": "2026-12-04T10:56:43Z",
+    "description": "叕是极度扫兴的一天，尤其是周五这种走法，跌一天相当于跌三天。今天的水花真是壮观，上午十点我还在笑嘻嘻，下午两点 MMP。 只能又一次重复：「A股在让人失望这件事上从来没有让人失望过」。 9 月底刚割肉离场，这一轮的持仓是从 10 月最后一天抄底充值 159967 开始的。第一波在双十一前后落袋，刚好把买 MacBook Pro 和双十一的花销赚了回来。当时嘴上还说着知足，但赌狗的话怎么能信呢——眼看 159967 调头往东南方向去，手又痒了。从 0.496 一路跌、一路补，跌到 0.440 就把仓位全打满了，满融满仓。 在一路买买买的时候，我还故作镇定，心里想着你继续跌吧，我还有几张年化 3% 的利率券，可以提用子弹继续加杠杆。人家说不要加杠杆，我全是杠杆。 可心里想是一回事，真到了盘面上又是另一回事。真跌到 0.430 的时候，毫无意外地慌了。11 月 25 日那天，慌不择路，在 0.437 割掉了一半。 两天后，在洛阳旅行途中，神经病 A 股千股涨停，一把回本。不割那一半的话，小半年工资。 进入 12月，把 159967 清仓了，转头抄了点太辰光，但还没吃上大肉，就急匆匆卖飞了。顶",
+    "source_root_domain": "hux.ink"
+  },
+  {
+    "title": "AI 创作变得有点奶头乐的趋势 没人在意",
+    "url": "https://versun.me/blog/tweet-2128790889074204730",
+    "date": "2026-12-04T09:57:53Z",
+    "description": "@levelsio Everyone creates but nobody consumes AI 创作变得有点奶头乐的趋势 没人在意嗯做了什么，因为他们也沉浸在创作的快感中不能自拔",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Might and Magic VII: For Blood and Honor updated",
+    "url": "https://macsourceports.com/game/mightandmagic7",
+    "date": "2026-12-04T09:21:49Z",
+    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-04T09:18:16Z",
+    "description": "The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261204 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "静态网站通过代设置谷歌分析",
+    "url": "https://dsx2016.com/setting-up-google-analytics-for-static-websites/",
+    "date": "2026-12-04T09:07:15Z",
+    "description": "谷歌分析 光只顾着聊wordpress，突然想起来我的工具站是一个自己开发的静态网站 提交了谷歌站长，但是还没... 静态网站通过代设置谷歌分析 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "5个喝咖啡的习惯",
+    "url": "https://www.uncoverman.com/daily-coffee-habits.html",
+    "date": "2026-12-04T08:50:00Z",
+    "description": "平时喝咖啡，主要是为了水替和提神，以及第三空间。工作日偶尔想喝了会点一杯，周末一般是去咖啡馆才会喝。目前有一些喝咖啡的小习惯。 # 习惯 1：下午喝咖啡 我通常在下午喝咖啡。 以前没有在意时段，喝了几次，常常喝完胃都会痛，感觉身体是咖啡不耐受。 试了多次后，总结发现，只要当天水摄入不多，喝完就会胃痛，大概是咖啡因刺激到了胃黏膜。所以现在我不会一大早喝咖啡提神，只在摄入足够的水分后，如果还想刺激一下大脑，12:00-14:00 之间点咖啡。 # 习惯 2：平时点瑞幸、 Manner 我的听觉属于「木耳」一派，听不出高低品质音乐源的差别，对 HiFi 无感。味觉也是如此",
+    "source_root_domain": "uncoverman.com"
+  },
+  {
+    "title": "wordpress独立博客seo一开始就需要完成的事情",
+    "url": "https://dsx2016.com/first-things-to-do-for-wordpress-blog-seo/",
+    "date": "2026-12-04T08:38:59Z",
+    "description": "wordpress博客设置 以下是本文的操作记录 安装搭建好wordpress独立博客之后，域名访问wordp... wordpress独立博客seo一开始就需要完成的事情 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "wordpress独立博客和astrojs静态博客对比",
+    "url": "https://dsx2016.com/comparing-wordpress-self-hosted-blogs-and-astro-js-static-sites/",
+    "date": "2026-12-04T08:04:33Z",
+    "description": "博客对比 我有一个独立博客使用astrojs，因为我需要把它部署到免费的cloudflare pages上，a... wordpress独立博客和astrojs静态博客对比 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "别人也是那么想我的",
+    "url": "https://www.hecaitou.com/2026/12/others-think-the-same-of-me.html",
+    "date": "2026-12-04T05:23:04Z",
+    "description": "我读过许多金刚乘的小故事，其中有一个让我印象深刻。故事说，有一位非常虔敬的弟子，多年来一直侍奉在上师左右。周围的人发现了一件很奇怪的事：他对自己上师如此熟悉，却从来没有听过他在人前评价过一句。不止是一句坏话都没有，许多年来连一句好话也没有。 人们就去问他，这位弟子回答说：我只是个凡俗之人，我的眼睛并不清净。所以，当我用眼睛看到圣者有错处时，这是我眼睛的问题，多半是自己的错，所以我没有办法批评。同样的道理，如果因为我看到了什么要去赞美，恐怕同样还是错的。既然如此，那我还是好话坏话都不说，免得造下口业。 还好我们都是俗人，不需要彼此具备如此强烈的信心。作为俗人，人和人的相处之道有另外的方式。这里，我有一些个人理解： 1、凡是和我的理解不一致的，都是误解。 2、凡是和我的观点不一致的，都是谬误。 3、别人也是那么想我的。 这三条是一体的，不单拆，尤其是最后一条。 所以世间总是有架可以吵，也总有气可以生。哪怕对方只是在陈述一个观点，甚至是陈述一个事实，陈述事实本身也能得罪人，能让人暴跳如雷。听一个人说话，如果自始至终只有前两点，那其实就没有开口交流的必要了。如果能听出第三点来，那么这个人的确可",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "现在取个名就能开 waitlist 就吗",
+    "url": "https://versun.me/blog/tweet-2128709086439202995",
+    "date": "2026-12-04T04:32:50Z",
+    "description": "nader dabit Level 7 https://devin.ai/level7 现在取个名就能开 waitlist 就吗😂 更搞笑的是，表单有个问题是，准备用在哪里？ 拜托，我都不知道 level 7 是个啥，我怎么用🤣",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Qwen4 35B A3B出来了！ 看起",
+    "url": "https://versun.me/blog/tweet-2128703679054352891",
+    "date": "2026-12-04T04:11:21Z",
+    "description": "Qwen Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉 ⚡ Qwen4-35B-A3B: - A native multimodal MoE model (35B total, 3B activated), 1M-token native context. - Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-N Qwen4 35B A3B出来了！ 看起来是被最近的 Inkling 2 模型逼的呀😂",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "博客加速实践：快不快，用数据说话",
+    "url": "https://liudon.com/posts/hugo-blog-ga4-observability/",
+    "date": "2026-12-04T04:09:00Z",
+    "description": "通过 Google Analytics 打造博客可观测性体系：零依赖采集 Web Vitals 真实性能、文章有效阅读与 Twikoo 评论性能。",
+    "source_root_domain": "liudon.com"
+  },
+  {
+    "title": "esp32 cyd 硬件信息图表 win副屏",
+    "url": "https://dsx2016.com/esp32-cyd-hardware-chart-with-secondary-screen/",
+    "date": "2026-12-04T03:24:46Z",
+    "description": "硬件信息 esp32 cyd实时显示电脑的cpu，gpu，ram，disk等使用情况 客户端 之前使用pyth... esp32 cyd 硬件信息图表 win副屏 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "好好刷牙",
+    "url": "https://depp.wang/2026/brush-teeth/",
+    "date": "2026-12-04T01:58:01Z",
+    "description": "上大学之前，我刷牙刷得不太好，积累了不少牙垢，后来上大学时还去洗过牙。牙齿每天都要用到，平时可能不觉得有什么，一旦出了问题，吃东西会受影响，看牙的费用也是一笔不小的开支。",
+    "source_root_domain": "depp.wang"
+  },
+  {
+    "title": "屎里有玉米很正常，但玉米沾屎就说不过去了",
+    "url": "https://mobius.blog/26371.html",
+    "date": "2026-12-04T01:30:00Z",
+    "description": "本着标题越无厘头，越是在聊正经事儿的原则，今天来聊聊这段时间有些争议话题的女明星 AI 换脸港片风格摄影照的事 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "esp32 cyd 比特币 价格和走势图",
+    "url": "https://dsx2016.com/esp32-cyd-bitcoin-prices-and-chart-analysis/",
+    "date": "2026-12-04T01:20:48Z",
+    "description": "比特币 最近传闻加密算法可能会有一些被ai破解，比如路由器，WiFi，和其他使用到加密算法的场景 密码不再安全... esp32 cyd 比特币 价格和走势图 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "先做出来看看",
+    "url": "https://www.linggandianbo.com/newsletter-142/",
+    "date": "2026-12-04T01:00:00Z",
+    "description": "从一个做给朋友玩的纸牌游戏，到一句「不行」之后还能问什么，再到两位诗人一起珍爱的「第三件事」。｜灵感电波 #142",
+    "source_root_domain": "linggandianbo.com"
+  },
+  {
+    "title": "来啦来啦，《星布谷地》三人成团免费送阿奇",
+    "url": "https://versun.me/blog/tweet-2128653948215308594",
+    "date": "2026-12-04T00:53:44Z",
+    "description": "雷电芽衣 星布谷地！第 2120 个！ 来啦来啦，《星布谷地》三人成团免费送阿奇宝上衣 https://hoyo.link/fKYdjIBo1?shareCode=M18FBAF834FCVUNN&utm source=share&utmmedium=link&utm_campaign=web",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+    "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+    "date": "2026-12-04T00:08:05Z",
+    "description": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都的蜀锦文化馆，用红砖模拟锦缎的纹理，远看像布帘一样。（ via ） Anthropic 员工怎么看待 AI 这两天，美国互联网圈子正在热议一段 Anthropic 员工 Tao Lin 的专访（ 网址1 ， 网址2 ）。 专访的视频在 YouTube ，长达一个小时。我让 AI 整理出了全部 访谈文本 ，翻译成中文，方便查看。 网上很少 Tao Lin 的资料，不知道他的中文名是什么（陶林/林陶？）。专访里面透露，他在马萨诸塞州长大，在 Anthropic 已经工作了一年半。 他先是做自动化对齐研究，后来改做 AI 的安全管理（即防止模型做坏事），目前正在做\"安全护栏\"，即拦截发给模型的不合法请求（比如制造生物武器、进行黑客攻击）。 他的观点非常激进，认为 AI 的危险性极高，而且马上就要变成现实。所以，他才会站出来，实名接受专访，呼吁大众关注这件事。 他说，这些是他的个人看法。但是，他又",
+    "source_root_domain": "feedburner.com"
+  },
+  {
+    "title": "AI 资讯源简报｜2026 年 12 月 4 日 08:00",
+    "url": "https://gugegt.com/20261204-ai-sources-briefing-0800.html",
+    "date": "2026-12-04T00:00:00Z",
+    "description": "7 个 AI 资讯源 12 月 4 日 08:00 更新汇总：AI News、Hugging Face Papers、alphaXiv、arXiv、LMArena。本期 The Batch 没有新一期，Artificial Analysis 智力指数仍为 v5.0.2，前五名没有变化。",
+    "source_root_domain": "gugegt.com"
+  },
+  {
+    "title": "学习周刊-总第292期-2026年第49周",
+    "url": "https://wiki.eryajf.net/pages/9b54c3/",
+    "date": "2026-12-03T23:28:27Z",
+    "description": "如要阅读全文，点击标题跳转。 学习周刊-总第292期 | duetlens | catdb | birth | Wink | iGestures | lapian-notes | metrik",
+    "source_root_domain": "eryajf.net"
+  },
+  {
+    "title": "Minimax 雄起了？ 这跑分看起来和",
+    "url": "https://versun.me/blog/tweet-2128622297988956472",
+    "date": "2026-12-03T22:47:58Z",
+    "description": "MiniMax (official) Introducing MiniMax M4: Scaling Intelligence Under Compute Constraints 2.74T parameters. 66B active. 1M context. Beyond a Single Chip Ecosystem. A fundamentally new architecture that reduces HBM dependence and unlocks more computing power across di Minimax 雄起了？ 这跑分看起来和 opus 5.5有的拼呐 而且它可以跑在华为 950DT 卡上！ 权重晚点会开源，价格还怎么低 难道要像 gemini 一样翻身了吗",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "文件末尾到底要不要空一行？",
+    "url": "https://blog.mxdyeah.com/post/eof-newline-why-it-matters",
+    "date": "2026-12-03T17:11:24Z",
+    "description": "结论：大多数文本文件和代码文件，末尾应该有一个换行符，而且最好恰好只有一个。注意，这里说的不是“空一行”，而是“最后一行以换行符结束”。这两个说法看着差不多，实际含义不太一样。文件末尾有一个换行...",
+    "source_root_domain": "mxdyeah.com"
+  },
+  {
+    "title": "可能不可能",
+    "url": "https://tianheg.co/posts/possible-impossible/",
+    "date": "2026-12-03T16:00:00Z",
+    "description": "可能不可能 04 Dec, 2026 你不可能一夜暴富 你可能一年攒够一次旅行的钱 不可能每件事都做好 你可能挑几件事把它做好 你不可能是世界上最幸福的人 你可能比昨天更快乐 你不可能速成你想做的事情 你可能每天点滴累积，时间越长越能掌握你想做的事情 可是，你没有做到——每天让自己进步 为什么呢 因为你被太多的事情打扰 每天下班到家，你不会有太多的精力去做让自己真正进步的事情 时间一天天过去，你在一天天退步，这是可以预见的 学习如逆水行舟，不进则退（据传出自蒙学《增广贤文》） 源文（.org） #诗作",
+    "source_root_domain": "tianheg.co"
+  },
+  {
+    "title": "AI 早报 2026-12-04：白宫与六家 AI 巨头定下安全期限：年底前配齐外部审计，明年 1 月底完成内控审查",
+    "url": "https://www.jtxyh.com/daily/2026-12-04/",
+    "date": "2026-12-03T16:00:00Z",
+    "description": "2026-12-04 AI 早报，共 20 条动态。白宫 12 月 4 日表示，特朗普政府 AI 工作组当天与签署《AI 协议》的企业代表会面，敲定了协议落地的具体时间表。澳大利亚超大规模数据中心运营商 AirTrunk 12 月 4 日宣布，计划在日本新增投资约 3 万亿日元（约 200 亿美元），新增约 900…",
+    "source_root_domain": "jtxyh.com"
+  },
+  {
+    "title": "与 AI 结对编程",
+    "url": "https://zhangke.space/%e4%b8%8e-ai-%e7%bb%93%e5%af%b9%e7%bc%96%e7%a8%8b/?utm_source=rss&utm_medium=rss&utm_campaign=%25e4%25b8%258e-ai-%25e7%25bb%2593%25e5%25af%25b9%25e7%25bc%2596%25e7%25a8%258b",
+    "date": "2026-12-03T15:40:41Z",
+    "description": "今年同时做了很多个项目，其中有一些是公司的，也有一些是自己的，大部分的代码都还是手写，但有些赶工期的项目使用 […]",
+    "source_root_domain": "zhangke.space"
+  },
+  {
+    "title": "我要一生修行的功课：合，合作，合人",
+    "url": "https://wenfeixiang.com/2026/12/tongzhougongjitianxiakuan/",
+    "date": "2026-12-03T14:43:12Z",
+    "description": "今年参加了相识多年的扁鹊老师的“穿越周期学院”系列课程，主要围绕企业转型、进退转守迁、穿越周期、商业排列等开展 […]",
+    "source_root_domain": "wenfeixiang.com"
+  },
+  {
+    "title": "富士胶片模拟x-T3第三方滤镜更新",
+    "url": "https://www.quji.org/archives/8989?pk_campaign=feed&pk_kwd=%25e5%25af%258c%25e5%25a3%25ab%25e8%2583%25b6%25e7%2589%2587%25e6%25a8%25a1%25e6%258b%259fx-t3%25e7%25ac%25ac%25e4%25b8%2589%25e6%2596%25b9%25e6%25bb%25a4%25e9%2595%259c%25e6%259b%25b4%25e6%2596%25b0",
+    "date": "2026-12-03T14:02:52Z",
+    "description": "我也是在b站看到的，有大神做了出来富士胶片模拟，刚好我有一台吃灰的富士相机，刚好是X-T3，按照视频教程，成功了，也属于是亲测，买富士相机不就是买的滤镜吗？特别强调，这个文章是我自己看的，你要是死机了我不负责哦。",
+    "source_root_domain": "quji.org"
+  },
+  {
+    "title": "BTC都跌倒5万了。。。 果然，及时止损",
+    "url": "https://versun.me/blog/tweet-2128475879169015939",
+    "date": "2026-12-03T13:06:09Z",
+    "description": "Versun 我前几天在 75700 平了😩，入了 VWRA，果然是韭菜命🤡 https://twitter.com/wolfyxbt/status/2118372499847254459 BTC都跌倒5万了。。。 果然，及时止损就是赚了🥹🥹",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "没有洗手间的饭店",
+    "url": "https://blog.solazy.me/20261203/",
+    "date": "2026-12-03T13:00:00Z",
+    "description": "今天吃午饭的一则见闻",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "无用命途：名不副实小商品，电视节目BGM",
+    "url": "https://blog.mfwt.top/index.php/archives/1755/",
+    "date": "2026-12-03T12:53:34Z",
+    "description": "《无用命途》，专门用来记录一些无用（甚至无厘头的）想法，每个想法后会附带一点内容，用来介绍和这个想法（及其衍生的）有关的东西，可能还会分享一下近况。每周最多更新一次，但不保证周更，主要看想法的活...",
+    "source_root_domain": "mfwt.top"
+  },
+  {
+    "title": "今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 3 日",
+    "url": "https://gugegt.com/20261203-world-ai-it-daily-hot-30.html",
+    "date": "2026-12-03T12:30:00Z",
+    "description": "每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。",
+    "source_root_domain": "gugegt.com"
+  },
+  {
+    "title": "Hark Pro 的 CEO 太拼了吧，",
+    "url": "https://versun.me/blog/tweet-2128447396158033996",
+    "date": "2026-12-03T11:12:58Z",
+    "description": "Hark Pro 的 CEO 太拼了吧，为了证明 Hark 的数据安全问题，都上测谎仪了😂，第一次见到这么认真的 CEO https://www.youtube.com/watch?v=tWBmrlKqlRs",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Dungeon Keeper updated",
+    "url": "https://macsourceports.com/game/dungeonkeeper",
+    "date": "2026-12-03T09:12:26Z",
+    "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Xash3D FWGS updated",
+    "url": "https://macsourceports.com/sourceport/xash3d-fwgs",
+    "date": "2026-12-03T09:06:27Z",
+    "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "esp32 cyd RDA5807M 收音机模块 固件编译",
+    "url": "https://dsx2016.com/esp32-cyd-rda5807m-radio-module-firmware/",
+    "date": "2026-12-03T07:27:24Z",
+    "description": "rda5807m 今天模块快递到了，可以开始调试第二个收音机模块rda5807m 看看电台会不会比之前的多和清... esp32 cyd RDA5807M 收音机模块 固件编译 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "为什么看对了方向还是亏钱：从 MAE 止损数据、两次出局原则到挂单即忘",
+    "url": "https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html",
+    "date": "2026-12-03T05:30:00Z",
+    "description": "引言 整本《Nine Transitions》最打动我的部分，其实不是前面那些精巧的 A2 或 W1P 形态，而是原书第一章占了整整 55 页篇幅的「交易心理学与执行护栏」（第 34–88 页），外加后面他拿自己上百笔实盘交割单算出来的止损统计。 交易做久了的人，几乎都掉进过同一个让人抓狂的怪圈：收盘看图，今天的大方向我明明看对了，甚至连拐点都在我计划的区域里；可翻开账户一看却是绿油油的亏损——要么止损塞得太近被一脚扫掉，要么怕回吐刚赚两跳就跑了，要么连亏两笔以后心态炸裂，在止损位赌气原地反手，半小时把一周的利润全赔光。 以前写总结时，我也爱写点「克服恐惧、保持耐心」之类的场面话；可真到了盘中上头那一秒，鸡汤是一点用都没有的。Cadaver 最厉害的地方，是他从来不指望靠意志力去压制人性，而是直接用 硬邦邦的统计数字和死规矩 ，把你在盘中犯浑的空间物理锁死。 四大交易错误分级：先查清楚自己到底死在哪一关 在原书第 61 页（2012 年 5 月 7 日复盘）里，Cadaver 把所有亏钱的单子拆成了严格递进的四个错误层级： 方向性错误 （Directional error）：原趋势已经",
+    "source_root_domain": "forecho.com"
+  },
+  {
+    "title": "大多数突破都会失败：震荡区间里的 fBO、BP、DP 与 TTR 生存手册",
+    "url": "https://blog.forecho.com/most-breakouts-fail-trading-range-playbook.html",
+    "date": "2026-12-03T05:00:00Z",
+    "description": "引言 如果把交易员的亏损交割单按行情环境分个类，震荡区间绝对是头号碎钞机。 我自己最惨痛的来回挨耳光记录，几乎全发生在震荡日：价格拉出一根大阳线冲到前高附近，看着像极了单边启动，赶紧追多进去，结果刚成交就掉头砸回区间中间；等跌到下沿拉出大阴线，看着又像破位暴跌，反手割肉追空，转眼又被拉起来扫掉止损。一天折腾下来，指数收盘几乎没动，账户本金却结结实实削掉了一大块。 重读《Nine Transitions》里关于震荡区间的二十多篇复盘，最让我警醒的是原书第 307 页和第 339 页的一句定性： 如果说单边趋势是一串连续的「突破回调」（ BP ），那震荡区间本质上就是一串连续失败的新趋势尝试（ fBO ）。 只要在盘中认出今天大概率是震荡日，你的默认假设就必须倒过来——在证明突破真的站稳之前，先假设每一次突破都是假的。 进场前先卡死两条红线：4 点宽度门槛与「十字星斯坦」禁区 以前我做震荡区间最大的问题，是见到假突破就想抓，连两三个点的窄幅横盘也忍不住冲进去刷单。 但 Cadaver 在原书第 339 页（2012 年 2 月 3 日复盘）算过一笔极其清醒的账：普通失败突破（ fBO ）触",
+    "source_root_domain": "forecho.com"
+  },
+  {
+    "title": "听华仔新专辑",
+    "url": "https://www.hecaitou.com/2026/12/listening-to-andy-laus-new-album.html",
+    "date": "2026-12-03T04:54:01Z",
+    "description": "今天早上，我一直在听刘德华的新专辑《About Life》，一共六首歌，全部都是粤语，其中有五首刘德华参与了作词。 听下来感觉很奇妙。 需要和读者里的小朋友解释一下，刘德华是我初中高中时代的香港流行歌星，曾经是所谓的「香港四大天王」之一。另外三位是被强行降咖拉进来的张学友，歌唱水平很水平的黎明，还有跳舞担当郭富城。刘德华一开始唱歌不行，主要是靠拍电影，但是后来越唱越好，人们真的是为了他的歌声埋单。 想一下，那是 90 年代，现在是 21 世纪的 20 年代马上要 30 年代。在那么多年之后，我少年时代熟悉的流行巨星又出了一张专辑，而且是新歌，也就是说刘德华突然更新了，这种感觉能理解吗？ 黎明没有再出专辑，郭富城也没有，歌神张学友在 2014 年发布了最后一张新专《醒着做梦》，今年 7 月出了一张宝丽金 55 周年精选集，但都是老歌。而刘德华还在开工，还在出新专辑，这一刻仿佛昔日重来，街上的磁带店 CD 店又挂起了巨大的海报和水牌，宣告刘德华新专辑到货，密密麻麻的人头从海报下蜂拥而入。 你说我有多喜欢？谈不上多喜欢。当年我喜欢的是张国荣、张学友，可以喜欢的歌手太多，忙不过来喜欢刘德华。但",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "趋势怎么死、反转怎么做：从趋势终结（TT）到楔形反转 W 与 W1P",
+    "url": "https://blog.forecho.com/wedge-reversal-w1p-and-trend-termination.html",
+    "date": "2026-12-03T04:30:00Z",
+    "description": "引言 之前写那六篇总结的时候，我漏掉了整本《Nine Transitions》里最关键的一块拼图： 一轮趋势到底是怎么死的，以及什么条件下才允许你反手做逆势反转。 回想我自己亏钱最惨的那些日子，十次里有八次死在「猜顶摸底」上：看到行情推了三波，嘴里喊着「三推楔形见顶」，一头扎进去做空，结果人家只是在半山腰歇口气，两根大阳线直接把我的止损轰上天；等好不容易遇到一次真反转，前面已经被假反转打怕了，反而缩着脖子不敢进。 把原书里关于 TT （趋势终结）、 W （楔形反转）和 W1P （楔形反转后的首次回调）的几十张实盘图拉出来对比之后，我才彻底想明白：以前我老挨打，是因为把「 原趋势走不动了 」直接等同于「 反方向马上要大涨/大跌了 」。在九种转换矩阵里，这是两个截然不同的格子，一边只准平仓跑路，另一边才准掏枪反击。 先认清三种「只平仓不反手」的趋势终结（TT） 一轮单边趋势走累之后，大概率并不会直接走出 V 型大反转，而是先滑进横向震荡区间。原书第 312 页和第 336 页把这种「趋势谢幕转横盘」归纳成三大标准剧本，统称为 TT （Trend Termination）： 高/低位滑入窄幅",
+    "source_root_domain": "forecho.com"
+  },
+  {
+    "title": "Command & Conquer updated",
+    "url": "https://macsourceports.com/game/cnc",
+    "date": "2026-12-03T04:20:15Z",
+    "description": "The build of Vanilla Conquer (for Command & Conquer) for Command & Conquer has been updated to version 1.0-20261202 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Command & Conquer: Red Alert updated",
+    "url": "https://macsourceports.com/game/cncra",
+    "date": "2026-12-03T04:20:15Z",
+    "description": "The build of Vanilla Conquer (for Command & Conquer: Red Alert) for Command & Conquer: Red Alert has been updated to version 1.0-20261202 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "趋势日实战分类：硬趋势、软趋势与 Spike and Channel 的不同打法",
+    "url": "https://blog.forecho.com/trend-day-hard-trend-soft-trend-playbook.html",
+    "date": "2026-12-03T04:00:00Z",
+    "description": "引言 做趋势交易最憋屈的一种亏法，不是没看出方向，而是 明明看对了方向，手里的尺子却量错了行情的脾气 。 我自己就经历过好几次这种精神折磨：前一天刚在普通趋势里靠「回踩 20 EMA 等两腿 A2 」赚得舒舒服服，第二天碰上开盘一路狂泻的暴跌日，我老老实实坐在电脑前等价格反弹回 20 EMA ；结果等了两个小时连均线的影子都没摸着，实在憋不住觉得「跌这么猛总该反弹了吧」，伸手抄了一把底，瞬间被按在水下打爆。等到第三天学乖了，看到回调一两跳就敢直接追进去，偏偏那天又是个一步三回头的慢牛通道，刚追在阳线高点就被拉回来洗掉止损。 在《Nine Transitions》第 31 到 33 页以及第 150 页的专题复盘里，Cadaver 把这种错位点得很透： 同样叫趋势日，硬趋势（Hard Trend）、软趋势（Soft Trend，他又叫冰川日 Glacier Day）和急速与通道日（Spike and Channel），底层的订单流节奏完全不是一回事。 下单前不先给当天的趋势定个性，再标准的形态也会做得无比别扭。 一图分清三种趋势脾气，别拿一把尺子量到底 为了盘中前一个小时就能快速对号入座",
+    "source_root_domain": "forecho.com"
+  },
+  {
+    "title": "吃透 A2：为什么它是整套价格行为体系里最核心的顺势武器",
+    "url": "https://blog.forecho.com/what-is-a2-price-action-setup.html",
+    "date": "2026-12-03T03:30:00Z",
+    "description": "引言 学过 Al Brooks 课程的人第一次看《Nine Transitions》，十有八九会冒出同一个疑问：明明已经有现成的 H2 （多头高二）和 L2 （空头低二）了，为什么 Cadaver 非要自己造一个词叫 A2 ？ 我以前也没把这层差别当回事，觉得无非就是换了个马甲，所以在旧版文章里只是泛泛写了几句「趋势里等两腿回调靠近均线」。直到把原书里关于 A2 变体、 G2 （二次均线缺口）以及 fA2 （失败 A2 可逆交易）的十几篇复盘对照着 K 线图全部过了一遍，才明白这个改名背后藏着极强的实战针对性。 严格按 Al Brooks 的逐根 K 线高低点去数 H1 / H2 ，在教科书里很清晰，可一到真实 5 分钟盘面上经常抓瞎：有时候第一腿和中间的反抽之间夹了两根内包线（Inside Bar），有时候第二腿只是微弱刺破甚至没破第一腿极值，死抠 K 线计数的人在盘中算着算着就把好机会漏掉了，或者在不沾着均线的半空中硬数出一个 H2 冲进去挨洗。 Cadaver 把它重新定义为 A2 （2-Legged move to Average，向 20 EMA 均线靠拢的近似两段式回调），",
+    "source_root_domain": "forecho.com"
+  },
+  {
+    "title": "1Rev 与 1PB：早盘最值得盯紧的两笔波段机会",
+    "url": "https://blog.forecho.com/first-reversal-and-first-pullback.html",
+    "date": "2026-12-03T03:00:00Z",
+    "description": "引言 在《Nine Transitions》的全天复盘图里，上午盘（开盘头 90 分钟）最肥、最容易一口气拿到收盘的波段单，十有八九挂着两个标签： 1Rev （当日首次反转）或者 1PB （首次回调）。 但实话实说，我之前写的那版总结把这两个概念讲得太含糊了。真正在盘中盯过 5 分钟图的人都知道，最让人头皮发麻的根本不是背下它们的中文意思，而是当早盘连拉三根阴线、第四根突然收出一根阳线时，你脑子里跳出来的那个灵魂拷问： 眼前这根阳线到底是能抄底的 1Rev ，还是空头下跌途中的小喘息，等我买进去就要被反杀成空头的 1PB ？ 把原书三年间关于早盘拐点的十几篇专题复盘串起来读完，我才发现 Cadaver 自己后来也嫌早期笼统标个 1Rev 太容易误导读者，专门在 2011 年 10 月（原书第 296 页）对 1Rev 做了一次彻底的外科手术拆解，并给出了它和 1PB 之间最核心的转换机关。 别再拿一个筐装所有早盘反转：1Rev 的真实拆解 为什么很多人一练 1Rev 就频繁挨止损？因为大家把开盘头一个小时里所有反向 K 线全叫成了 1Rev 。 在原书第 296 页和第 325 页里，",
+    "source_root_domain": "forecho.com"
+  },
+  {
+    "title": "开盘前 30 分钟怎么读盘：跳空缺口、b1 标尺与开盘区间",
+    "url": "https://blog.forecho.com/how-to-read-the-open-first-30-minutes.html",
+    "date": "2026-12-03T02:30:00Z",
+    "description": "引言 日内交易最容易把心态做崩的时段，往往就是开盘后的前 30 分钟（对应 5 分钟图上的 b1 到 b6 ）。 我自己以前最常干的蠢事，就是开盘铃一响就急着站队：看到大幅跳空低开， b1 收了一根阴线，脑子里立刻喊「开盘单边熊市」，赶紧在 b1 底下追空；结果空单刚进去，价格反手拉起来回补昨收缺口，把我止损扫在最低点。等第二天吸取教训不敢追了，遇到两次补缺失败的真单边，又从头看到尾不敢上车。 翻完 Cadaver 在《Nine Transitions》里横跨三年的早盘复盘才明白，开盘前 30 分钟根本不是用来「抢第一枪」的，而是用来给全天画路标的。在找具体的 1Rev 或 1PB 之前，盘面其实已经通过 跳空缺口怎么处理 、 首根 K 线 b1 有多大 、以及 前两推有没有重叠 把底牌亮出来了。 三步定调：先看缺口、b1 尺寸与前两推剧本 为了不在开盘头几根 K 线里被多空假动作牵着鼻子走，我把原书分散在导论与复盘里的早盘规则压成了下面这三步过滤： 图里的分类标准已经写得很直白了，这里只挑几个我在实盘和复盘里最容易踩坑的判断细节展开说说。 零缺口平开时，别把昨天的趋势线擦掉 很多人每",
+    "source_root_domain": "forecho.com"
+  },
+  {
+    "title": "人类的尾巴",
+    "url": "https://mobius.blog/26363.html",
+    "date": "2026-12-03T02:25:17Z",
+    "description": "有科学家研究，可以通过给人类安装一个外置的机械尾巴，来控制身体平衡，特别是在从事需要双手的工作、无法通过手臂调 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "九种转换（Nine Transitions）：用一张 3×3 矩阵装下所有价格行为形态",
+    "url": "https://blog.forecho.com/nine-transitions-price-action-framework.html",
+    "date": "2026-12-03T02:00:00Z",
+    "description": "引言 三月底的时候，我照着 Cadaver 那本 405 页的博客文集 Nine Transitions: Price Action trading on the Emini (2010–2012) 匆忙整理过六篇读书总结。最近自己回头重看那六篇旧文，越看越觉得不对劲：满篇都是「先看趋势清不清楚」「信号棒要干净」「止损放在结构外」这类放之四海而皆准的正确的废话，连原书最核心的书名——「 九种转换 」（Nine Transitions）到底指哪九种转换都没讲清楚，更别提书里三百多张标普 500 迷你期货（ ES ）5 分钟实盘图上的细节了。 这段时间我干脆把整本 405 页原书连同全部 380 张复盘图从头到尾完整译校了一遍。啃完最大的感受是，学 Al Brooks 价格行为学的人太容易掉进「形态字典」里出不来了：光把双底牛旗、楔形、倒刺铁丝网、突破回踩、均线缺口棒背熟就要花掉大半年，真到了盘中 K 线一根根往右跳的时候，脑子里同时冒出三四个名字，反而不知道该信哪一个。 Cadaver 当年在 ninetrans.blogspot.com 连载三年日内复盘，干的最漂亮的一件事，就是把 A",
+    "source_root_domain": "forecho.com"
+  },
+  {
+    "title": "OpenDesign Go 最近活动有点",
+    "url": "https://versun.me/blog/tweet-2128301289931202628",
+    "date": "2026-12-03T01:32:24Z",
+    "description": "OpenDesign Go 最近活动有点猛啊，购买任意套餐就可以有 7 天无限用 7 个模型，而且还是首个推出 MAGI-2 不限量使用的平台，还可以无限用 DeepSeek V4.1 Flash 和 GPT Image 等 60刀/月有780刀的额度，这羊毛有点香呐，有上车的同学吗，体验怎么样 https://go.open-design.ai/zh/?utm source=twitter&utmmedium=creator&utmcampaign=261201magi&utmcontent=creator071&ref=70c28fa5952944e9a333a953e4c26dc2",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "从 Codex 到 Paseo：我的 AI 工具是怎么配合的",
+    "url": "https://depp.wang/2026/agent-tools/",
+    "date": "2026-12-03T00:37:48Z",
+    "description": "现在使用 AI Agent，我电脑里会用到好几个工具： Codex App 、 Codex CLI 、 cmux 、 Paseo ，还有做视频和语音的 ChatCut 、 ElevenLabs 等。它们有些功能是重叠的，但我用下来发现，没有一个工具能解决所有问题，配合起来反而更顺手。",
+    "source_root_domain": "depp.wang"
+  },
+  {
+    "title": "后量子密码学：ML-KEM 与 ML-DSA 原理详解",
+    "url": "https://wcowin.work/blog/Cryptography/post-quantum-ml-kem-ml-dsa/",
+    "date": "2026-12-03T00:00:00Z",
+    "description": "后量子密码学：ML-KEM 与 ML-DSA 原理详解 打开一个 HTTPS 网站时，浏览器要完成两件事。第一件事是和服务器建立一份只有双方知道的秘密，后面的数据就用从这份秘密派生的密钥加密。第二件事是确认和自己交换密钥的确实是要访问的服务器。迁移到后量子密码时，这两件事要分别处理。ML-KEM 负责建...",
+    "source_root_domain": "wcowin.work"
+  },
+  {
+    "title": "AI 资讯源简报｜2026 年 12 月 3 日 08:00",
+    "url": "https://gugegt.com/20261203-ai-sources-briefing-0800.html",
+    "date": "2026-12-03T00:00:00Z",
+    "description": "7 个 AI 资讯源 12 月 3 日 08:00 更新汇总：AI News、Hugging Face Papers、alphaXiv、arXiv、LMArena、Artificial Analysis。本期 The Batch 没有新一期。",
+    "source_root_domain": "gugegt.com"
+  }
+]
