@@ -27,6 +27,11 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-05 | [2026.12.5](https://www.justzht.com/2026-12-5/) | 又是好久没写博客了。写写都干了啥 和 Wendy 一直在 date，感恩节一起去了洛杉矶玩。在迪斯尼玩了一堆项目。坐了银河 |
+| 2026-12-05 | [X-COM: Apocalypse updated](https://macsourceports.com/game/xcomapoc) | The build of OpenApoc for X-COM: Apocalypse has been updated to version 20261205 of the project |
+| 2026-12-05 | [拿着新武器打旧仗：别只用 AI 加速旧解法](https://atbug.com/ai-coding-new-weapon-old-war-beyond-accelerating-legacy-solutions/) | TL;DR AI 编程拉低了写代码的成本，但多数团队只用它加速旧解法，却很少用它去解锁过去够不着的更优解。 拿着新武器，打着旧仗 最近不少团队都在重算一笔账：以前为了省人力，很多基础设施组件直接买商业订阅；现在有了 AI 编程，核心逻辑不算复杂，大家开始琢磨自己重写一套。 从“买”到“自研”迈出了一… |
+| 2026-12-05 | [wordpress独立博客年终总结和2027新年计划](https://dsx2016.com/year-end-wordpress-blog-recap-and-2027-new-year-plan/) | 年终总结 2026年12月，马上再过半个月就要到2027年 年终总结不必等到年末最后一天，现在刚好有空，简单理... wordpress独立博客年终总结和2027新年计划 最先出现在 大师兄2016 。 |
+| 2026-12-05 | [今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 5 日](https://gugegt.com/20261205-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
 | 2026-12-05 | [wordpress独立博客图片相关注意事项](https://dsx2016.com/important-considerations-for-images-on-your-wordpress-independent-blog/) | 网站图片 如果说博客里面什么最重要，那就是图片 一图胜万言，好的图片可以提供比文字更加丰富的内容，两者结合效果... wordpress独立博客图片相关注意事项 最先出现在 大师兄2016 。 |
 | 2026-12-05 | [Odamex updated](https://macsourceports.com/sourceport/odamex) | The build of Odamex for the DOOM engine series of games has been updated to version 12.4.0 of the project\n\nhttps://macsourceports.com/sourceport/oda… |
 | 2026-12-05 | [No One Lives Forever 2: A Spy in H.A.R.M.'s Way updated](https://macsourceports.com/game/nolf2) | The build of NOLF2 for Mac for No One Lives Forever 2: A Spy in H.A.R.M.'s Way has been updated to version 0.7.5 of the project |
@@ -54,6 +59,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-05 | [AI 资讯源简报｜2026 年 12 月 5 日 08:00](https://gugegt.com/20261205-ai-sources-briefing-0800.html) | 7 个 AI 资讯源 12 月 5 日 08:00 更新汇总：AI News、The Batch、Hugging Face Papers、alphaXiv、arXiv、LMArena。本期 Artificial Analysis 智力指数仍为 v5.0.2，前五名没有变化。 |
 | 2026-12-05 | [2025年末行记：长沙与武汉篇](https://blog.sakoamc.com/posts/25cswh/) | 题记：时间隔得有点久了，写的时候不免有些絮絮叨叨。看着零散的关键词与旧照片，把那段脱离信息洪流的出行慢慢拼回来。 |
 | 2026-12-04 | [Cave Story updated](https://macsourceports.com/game/cavestory) | The build of doukutsu-rs for Cave Story has been updated to version 1.0.0 of the project |
+| 2026-12-04 | [AI 早报 2026-12-05：剑桥 AI 在真实筛查中找出全部 13 例肾癌：3999 人试验，特异性 93.4%](https://www.jtxyh.com/daily/2026-12-05/) | 2026-12-05 AI 早报，共 13 条动态。剑桥大学团队在《自然·健康》发表研究：AI 工具 RADAR 在英国约克郡肾癌筛查试验的 3999 名受试者中，找出了全部 13 例经病理确认的肾癌，特异性 93.4%，AUC 0.983。美国联邦第二巡回上诉法院 12 月 4 日以 2 比 1… |
 | 2026-12-04 | [别为倒霉付两次账](https://blog.solazy.me/20261204/) | 有的时候遇到了不好的事情，不在于我们是否冷静，而在于我们情绪化什么时候收住，以及我们收住坏情绪之后如何收场 |
 | 2026-12-04 | [逃离直男大省](https://www.geedea.pro/article/bye-shandong/) | 我怎么又搬家了？ 不到五个月前 ，我从重庆的出租屋搬到了济南。之所以是出租屋而不是学校宿舍，是因为我在 去年五月 成为了走读生（顺带一提那篇文章的怨气太重，现在我都不太受得了）。这次是从济南搬到北京，还没毕业就提前开始北漂，有点不知道是命苦还是兴奋。 正式开始之前写插入一段话。我最近为搬家忙得焦头烂… |
 | 2026-12-04 | [wordpress独立博客外部链接索引](https://dsx2016.com/external-backlink-index-for-independent-wordpress-blogs/) | 外部链接 wordpress独立博客之所以独立，是因为对搜索引擎，新网站都会进入几个月的考察期 没有外部链接的... wordpress独立博客外部链接索引 最先出现在 大师兄2016 。 |

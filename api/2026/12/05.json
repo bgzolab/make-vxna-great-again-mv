@@ -1,5 +1,40 @@
 [
   {
+    "title": "2026.12.5",
+    "url": "https://www.justzht.com/2026-12-5/",
+    "date": "2026-12-05T18:49:20Z",
+    "description": "又是好久没写博客了。写写都干了啥 和 Wendy 一直在 date，感恩节一起去了洛杉矶玩。在迪斯尼玩了一堆项目。坐了银河",
+    "source_root_domain": "justzht.com"
+  },
+  {
+    "title": "X-COM: Apocalypse updated",
+    "url": "https://macsourceports.com/game/xcomapoc",
+    "date": "2026-12-05T14:28:55Z",
+    "description": "The build of OpenApoc for X-COM: Apocalypse has been updated to version 20261205 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "拿着新武器打旧仗：别只用 AI 加速旧解法",
+    "url": "https://atbug.com/ai-coding-new-weapon-old-war-beyond-accelerating-legacy-solutions/",
+    "date": "2026-12-05T14:24:00Z",
+    "description": "TL;DR AI 编程拉低了写代码的成本，但多数团队只用它加速旧解法，却很少用它去解锁过去够不着的更优解。 拿着新武器，打着旧仗 最近不少团队都在重算一笔账：以前为了省人力，很多基础设施组件直接买商业订阅；现在有了 AI 编程，核心逻辑不算复杂，大家开始琢磨自己重写一套。 从“买”到“自研”迈出了一大步，可一到技术选型，选择又回到了原点：团队平时写什么业务框架，新项目就接着用什么。哪怕要写的是个吃性能、对内存很敏感的底层组件，最后落地的依然是最顺手的老技术栈。 这就是很多团队当下的状态： 拿着新武器，打着旧仗。 云计算早期发生过一模一样的事。很多团队的第一反应是把物理机上的单体原封不动搬上云主机（Lift and Shift）——机器换了，架构一点没变。今天用 AI 编程也一样：大家本能地把写三天的旧栈代码压缩到三小时，用它加速了“旧的解法”，却很少拿它去解锁那些技术上更合适、过去只是因为研发和学习成本太高而被毙掉的“更优解”。 当然，写高频变更、全员轮值的核心业务代码，坚持 Choose Boring Technology 本来就是务实的工程纪律。本文讨论的不是核心业务，而是那些 运",
+    "source_root_domain": "atbug.com"
+  },
+  {
+    "title": "wordpress独立博客年终总结和2027新年计划",
+    "url": "https://dsx2016.com/year-end-wordpress-blog-recap-and-2027-new-year-plan/",
+    "date": "2026-12-05T14:21:55Z",
+    "description": "年终总结 2026年12月，马上再过半个月就要到2027年 年终总结不必等到年末最后一天，现在刚好有空，简单理... wordpress独立博客年终总结和2027新年计划 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 5 日",
+    "url": "https://gugegt.com/20261205-world-ai-it-daily-hot-30.html",
+    "date": "2026-12-05T12:30:00Z",
+    "description": "每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。",
+    "source_root_domain": "gugegt.com"
+  },
+  {
     "title": "wordpress独立博客图片相关注意事项",
     "url": "https://dsx2016.com/important-considerations-for-images-on-your-wordpress-independent-blog/",
     "date": "2026-12-05T12:17:41Z",
@@ -187,6 +222,13 @@
     "date": "2026-12-04T21:15:27Z",
     "description": "The build of doukutsu-rs for Cave Story has been updated to version 1.0.0 of the project",
     "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "AI 早报 2026-12-05：剑桥 AI 在真实筛查中找出全部 13 例肾癌：3999 人试验，特异性 93.4%",
+    "url": "https://www.jtxyh.com/daily/2026-12-05/",
+    "date": "2026-12-04T16:00:00Z",
+    "description": "2026-12-05 AI 早报，共 13 条动态。剑桥大学团队在《自然·健康》发表研究：AI 工具 RADAR 在英国约克郡肾癌筛查试验的 3999 名受试者中，找出了全部 13 例经病理确认的肾癌，特异性 93.4%，AUC 0.983。美国联邦第二巡回上诉法院 12 月 4 日以 2 比 1…",
+    "source_root_domain": "jtxyh.com"
   },
   {
     "title": "别为倒霉付两次账",
