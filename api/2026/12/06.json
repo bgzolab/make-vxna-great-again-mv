@@ -1,0 +1,429 @@
+[
+  {
+    "title": "提升 Code Review 质量的技巧",
+    "url": "https://versun.me/blog/tips-to-improve-code-review-quality",
+    "date": "2026-12-06T02:28:00Z",
+    "description": "前几天阅读并学习了 Anthropic 发布的一篇长文：《How the Claude Code team does code review》，介绍 Anthropic 内部如何审查大量由 Claude 生成的代码 TLDR: 以下技巧是根据文章内容和我的日常经验总结出来的 建立 review baseline，之后只进行增量审查 大型的 diff 第一次可以做 deep review 一轮...",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "≡ 023｜AI 对于写作真的有危害吗？",
+    "url": "https://mobius.blog/26387.html",
+    "date": "2026-12-06T01:30:00Z",
+    "description": "虽然我只有270个 Newsletter 订阅者，但我还是会把一些更先锋、更值得思考的话题作为每周推送的邮件进 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "科技资讯中文早报｜2026-12-06",
+    "url": "https://versun.me/blog/tech-news-daily-2026-12-06",
+    "date": "2026-12-06T00:20:00Z",
+    "description": "值得关注 OpenAI 与 Anthropic 联合声明：测试中的模型发现了互联网密码学的数学弱点 Simon Willison 引述了两家实验室罕见的联合声明：OpenAI 与 Anthropic 的研究人员在测试未发布模型时，分别独立发现了保护互联网的部分密码学底层数学中\"一直存在\"的弱点。声明称这些发现不影响 NIST...",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "wordpress独立博客网站关于域名的选择",
+    "url": "https://dsx2016.com/domain-selection-for-wordpress-independent-blogging-websites/",
+    "date": "2026-12-06T00:05:36Z",
+    "description": "域名后缀 本文现在的域名15美元一年，因为是.com的域名，而且域名服务商也一直在涨价 如果是.xyz的域名就... wordpress独立博客网站关于域名的选择 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "AI 资讯源简报｜2026 年 12 月 6 日 08:00",
+    "url": "https://gugegt.com/20261206-ai-sources-briefing-0800.html",
+    "date": "2026-12-06T00:00:00Z",
+    "description": "7 个 AI 资讯源 12 月 6 日 08:00 更新汇总：AI News、Hugging Face Papers、arXiv、Artificial Analysis。本期 The Batch 没有新一期，alphaXiv 没有新论文，LMArena 智能体榜前五名分数与昨日完全相同。",
+    "source_root_domain": "gugegt.com"
+  },
+  {
+    "title": "2026.12.5",
+    "url": "https://www.justzht.com/2026-12-5/",
+    "date": "2026-12-05T18:49:20Z",
+    "description": "又是好久没写博客了。写写都干了啥 和 Wendy 一直在 date，感恩节一起去了洛杉矶玩。在迪斯尼玩了一堆项目。坐了银河",
+    "source_root_domain": "justzht.com"
+  },
+  {
+    "title": "X-COM: Apocalypse updated",
+    "url": "https://macsourceports.com/game/xcomapoc",
+    "date": "2026-12-05T14:28:55Z",
+    "description": "The build of OpenApoc for X-COM: Apocalypse has been updated to version 20261205 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "拿着新武器打旧仗：别只用 AI 加速旧解法",
+    "url": "https://atbug.com/ai-coding-new-weapon-old-war-beyond-accelerating-legacy-solutions/",
+    "date": "2026-12-05T14:24:00Z",
+    "description": "TL;DR AI 编程拉低了写代码的成本，但多数团队只用它加速旧解法，却很少用它去解锁过去够不着的更优解。 拿着新武器，打着旧仗 最近不少团队都在重算一笔账：以前为了省人力，很多基础设施组件直接买商业订阅；现在有了 AI 编程，核心逻辑不算复杂，大家开始琢磨自己重写一套。 从“买”到“自研”迈出了一大步，可一到技术选型，选择又回到了原点：团队平时写什么业务框架，新项目就接着用什么。哪怕要写的是个吃性能、对内存很敏感的底层组件，最后落地的依然是最顺手的老技术栈。 这就是很多团队当下的状态： 拿着新武器，打着旧仗。 云计算早期发生过一模一样的事。很多团队的第一反应是把物理机上的单体原封不动搬上云主机（Lift and Shift）——机器换了，架构一点没变。今天用 AI 编程也一样：大家本能地把写三天的旧栈代码压缩到三小时，用它加速了“旧的解法”，却很少拿它去解锁那些技术上更合适、过去只是因为研发和学习成本太高而被毙掉的“更优解”。 当然，写高频变更、全员轮值的核心业务代码，坚持 Choose Boring Technology 本来就是务实的工程纪律。本文讨论的不是核心业务，而是那些 运",
+    "source_root_domain": "atbug.com"
+  },
+  {
+    "title": "wordpress独立博客年终总结和2027新年计划",
+    "url": "https://dsx2016.com/year-end-wordpress-blog-recap-and-2027-new-year-plan/",
+    "date": "2026-12-05T14:21:55Z",
+    "description": "年终总结 2026年12月，马上再过半个月就要到2027年 年终总结不必等到年末最后一天，现在刚好有空，简单理... wordpress独立博客年终总结和2027新年计划 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 5 日",
+    "url": "https://gugegt.com/20261205-world-ai-it-daily-hot-30.html",
+    "date": "2026-12-05T12:30:00Z",
+    "description": "每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。",
+    "source_root_domain": "gugegt.com"
+  },
+  {
+    "title": "wordpress独立博客图片相关注意事项",
+    "url": "https://dsx2016.com/important-considerations-for-images-on-your-wordpress-independent-blog/",
+    "date": "2026-12-05T12:17:41Z",
+    "description": "网站图片 如果说博客里面什么最重要，那就是图片 一图胜万言，好的图片可以提供比文字更加丰富的内容，两者结合效果... wordpress独立博客图片相关注意事项 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "Odamex updated",
+    "url": "https://macsourceports.com/sourceport/odamex",
+    "date": "2026-12-05T12:00:37Z",
+    "description": "The build of Odamex for the DOOM engine series of games has been updated to version 12.4.0 of the project\\n\\nhttps://macsourceports.com/sourceport/odamex\\n\\n#macgaming #retrogaming #macOS #odamex #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "No One Lives Forever 2: A Spy in H.A.R.M.'s Way updated",
+    "url": "https://macsourceports.com/game/nolf2",
+    "date": "2026-12-05T12:00:36Z",
+    "description": "The build of NOLF2 for Mac for No One Lives Forever 2: A Spy in H.A.R.M.'s Way has been updated to version 0.7.5 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Ken's Labyrinth updated",
+    "url": "https://macsourceports.com/game/kenslabyrinth",
+    "date": "2026-12-05T12:00:35Z",
+    "description": "The build of LAB3D/SDL for Ken's Labyrinth has been updated to version 4.4.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "恢复、调整和更坚定的心",
+    "url": "https://www.lazydaily.cn/2026/12/05/b598345f-a6f9-4a13-bc76-b37b9064880d/",
+    "date": "2026-12-05T11:29:16Z",
+    "description": "这篇周记记录 2026-10-25 至 2026-12-05。 不出意外，这次更新又间隔了 1 个多月。 体重现在能保持在 140~145 斤之间，冬天不适合减肥。 天",
+    "source_root_domain": "lazydaily.cn"
+  },
+  {
+    "title": "打码",
+    "url": "https://mobius.blog/26410.html",
+    "date": "2026-12-05T10:54:01Z",
+    "description": "“为什么给犯罪者打码，而受害人不打码？” “因为总有人长得很像犯罪者，避免误伤。” “那就没人长得像受害者吗？ […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "2013，原来她们也在用",
+    "url": "https://www.tortorse.com/archives/they-were-using-pregnancy-reminder-too-2013/",
+    "date": "2026-12-05T09:58:57Z",
+    "description": "2013，原来她们也在用",
+    "source_root_domain": "tortorse.com"
+  },
+  {
+    "title": "Might and Magic VII: For Blood and Honor updated",
+    "url": "https://macsourceports.com/game/mightandmagic7",
+    "date": "2026-12-05T09:08:01Z",
+    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-05T09:05:54Z",
+    "description": "The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261205 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "wordpess独立博客移动端适配",
+    "url": "https://dsx2016.com/wordpress-independent-blogs-mobile-optimization/",
+    "date": "2026-12-05T07:31:46Z",
+    "description": "移动端 已经提到无数次，现在很多人，基本没有电脑，只有手机 除非在上班或者需要电脑软件的时候，才会打开电脑，剩... wordpess独立博客移动端适配 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "wordpress独立博客网站和静态工具sass网站",
+    "url": "https://dsx2016.com/wordpress-independent-blog-and-static-sass-website/",
+    "date": "2026-12-05T05:48:57Z",
+    "description": "先说结果 写了半年的astrojs独立博客，bing搜索引擎收录大部分，点击展示和点击并不多，谷歌搜索引擎第一... wordpress独立博客网站和静态工具sass网站 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "巴菲特留给子女的五十句箴言",
+    "url": "https://www.hecaitou.com/2026/12/warren-buffetts-50-words-of-wisdom-for-his-children.html",
+    "date": "2026-12-05T05:47:03Z",
+    "description": "股神巴菲特度过了漫长的一生，在投资和慈善领域享有盛名，同时也因为他不忘享受生活而为世人所铭记。很多人其实并不知道，他在子女教育问题上也同样用心，曾经把自己一生的智慧浓缩成五十句箴言教给所有儿女： 1. 别人贪婪时我恐惧，别人恐惧时我贪婪。 2. 只有在潮水退去时，你才会知道谁一直在裸泳。 3. 投资的第一条准则是不要赔钱；第二条准则是永远不要忘记第一条。 4. 以合理的价格买一家伟大的公司，远胜过以伟大的价格买一家平庸的公司。 5. 如果你不愿意持有一只股票十年，那就连十分钟都不要持有。 6. 风险来自你不知道自己在做什么。 7. 价格是你付出的，价值才是你得到的。 8. 建立声誉需要20年，毁掉它只要带上一个比你年轻 20 岁的女子去夜市。 9. 人生就像滚雪球，重要的是找到很湿的雪和很长的坡。 10. 分散投资是对无知的保护；如果你知道自己在做什么，分散就没有意义。 11. 如果你投资了可口可乐，就不要继续在众人的面前喝任何一口百事可乐。 12. 宁可先买房，也不要买车，车子不是资产。 13. 选对人比选对股票重要，而很多人选人生伴侣的眼光比股市里的散户选股票还要糟糕。 14. 不",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "New Release: Dragon Wars",
+    "url": "https://macsourceports.com/game/dragonwars",
+    "date": "2026-12-05T04:29:52Z",
+    "description": "If you were an RPG fan in 1989, you probably knew The Bard's Tale , and Dragon Wars is about as close as you'll get to the original Bard's Tale IV , because that's exactly…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "wordpress独立博客设置和开放rss订阅",
+    "url": "https://dsx2016.com/setting-up-and-enabling-rss-subscription-for-an-independent-wordpress-blog/",
+    "date": "2026-12-05T04:17:33Z",
+    "description": "什么是rss 博客是一个上古名词，也是一个上古的事物，现在的人已经很少写博客了 都在看短视频，和ai对话，或者... wordpress独立博客设置和开放rss订阅 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "Command & Conquer: Generals updated",
+    "url": "https://macsourceports.com/game/cncgenerals",
+    "date": "2026-12-05T03:59:51Z",
+    "description": "The build of GeneralsX (for Command & Conquer: Generals) for Command & Conquer: Generals has been updated to version 1.0.10 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Command & Conquer: Generals - Zero Hour updated",
+    "url": "https://macsourceports.com/game/cncgeneralszh",
+    "date": "2026-12-05T03:59:50Z",
+    "description": "The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.0.10 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "wordpress独立博客的https设置和ssl证书等",
+    "url": "https://dsx2016.com/https-settings-and-ssl-certificates-for-independent-wordpress-blogs/",
+    "date": "2026-12-05T03:56:26Z",
+    "description": "ssl证书 以前作为小白，除了买昂贵的服务器，还会买ssl证书，证书有效期只有一年，且有的只能一个域名，而不是... wordpress独立博客的https设置和ssl证书等 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "php2shell在nginx+fpm下如何实现RCE (CVE-2026-109619)",
+    "url": "https://m4p1e.com/2026/12/05/php2shell/",
+    "date": "2026-12-05T03:45:44Z",
+    "description": "php2shell 描述的是怎样一种漏洞呢？ 用最精简且通俗易懂的话来说就是: 常用的PHP SAPI (Web服务器和PHP内核交互的接口)，例如Apache mod_php和PHP-FPM，都拥有单个进程内重复处理多个请求的能力，这样的进程我们简单称其为 PHP wor",
+    "source_root_domain": "m4p1e.com"
+  },
+  {
+    "title": "google 套餐最近肯定缩额度了！ 之",
+    "url": "https://versun.me/blog/tweet-2129050981099077917",
+    "date": "2026-12-05T03:11:24Z",
+    "description": "google 套餐最近肯定缩额度了！ 之前2个 pro 套餐还是干些活的 现在2个 pro 一个活都干不完🥹🥹",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "New Release: Atlantis Evolution",
+    "url": "https://macsourceports.com/game/atlantis4",
+    "date": "2026-12-05T02:48:03Z",
+    "description": "After Cryo shut down, some of its former developers started a new studio, Atlantis Interactive, and continued the series. Unlike the two games before it, Evolution is set entirely in…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "New Release: Atlantis II",
+    "url": "https://macsourceports.com/game/atlantis2",
+    "date": "2026-12-05T02:48:03Z",
+    "description": "North America got this one as Beyond Atlantis , and it leaves the sunken city behind for a quest that crosses continents and centuries. You play Ten, the Bearer of Light, who has to assemble…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "New Release: Atlantis III: The New World",
+    "url": "https://macsourceports.com/game/atlantis3",
+    "date": "2026-12-05T02:48:03Z",
+    "description": "In North America this was Beyond Atlantis II . This time you're a young Egyptologist searching the desert for a lost city, and things get strange quickly. Critics kept calling it…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "New Release: Atlantis: The Lost Tales",
+    "url": "https://macsourceports.com/game/atlantis",
+    "date": "2026-12-05T02:48:03Z",
+    "description": "Atlantis: The Lost Tales was Cryo Interactive's big entry in the late-'90s rush of games trying to be the next Myst , and in Europe it worked. It was one of the top-selling computer…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "wordpress独立博客申请adsence的一些过程",
+    "url": "https://dsx2016.com/applying-for-adsense-on-a-wordpress-blog-a-step-by-step-guide/",
+    "date": "2026-12-05T02:19:19Z",
+    "description": "wordpress前置条件 申请之前要做一些事情 比如添加隐私申明，关于我们（联系方式），免责声明等页面，方便... wordpress独立博客申请adsence的一些过程 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "科技资讯中文早报｜2026-12-05",
+    "url": "https://versun.me/blog/tech-news-daily-2026-12-05",
+    "date": "2026-12-05T00:53:00Z",
+    "description": "值得关注 AI 数学发现触发全行业后量子加密迁移警报，Chrome 给出 100 天倒计时 苹果、Google、OpenAI 等科技巨头罕见联合呼吁各组织\"尽快\"迁移到后量子加密。导火索是 OpenAI 和 Anthropic 向美国机构披露的数学新发现——虽然没有破解 RSA-2048，也没有构成\"即时广泛威胁\"（英国网安机构称发现\"新颖且有效\"），但信号表明 AI...",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "AI 创作变得有点奶头乐的趋势，折腾着各",
+    "url": "https://versun.me/blog/tweet-2129009476414132426",
+    "date": "2026-12-05T00:26:28Z",
+    "description": "@levelsio Everyone creates but nobody consumes AI 创作变得有点奶头乐的趋势，折腾着各种 AI 套餐，做着各种一次性的炫耀品 可惜没人在意你做了什么，因为大家都知道，只要花点 token 就能做到，非常廉价 所有人都沉浸在创作的快感中不能自拔 人人都在创作，却没人消费",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "AI 资讯源简报｜2026 年 12 月 5 日 08:00",
+    "url": "https://gugegt.com/20261205-ai-sources-briefing-0800.html",
+    "date": "2026-12-05T00:00:00Z",
+    "description": "7 个 AI 资讯源 12 月 5 日 08:00 更新汇总：AI News、The Batch、Hugging Face Papers、alphaXiv、arXiv、LMArena。本期 Artificial Analysis 智力指数仍为 v5.0.2，前五名没有变化。",
+    "source_root_domain": "gugegt.com"
+  },
+  {
+    "title": "2025年末行记：长沙与武汉篇",
+    "url": "https://blog.sakoamc.com/posts/25cswh/",
+    "date": "2026-12-05T00:00:00Z",
+    "description": "题记：时间隔得有点久了，写的时候不免有些絮絮叨叨。看着零散的关键词与旧照片，把那段脱离信息洪流的出行慢慢拼回来。",
+    "source_root_domain": "sakoamc.com"
+  },
+  {
+    "title": "Cave Story updated",
+    "url": "https://macsourceports.com/game/cavestory",
+    "date": "2026-12-04T21:15:27Z",
+    "description": "The build of doukutsu-rs for Cave Story has been updated to version 1.0.0 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "AI 早报 2026-12-05：剑桥 AI 在真实筛查中找出全部 13 例肾癌：3999 人试验，特异性 93.4%",
+    "url": "https://www.jtxyh.com/daily/2026-12-05/",
+    "date": "2026-12-04T16:00:00Z",
+    "description": "2026-12-05 AI 早报，共 13 条动态。剑桥大学团队在《自然·健康》发表研究：AI 工具 RADAR 在英国约克郡肾癌筛查试验的 3999 名受试者中，找出了全部 13 例经病理确认的肾癌，特异性 93.4%，AUC 0.983。美国联邦第二巡回上诉法院 12 月 4 日以 2 比 1…",
+    "source_root_domain": "jtxyh.com"
+  },
+  {
+    "title": "别为倒霉付两次账",
+    "url": "https://blog.solazy.me/20261204/",
+    "date": "2026-12-04T15:30:00Z",
+    "description": "有的时候遇到了不好的事情，不在于我们是否冷静，而在于我们情绪化什么时候收住，以及我们收住坏情绪之后如何收场",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "逃离直男大省",
+    "url": "https://www.geedea.pro/article/bye-shandong/",
+    "date": "2026-12-04T15:22:52Z",
+    "description": "我怎么又搬家了？ 不到五个月前 ，我从重庆的出租屋搬到了济南。之所以是出租屋而不是学校宿舍，是因为我在 去年五月 成为了走读生（顺带一提那篇文章的怨气太重，现在我都不太受得了）。这次是从济南搬到北京，还没毕业就提前开始北漂，有点不知道是命苦还是兴奋。 正式开始之前写插入一段话。我最近为搬家忙得焦头烂额，没时间打理 iiwd 的事情，也没时间写文章谈我对社群的构想和理念。如果你对独立万维网（indie web）感兴趣，可以到网站上看看。另外，我们的第一次 主题活动 也开启了，类似 IndieWeb Carnival ，但投稿形式不限于博客文章，欢迎参加！ 乏味的生活 济南是座老派的城市，老派到出租车广告全是辅导班、高考复读和考研考公班。其实我想用「无聊」这个词，因为我在这四个月里从不出门，完全不知道去哪儿。我对大明湖、趵突泉和各种泉水景点完全不感兴趣。从我家窗户就能看到泰山的某条山脉，我也从来没去爬过。唯一感兴趣的是山东美术馆，但不知道为什么我一直没打起劲儿去看。 兴许我和这座城市没能对上电波吧。不知道是生活环境还是工作给我带来的影响，我的生活也变得乏味了，我甚至连续两三个月都没有用 V",
+    "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "wordpress独立博客外部链接索引",
+    "url": "https://dsx2016.com/external-backlink-index-for-independent-wordpress-blogs/",
+    "date": "2026-12-04T12:48:57Z",
+    "description": "外部链接 wordpress独立博客之所以独立，是因为对搜索引擎，新网站都会进入几个月的考察期 没有外部链接的... wordpress独立博客外部链接索引 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 4 日",
+    "url": "https://gugegt.com/20261204-world-ai-it-daily-hot-30.html",
+    "date": "2026-12-04T12:30:00Z",
+    "description": "每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。",
+    "source_root_domain": "gugegt.com"
+  },
+  {
+    "title": "wordpress独立博客发布数量和内容质量",
+    "url": "https://dsx2016.com/publication-volume-and-content-quality-on-independent-wordpress-blogs/",
+    "date": "2026-12-04T12:26:52Z",
+    "description": "独立博客 首先，折腾wordpress独立博客的意义是什么？ 意义就是平台不能说的，独立博客可以说，哪怕不收录... wordpress独立博客发布数量和内容质量 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "用 git-filter-repo 拆分仓库历史",
+    "url": "https://www.wdssmq.com/post/20221027545.html",
+    "date": "2026-12-04T12:24:31Z",
+    "description": "有时需要把一个大仓库中的插件或子目录拆出来，作为独立仓库继续维护。 git-filter-repo 可以筛选历史记录中的指定路径，并按需保留、改写或移除目录层级。 安装 git-filter-repo 仓库如下，怎么安装问 AI 吧，这篇文章也是 AI 整理的…… newren/git-filter-repo: Quickly rewrite git repository history (filter-branch replacement) https://github.com/newren/git-filter-repo 提取目录并调整路径 先设置插件名并克隆核心仓库，再按需求选择一种过滤方式执行。以下示例会把插件目录放到仓库根目录下的同名目录；其他两种方式请替换最后的过滤命令，不要连续执行。 PLUGINNAME=\"Gravatar\" git clone git@github.com:zblogcn/zblogphp.git \"zbp${PLUGINNAME}\" cd \"zbp${PLUGINNAME}\" # 筛选插件目录，并将它移动到新仓库根目录下的同名目录 git filte",
+    "source_root_domain": "wdssmq.com"
+  },
+  {
+    "title": "Lemmings updated",
+    "url": "https://macsourceports.com/game/lemmings",
+    "date": "2026-12-04T12:13:10Z",
+    "description": "The build of Ultimate Lemmings for Lemmings has been updated to version v3.0.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Total Annihilation updated",
+    "url": "https://macsourceports.com/game/totalannihilation",
+    "date": "2026-12-04T12:13:09Z",
+    "description": "The build of Open Annihilation for Total Annihilation has been updated to version v0.9.5 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "又被大 A 焦作人",
+    "url": "https://hux.ink/posts/a-chu/",
+    "date": "2026-12-04T10:56:43Z",
+    "description": "叕是极度扫兴的一天，尤其是周五这种走法，跌一天相当于跌三天。今天的水花真是壮观，上午十点我还在笑嘻嘻，下午两点 MMP。 只能又一次重复：「A股在让人失望这件事上从来没有让人失望过」。 9 月底刚割肉离场，这一轮的持仓是从 10 月最后一天抄底充值 159967 开始的。第一波在双十一前后落袋，刚好把买 MacBook Pro 和双十一的花销赚了回来。当时嘴上还说着知足，但赌狗的话怎么能信呢——眼看 159967 调头往东南方向去，手又痒了。从 0.496 一路跌、一路补，跌到 0.440 就把仓位全打满了，满融满仓。 在一路买买买的时候，我还故作镇定，心里想着你继续跌吧，我还有几张年化 3% 的利率券，可以提用子弹继续加杠杆。人家说不要加杠杆，我全是杠杆。 可心里想是一回事，真到了盘面上又是另一回事。真跌到 0.430 的时候，毫无意外地慌了。11 月 25 日那天，慌不择路，在 0.437 割掉了一半。 两天后，在洛阳旅行途中，神经病 A 股千股涨停，一把回本。不割那一半的话，小半年工资。 进入 12月，把 159967 清仓了，转头抄了点太辰光，但还没吃上大肉，就急匆匆卖飞了。顶",
+    "source_root_domain": "hux.ink"
+  },
+  {
+    "title": "AI 创作变得有点奶头乐的趋势 没人在意",
+    "url": "https://versun.me/blog/tweet-2128790889074204730",
+    "date": "2026-12-04T09:57:53Z",
+    "description": "@levelsio Everyone creates but nobody consumes AI 创作变得有点奶头乐的趋势 没人在意嗯做了什么，因为他们也沉浸在创作的快感中不能自拔",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "5个喝咖啡的习惯",
+    "url": "https://www.uncoverman.com/daily-coffee-habits.html",
+    "date": "2026-12-04T08:50:00Z",
+    "description": "平时喝咖啡，主要是为了水替和提神，以及第三空间。工作日偶尔想喝了会点一杯，周末一般是去咖啡馆才会喝。目前有一些喝咖啡的小习惯。 # 习惯 1：下午喝咖啡 我通常在下午喝咖啡。 以前没有在意时段，喝了几次，常常喝完胃都会痛，感觉身体是咖啡不耐受。 试了多次后，总结发现，只要当天水摄入不多，喝完就会胃痛，大概是咖啡因刺激到了胃黏膜。所以现在我不会一大早喝咖啡提神，只在摄入足够的水分后，如果还想刺激一下大脑，12:00-14:00 之间点咖啡。 # 习惯 2：平时点瑞幸、 Manner 我的听觉属于「木耳」一派，听不出高低品质音乐源的差别，对 HiFi 无感。味觉也是如此",
+    "source_root_domain": "uncoverman.com"
+  },
+  {
+    "title": "别人也是那么想我的",
+    "url": "https://www.hecaitou.com/2026/12/others-think-the-same-of-me.html",
+    "date": "2026-12-04T05:23:04Z",
+    "description": "我读过许多金刚乘的小故事，其中有一个让我印象深刻。故事说，有一位非常虔敬的弟子，多年来一直侍奉在上师左右。周围的人发现了一件很奇怪的事：他对自己上师如此熟悉，却从来没有听过他在人前评价过一句。不止是一句坏话都没有，许多年来连一句好话也没有。 人们就去问他，这位弟子回答说：我只是个凡俗之人，我的眼睛并不清净。所以，当我用眼睛看到圣者有错处时，这是我眼睛的问题，多半是自己的错，所以我没有办法批评。同样的道理，如果因为我看到了什么要去赞美，恐怕同样还是错的。既然如此，那我还是好话坏话都不说，免得造下口业。 还好我们都是俗人，不需要彼此具备如此强烈的信心。作为俗人，人和人的相处之道有另外的方式。这里，我有一些个人理解： 1、凡是和我的理解不一致的，都是误解。 2、凡是和我的观点不一致的，都是谬误。 3、别人也是那么想我的。 这三条是一体的，不单拆，尤其是最后一条。 所以世间总是有架可以吵，也总有气可以生。哪怕对方只是在陈述一个观点，甚至是陈述一个事实，陈述事实本身也能得罪人，能让人暴跳如雷。听一个人说话，如果自始至终只有前两点，那其实就没有开口交流的必要了。如果能听出第三点来，那么这个人的确可",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "现在取个名就能开 waitlist 就吗",
+    "url": "https://versun.me/blog/tweet-2128709086439202995",
+    "date": "2026-12-04T04:32:50Z",
+    "description": "nader dabit Level 7 https://devin.ai/level7 现在取个名就能开 waitlist 就吗😂 更搞笑的是，表单有个问题是，准备用在哪里？ 拜托，我都不知道 level 7 是个啥，我怎么用🤣",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Qwen4 35B A3B出来了！ 看起",
+    "url": "https://versun.me/blog/tweet-2128703679054352891",
+    "date": "2026-12-04T04:11:21Z",
+    "description": "Qwen Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉 ⚡ Qwen4-35B-A3B: - A native multimodal MoE model (35B total, 3B activated), 1M-token native context. - Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-N Qwen4 35B A3B出来了！ 看起来是被最近的 Inkling 2 模型逼的呀😂",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "博客加速实践：快不快，用数据说话",
+    "url": "https://liudon.com/posts/hugo-blog-ga4-observability/",
+    "date": "2026-12-04T04:09:00Z",
+    "description": "通过 Google Analytics 打造博客可观测性体系：零依赖采集 Web Vitals 真实性能、文章有效阅读与 Twikoo 评论性能。",
+    "source_root_domain": "liudon.com"
+  },
+  {
+    "title": "好好刷牙",
+    "url": "https://depp.wang/2026/brush-teeth/",
+    "date": "2026-12-04T01:58:01Z",
+    "description": "上大学之前，我刷牙刷得不太好，积累了不少牙垢，后来上大学时还去洗过牙。牙齿每天都要用到，平时可能不觉得有什么，一旦出了问题，吃东西会受影响，看牙的费用也是一笔不小的开支。",
+    "source_root_domain": "depp.wang"
+  },
+  {
+    "title": "屎里有玉米很正常，但玉米沾屎就说不过去了",
+    "url": "https://mobius.blog/26371.html",
+    "date": "2026-12-04T01:30:00Z",
+    "description": "本着标题越无厘头，越是在聊正经事儿的原则，今天来聊聊这段时间有些争议话题的女明星 AI 换脸港片风格摄影照的事 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "先做出来看看",
+    "url": "https://www.linggandianbo.com/newsletter-142/",
+    "date": "2026-12-04T01:00:00Z",
+    "description": "从一个做给朋友玩的纸牌游戏，到一句「不行」之后还能问什么，再到两位诗人一起珍爱的「第三件事」。｜灵感电波 #142",
+    "source_root_domain": "linggandianbo.com"
+  },
+  {
+    "title": "来啦来啦，《星布谷地》三人成团免费送阿奇",
+    "url": "https://versun.me/blog/tweet-2128653948215308594",
+    "date": "2026-12-04T00:53:44Z",
+    "description": "雷电芽衣 星布谷地！第 2120 个！ 来啦来啦，《星布谷地》三人成团免费送阿奇宝上衣 https://hoyo.link/fKYdjIBo1?shareCode=M18FBAF834FCVUNN&utm source=share&utmmedium=link&utm_campaign=web",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+    "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+    "date": "2026-12-04T00:08:05Z",
+    "description": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都的蜀锦文化馆，用红砖模拟锦缎的纹理，远看像布帘一样。（ via ） Anthropic 员工怎么看待 AI 这两天，美国互联网圈子正在热议一段 Anthropic 员工 Tao Lin 的专访（ 网址1 ， 网址2 ）。 专访的视频在 YouTube ，长达一个小时。我让 AI 整理出了全部 访谈文本 ，翻译成中文，方便查看。 网上很少 Tao Lin 的资料，不知道他的中文名是什么（陶林/林陶？）。专访里面透露，他在马萨诸塞州长大，在 Anthropic 已经工作了一年半。 他先是做自动化对齐研究，后来改做 AI 的安全管理（即防止模型做坏事），目前正在做\"安全护栏\"，即拦截发给模型的不合法请求（比如制造生物武器、进行黑客攻击）。 他的观点非常激进，认为 AI 的危险性极高，而且马上就要变成现实。所以，他才会站出来，实名接受专访，呼吁大众关注这件事。 他说，这些是他的个人看法。但是，他又",
+    "source_root_domain": "feedburner.com"
+  },
+  {
+    "title": "AI 资讯源简报｜2026 年 12 月 4 日 08:00",
+    "url": "https://gugegt.com/20261204-ai-sources-briefing-0800.html",
+    "date": "2026-12-04T00:00:00Z",
+    "description": "7 个 AI 资讯源 12 月 4 日 08:00 更新汇总：AI News、Hugging Face Papers、alphaXiv、arXiv、LMArena。本期 The Batch 没有新一期，Artificial Analysis 智力指数仍为 v5.0.2，前五名没有变化。",
+    "source_root_domain": "gugegt.com"
+  }
+]

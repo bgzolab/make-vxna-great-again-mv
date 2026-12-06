@@ -27,6 +27,11 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-06 | [提升 Code Review 质量的技巧](https://versun.me/blog/tips-to-improve-code-review-quality) | 前几天阅读并学习了 Anthropic 发布的一篇长文：《How the Claude Code team does code review》，介绍 Anthropic 内部如何审查大量由 Claude 生成的代码 TLDR: 以下技巧是根据文章内容和我的日常经验总结出来的 建立 review ba… |
+| 2026-12-06 | [≡ 023｜AI 对于写作真的有危害吗？](https://mobius.blog/26387.html) | 虽然我只有270个 Newsletter 订阅者，但我还是会把一些更先锋、更值得思考的话题作为每周推送的邮件进 […] |
+| 2026-12-06 | [科技资讯中文早报｜2026-12-06](https://versun.me/blog/tech-news-daily-2026-12-06) | 值得关注 OpenAI 与 Anthropic 联合声明：测试中的模型发现了互联网密码学的数学弱点 Simon Willison 引述了两家实验室罕见的联合声明：OpenAI 与 Anthropic 的研究人员在测试未发布模型时，分别独立发现了保护互联网的部分密码学底层数学中"一直存在"的弱点。声明… |
+| 2026-12-06 | [wordpress独立博客网站关于域名的选择](https://dsx2016.com/domain-selection-for-wordpress-independent-blogging-websites/) | 域名后缀 本文现在的域名15美元一年，因为是.com的域名，而且域名服务商也一直在涨价 如果是.xyz的域名就... wordpress独立博客网站关于域名的选择 最先出现在 大师兄2016 。 |
+| 2026-12-06 | [AI 资讯源简报｜2026 年 12 月 6 日 08:00](https://gugegt.com/20261206-ai-sources-briefing-0800.html) | 7 个 AI 资讯源 12 月 6 日 08:00 更新汇总：AI News、Hugging Face Papers、arXiv、Artificial Analysis。本期 The Batch 没有新一期，alphaXiv 没有新论文，LMArena 智能体榜前五名分数与昨日完全相同。 |
 | 2026-12-05 | [2026.12.5](https://www.justzht.com/2026-12-5/) | 又是好久没写博客了。写写都干了啥 和 Wendy 一直在 date，感恩节一起去了洛杉矶玩。在迪斯尼玩了一堆项目。坐了银河 |
 | 2026-12-05 | [X-COM: Apocalypse updated](https://macsourceports.com/game/xcomapoc) | The build of OpenApoc for X-COM: Apocalypse has been updated to version 20261205 of the project |
 | 2026-12-05 | [拿着新武器打旧仗：别只用 AI 加速旧解法](https://atbug.com/ai-coding-new-weapon-old-war-beyond-accelerating-legacy-solutions/) | TL;DR AI 编程拉低了写代码的成本，但多数团队只用它加速旧解法，却很少用它去解锁过去够不着的更优解。 拿着新武器，打着旧仗 最近不少团队都在重算一笔账：以前为了省人力，很多基础设施组件直接买商业订阅；现在有了 AI 编程，核心逻辑不算复杂，大家开始琢磨自己重写一套。 从“买”到“自研”迈出了一… |
@@ -50,12 +55,14 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-05 | [Command & Conquer: Generals - Zero Hour updated](https://macsourceports.com/game/cncgeneralszh) | The build of GeneralsX (for Command & Conquer: Generals - Zero Hour) for Command & Conquer: Generals - Zero Hour has been updated to version 1.0.10 of… |
 | 2026-12-05 | [wordpress独立博客的https设置和ssl证书等](https://dsx2016.com/https-settings-and-ssl-certificates-for-independent-wordpress-blogs/) | ssl证书 以前作为小白，除了买昂贵的服务器，还会买ssl证书，证书有效期只有一年，且有的只能一个域名，而不是... wordpress独立博客的https设置和ssl证书等 最先出现在 大师兄2016 。 |
 | 2026-12-05 | [php2shell在nginx+fpm下如何实现RCE (CVE-2026-109619)](https://m4p1e.com/2026/12/05/php2shell/) | php2shell 描述的是怎样一种漏洞呢？ 用最精简且通俗易懂的话来说就是: 常用的PHP SAPI (Web服务器和PHP内核交互的接口)，例如Apache mod_php和PHP-FPM，都拥有单个进程内重复处理多个请求的能力，这样的进程我们简单称其为 PHP wor |
+| 2026-12-05 | [google 套餐最近肯定缩额度了！ 之](https://versun.me/blog/tweet-2129050981099077917) | google 套餐最近肯定缩额度了！ 之前2个 pro 套餐还是干些活的 现在2个 pro 一个活都干不完🥹🥹 |
 | 2026-12-05 | [New Release: Atlantis Evolution](https://macsourceports.com/game/atlantis4) | After Cryo shut down, some of its former developers started a new studio, Atlantis Interactive, and continued the series. Unlike the two games before… |
 | 2026-12-05 | [New Release: Atlantis II](https://macsourceports.com/game/atlantis2) | North America got this one as Beyond Atlantis , and it leaves the sunken city behind for a quest that crosses continents and centuries. You play Ten,… |
 | 2026-12-05 | [New Release: Atlantis III: The New World](https://macsourceports.com/game/atlantis3) | In North America this was Beyond Atlantis II . This time you're a young Egyptologist searching the desert for a lost city, and things get strange quic… |
 | 2026-12-05 | [New Release: Atlantis: The Lost Tales](https://macsourceports.com/game/atlantis) | Atlantis: The Lost Tales was Cryo Interactive's big entry in the late-'90s rush of games trying to be the next Myst , and in Europe it worked. It was… |
 | 2026-12-05 | [wordpress独立博客申请adsence的一些过程](https://dsx2016.com/applying-for-adsense-on-a-wordpress-blog-a-step-by-step-guide/) | wordpress前置条件 申请之前要做一些事情 比如添加隐私申明，关于我们（联系方式），免责声明等页面，方便... wordpress独立博客申请adsence的一些过程 最先出现在 大师兄2016 。 |
 | 2026-12-05 | [科技资讯中文早报｜2026-12-05](https://versun.me/blog/tech-news-daily-2026-12-05) | 值得关注 AI 数学发现触发全行业后量子加密迁移警报，Chrome 给出 100 天倒计时 苹果、Google、OpenAI 等科技巨头罕见联合呼吁各组织"尽快"迁移到后量子加密。导火索是 OpenAI 和 Anthropic 向美国机构披露的数学新发现——虽然没有破解 RSA-2048，也没有构成… |
+| 2026-12-05 | [AI 创作变得有点奶头乐的趋势，折腾着各](https://versun.me/blog/tweet-2129009476414132426) | @levelsio Everyone creates but nobody consumes AI 创作变得有点奶头乐的趋势，折腾着各种 AI 套餐，做着各种一次性的炫耀品 可惜没人在意你做了什么，因为大家都知道，只要花点 token 就能做到，非常廉价 所有人都沉浸在创作的快感中不能自拔 人人都在… |
 | 2026-12-05 | [AI 资讯源简报｜2026 年 12 月 5 日 08:00](https://gugegt.com/20261205-ai-sources-briefing-0800.html) | 7 个 AI 资讯源 12 月 5 日 08:00 更新汇总：AI News、The Batch、Hugging Face Papers、alphaXiv、arXiv、LMArena。本期 Artificial Analysis 智力指数仍为 v5.0.2，前五名没有变化。 |
 | 2026-12-05 | [2025年末行记：长沙与武汉篇](https://blog.sakoamc.com/posts/25cswh/) | 题记：时间隔得有点久了，写的时候不免有些絮絮叨叨。看着零散的关键词与旧照片，把那段脱离信息洪流的出行慢慢拼回来。 |
 | 2026-12-04 | [Cave Story updated](https://macsourceports.com/game/cavestory) | The build of doukutsu-rs for Cave Story has been updated to version 1.0.0 of the project |
@@ -242,27 +249,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-29 | [Weekly Issue-《恋爱兄妹2》](https://zdyxry.github.io/2026/11/29/Weekly-Issue-My-Sibling-s-Romance-season2/) | 文章 技术 Update on a security incident involving 1Password’s backend systems. &#124; 1Password On November 19, 2026, 1Password began investigating indications… |
 | 2026-11-29 | [观鸟笔记](https://fft.im/posts/20261129_%E8%A7%82%E9%B8%9F%E7%AC%94%E8%AE%B0/) | 我们为什么喜欢鸟儿 鸟儿在天上每振翅一次 就是我畅快呼吸一秒 二氧化碳浓度每升高一毫 就是人类文明的一劫 我们为什么喜欢鸟儿 我们为什么喜欢自由 我们为什么要把孤独囚禁在冬天 就像把野火囚在煤炉里 这本该属于大地的炽热 我们看着鸟儿啄食 我们的一整个大脑 我们为什么喜欢鸟儿 在没有你我的地方 一群志… |
 | 2026-11-29 | [2026年第48周](https://blog.sakoamc.com/posts/2648/) | 题记：二零二六年第四十八周，在外培训的一周，明日准备返工。 |
-| 2026-11-28 | [esp32 cyd 简易手绘画板](https://dsx2016.com/esp32-cyd-simple-hand-drawn-pad/) | 简易画板 esp32 cyd 2.8寸比较小，画板顶部有工具栏 主要是调色和笔触大小还有触控校准等 只有三分之... esp32 cyd 简易手绘画板 最先出现在 大师兄2016 。 |
-| 2026-11-28 | [AI 早报 2026-11-29：优必选公布 Walker S3 工业人形机器人规格，支持多机协作和热插拔换电](https://www.jtxyh.com/daily/2026-11-29/) | 2026-11-29 AI 早报，共 10 条动态。优必选在 11 月 26 日放出演示视频后，于 29 日公布 Walker S3 的工业版规格。Anthropic 员工 Edwin Arbus 11 月 28 日（北京时间）回应称，Claude 并未被训练成故意破坏工作，部分异常可能源于长任务中… |
-| 2026-11-28 | [周末流水账 1128](https://blog.solazy.me/20261128/) | 今天来宁海住酒店 |
-| 2026-11-28 | [esp32 cyd wifi人体检测添加扫网和触控校准](https://dsx2016.com/esp32-cyd-wifi-human-detection-with-mesh-scanning-and-touch-calibration/) | 动态配网 第一版是把wifi写入到固件直接连接，这样不安全，也无法切换网络 所以加了扫描wifi和触控校准，因... esp32 cyd wifi人体检测添加扫网和触控校准 最先出现在 大师兄2016 。 |
-| 2026-11-28 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 28 日](https://gugegt.com/20261128-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
-| 2026-11-28 | [Pensieve: 2611](https://xiaket.github.io/2026/pensieve-2611.html) | 所读所观所玩 |
-| 2026-11-28 | [Chris Sawyer's Locomotion updated](https://macsourceports.com/game/locomotion) | The build of OpenLoco for Chris Sawyer's Locomotion has been updated to version v26.11 of the project |
-| 2026-11-28 | [某 AI 生图网站无限薅羊毛 + 无水印生图](https://www.liesauer.net/blog/post/1052.html) | 进入平台后会自动访问临时账号创建接口，经过测试，`deviceId`可随机生成，无固定算法，`deviceId`和 IP 绑定，单个 IP 最多允许创建两个临时账号，多了会报`DEMOIPD... |
-| 2026-11-28 | [esp32 cyd wifi人体感应检测esppectre](https://dsx2016.com/esp32-cyd-wi-fi-human-motion-detection-with-esp-32s/) | wifi人体检测 有个项目esppectre，可以通过wifi识别人体移动 人体静止时无法准确识别，但是可以识... esp32 cyd wifi人体感应检测esppectre 最先出现在 大师兄2016 。 |
-| 2026-11-28 | [今天顺路去华为实体店体验了下 pura](https://versun.me/blog/tweet-2126587549061877955) | 今天顺路去华为实体店体验了下 pura x view，虽然我讨厌华为，但我不得不说，这手机真 tm 手感好，好看好用！真 tm 有创新！真不愧遥遥领先 |
-| 2026-11-28 | [NOIP2026 赛后复盘](https://blog.mxdyeah.com/post/noip2026-saihoufupan) | 我估计没分😭，主要是一开始就去做第二题，第一题快结束才开始做。Chord#include using namespace std;typedef lon... |
-| 2026-11-28 | [AI 是如何操作电脑和浏览器的？](https://blog.dejavu.moe/posts/how-does-ai-operate-computers-and-browsers/) | 浅析 Computer Use 与 Browser Use 的实现原理，以及 AI Agent 搭配 CUA Driver + ego lite 的实践。 |
-| 2026-11-28 | [带头休个假](https://www.hecaitou.com/2026/11/someone-has-to-take-a-break-first.html) | 我打算给自己放个假。 过去这两三年，我的时间表比上班族还要满。从一大早起床一直到夜里 12 点，每个小时都有事情要做。每天更文这种事情，只是其中的一件而已。如此年复一年，周而复始。 所以我不大喜欢出门，因为这会破坏我一整天的节奏，回家之后还要抓紧时间补回进度。长期维持这样的状态，甚至让我进入了一种半… |
-| 2026-11-28 | [Flink Slots 与并行度关系梳理及生产扩容判断](https://199604.com/3769) | Flink Slots 与并行度关系梳理及生产扩容判断 记录时间：2026-11-28 环境：Flink 1. […] |
-| 2026-11-28 | [再看这篇2个月前的文章，感同身受： 未来](https://versun.me/blog/tweet-2126514472835858724) | Thorsten Ball Most predictions I see are still way too conservative. Here's mine 再看这篇2个月前的文章，感同身受： 未来的软件开发中，“写代码”本身将不再重要，理解业务、定义问题与构建软件才是核心竞争力 1. 开发流程… |
-| 2026-11-28 | [人们对 AI 的运用都快成假阳具插飞机杯了](https://mobius.blog/26309.html) | Humachine 里整理的是原本发布在 Telegram 频道的内容，积累到足够的时候，就可以分类整理成册。 […] |
-| 2026-11-28 | [你是在使用 AI，还是在向 AI 许愿？](https://www.tortorse.com/archives/using-ai-or-making-wishes/) | 当 AI 成为一盏许愿神灯 |
-| 2026-11-28 | [藏在《卧虎藏龙》里的宗师圆融境界](https://luweiqing.com/gossip/The-Master-s-Circle-of-Unity-Hidden-in-The-Tiger-Sleeps-and-Hides-the-Dragon.html) | 偶尔看到《卧虎藏龙》的cut，最深的感受是：这部电影披着武侠的皮，内核全在讲一个人如何处理自己、天地与他人的关系，也就是王家卫在《一代宗师》里借用的那句老话——“见自己、见天地、见众生”。很多人... |
-| 2026-11-28 | [esp32 cyd 3.5板载rgb led设置多色和呼吸灯](https://dsx2016.com/esp32-cyd-3-5-board-setting-rgb-led-to-multi-color-and-breathing-modes/) | led多色 之前有一个rgb led外置模块，好像只能三色，以至于也以为cyd的板载led也只能三色，红绿蓝 ... esp32 cyd 3.5板载rgb led设置多色和呼吸灯 最先出现在 大师兄2016 。 |
-| 2026-11-28 | [esp32 cyd 3.5板载led rgb灯](https://dsx2016.com/esp32-cyd-3-5-pcb-with-onboard-rgb-led/) | rgb led esp32 cyd 2.8寸的rgb led灯在它的后面，而我需要的是屏幕前面 后来才发现es... esp32 cyd 3.5板载led rgb灯 最先出现在 大师兄2016 。 |
-| 2026-11-28 | [Memos #2026-11-27](https://blog.itaober.com/memos/memo_20261127025318_im8sdy) | 10:53 给别人的礼物如果我自己都不喜欢，我是不会送的。 |
 
 ## Vibe Coding
 
