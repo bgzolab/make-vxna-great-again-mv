@@ -27,6 +27,9 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-06 | [客旅也有家](https://diff.im/blog/2026/12/%E5%AE%A2%E6%97%85%E4%B9%9F%E6%9C%89%E5%AE%B6/) | 在基督信仰里面，我们现在的生活不过是世上的客旅，我们最终的归宿是要回到天家，回到上帝那里，回到永恒。 或许是我喜爱漂泊的个性使然（其实不是，我生性其实是比较谨小慎微、胆小的），也可能主要是我受这种“客旅”观念的影响特别深。在我过往的 20 多年里面，我从长沙搬到杭州，搬到上海，后面换了国家，搬到美国… |
+| 2026-12-06 | [中年叛逆，提了台踏板摩托Nwg150](https://krya.com/post/honda-nwg150/) | 提车不到五分钟，我就后悔了。后悔没早点提！ 跨上摩托，拧上油门，马达开始沉重的轰鸣，拖着我160斤的躯体滚滚向前；眼前的道路从身边快速退出，世界逐渐颤抖起来，眼镜都要吹飞了。 不好意思，没有戴头盔，戴上重来！ 找几个弯道试一试，刚开始不太有信心；之前骑电瓶车，弯道稍微大一点，车身就开始下坠；这辆摩托… |
+| 2026-12-06 | [今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 6 日](https://gugegt.com/20261206-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
 | 2026-12-06 | [Chris Sawyer's Locomotion updated](https://macsourceports.com/game/locomotion) | The build of OpenLoco for Chris Sawyer's Locomotion has been updated to version v26.12 of the project |
 | 2026-12-06 | [美国黑人针对其他族裔的暴力事件：2016-2026 年 15 起重大案件](https://gugegt.com/20261206-black-on-other-ethnicities-violence-2016-2026.html) | 2016 年到 2026 年，美国发生了 15 起获得全国报道的重大暴力事件，施暴者是黑人，受害者是其他族裔。这篇文章按时间顺序列出这 15 起案件，每起写清日期、地点、受害者、施暴者、官方定性和判决结果，再附 FBI 和司法统计局的十年数据。 15 起里按仇恨犯罪定罪的只有 2 起 ，多数案件的官… |
 | 2026-12-06 | [RollerCoaster Tycoon 2 updated](https://macsourceports.com/game/rct2) | The build of OpenRCT2 for RollerCoaster Tycoon 2 has been updated to version v0.5.8 of the project |
@@ -40,6 +43,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-06 | [](https://versun.me/blog-migrated-to-jant) | 我的博客目前已迁移到 Jant |
 | 2026-12-06 | [望风而起，此念依依](https://www.hecaitou.com/2026/12/rising-to-meet-the-wind-endless-longing.html) | 「望风而起，此念依依」，第一次看见这几个字时，它们写在扇面上。那是个美好的夏天，我生平第一次和朋友一家人外出度假，也是我第一次度假。朋友的妈妈指着扇面告诉我，这两句的意思是思念一个人而不可见，风起的时候忍不住起身相迎，想着风也许从对方身边吹来，于是思念无穷无尽。 之前我从未见过这两句话，我也从未见过… |
 | 2026-12-06 | [黄仁勋：我从不搞末位淘汰](https://blog.est.im/2026/stdin-24) | 无意中刷到一个新闻说黄皮衣从来不按照 5% 末位淘汰，心里觉得不太可能，于是找了下出处 Jensen Huang & @NVIDIA &#124; 2025 Hawking Fellow &#124; Cambridge Union A long time ago when I first started the co… |
+| 2026-12-06 | [](https://versun.me/tweet-2129429824964022542) | your prompts should feel a little delusional • make this 100x faster • delete half the codebase without breaking anything • turn every bug we've ever… |
 | 2026-12-06 | [提升 Code Review 质量的技巧](https://versun.me/tips-to-improve-code-review-quality) | 前几天阅读并学习了 Anthropic 发布的一篇长文： 《How the Claude Code team does code review》 ，介绍 Anthropic 内部如何审查大量由 Claude 生成的代码 |
 | 2026-12-06 | [提升 Code Review 质量的技巧](https://versun.me/blog/tips-to-improve-code-review-quality) | 前几天阅读并学习了 Anthropic 发布的一篇长文：《How the Claude Code team does code review》，介绍 Anthropic 内部如何审查大量由 Claude 生成的代码 TLDR: 以下技巧是根据文章内容和我的日常经验总结出来的 建立 review ba… |
 | 2026-12-06 | [≡ 023｜AI 对于写作真的有危害吗？](https://mobius.blog/26387.html) | 虽然我只有270个 Newsletter 订阅者，但我还是会把一些更先锋、更值得思考的话题作为每周推送的邮件进 […] |
@@ -49,6 +53,8 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-06 | [AI 资讯源简报｜2026 年 12 月 6 日 08:00](https://gugegt.com/20261206-ai-sources-briefing-0800.html) | 7 个 AI 资讯源 12 月 6 日 08:00 更新汇总：AI News、Hugging Face Papers、arXiv、Artificial Analysis。本期 The Batch 没有新一期，alphaXiv 没有新论文，LMArena 智能体榜前五名分数与昨日完全相同。 |
 | 2026-12-06 | [2026年第49周](https://blog.sakoamc.com/posts/2649/) | 题记：二零二六年第四十九周，为年末出行计划！陆陆续续做了一些杭州、成都的出行规划，还在增删中。 |
 | 2026-12-05 | [2026.12.5](https://www.justzht.com/2026-12-5/) | 又是好久没写博客了。写写都干了啥 和 Wendy 一直在 date，感恩节一起去了洛杉矶玩。在迪斯尼玩了一堆项目。坐了银河 |
+| 2026-12-05 | [28岁的我有一些感悟](https://rickgwei.com/posts/thoughts-at-28/) | 最近在公司同事圈里看到有个求助贴是一个 23 岁刚刚拿到大厂 offer 的应届生在宿舍里心脏骤停进了 ICU，出于惋惜的情绪捐了 100 元希望他能够好起来。这件事情也让我这段时间不断思考我应该如何面对死亡，这个在不断变化世界中唯一不变的事情。 我开始玩地球 Online 这个游戏已经 28 年了… |
+| 2026-12-05 | [AI 早报 2026-12-06：比特币暴力反弹至 4.73 万美元：24 小时涨近 12%，空头 4 小时爆仓 1.74 亿美元](https://www.jtxyh.com/daily/2026-12-06/) | 2026-12-06 AI 早报，共 5 条动态。12 月 6 日晚，比特币从 4.08 万美元低点拉升，币安最高触及 47314 美元，24 小时涨幅接近 11.8%，从低点算起反弹 15.9%。摩尔线程 12 月 6 日公告称，全功能 GPU 产品 MTT S5000 累计 20,000… |
 | 2026-12-05 | [周末流水账 1205](https://blog.solazy.me/20261205/) | 今天在盐城 staycation |
 | 2026-12-05 | [X-COM: Apocalypse updated](https://macsourceports.com/game/xcomapoc) | The build of OpenApoc for X-COM: Apocalypse has been updated to version 20261205 of the project |
 | 2026-12-05 | [拿着新武器打旧仗：别只用 AI 加速旧解法](https://atbug.com/ai-coding-new-weapon-old-war-beyond-accelerating-legacy-solutions/) | TL;DR AI 编程拉低了写代码的成本，但多数团队只用它加速旧解法，却很少用它去解锁过去够不着的更优解。 拿着新武器，打着旧仗 最近不少团队都在重算一笔账：以前为了省人力，很多基础设施组件直接买商业订阅；现在有了 AI 编程，核心逻辑不算复杂，大家开始琢磨自己重写一套。 从“买”到“自研”迈出了一… |
