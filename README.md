@@ -27,17 +27,27 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-07 | [少年白](https://mobius.blog/26383.html) | 其实标题是一个非常无聊的“顺口溜”：少年白，想堂客。（重庆话里，白的发音是“bié”，跟客的发音押韵。堂客，老 […] |
+| 2026-12-07 | [用 AI Agent 写代码后，我怎么保护 SSH 私钥](https://depp.wang/2026/ssh-private-key/) | 我用 GitHub 同步 Obsidian 笔记，也会从 MacBook Air 远程连到家里的 Mac mini 写代码。这两件事都会用到 SSH。以前我主要关心私钥有没有发给别人、电脑有没有被入侵。现在我会让 AI Agent 在电脑上读文件、跑命令，还得看它能读到哪些文件，以及它能用我的身份做… |
+| 2026-12-07 | [wordpress独立博客网站使用ai本地大模型qwen4:35ba3b](https://dsx2016.com/building-a-standalone-wordpress-blog-with-a-local-ai-llm-qwen-4-35b-3-bit/) | ai本地大模型 wordpress独立博客网站有一些需求 比如标题选题设置，短语翻译，博客长文翻译（非英语翻译... wordpress独立博客网站使用ai本地大模型qwen4:35ba3b 最先出现在 大师兄2016 。 |
+| 2026-12-07 | [AI 资讯源简报｜2026 年 12 月 7 日 08:00](https://gugegt.com/20261207-ai-sources-briefing-0800.html) | 7 个 AI 资讯源 12 月 7 日 08:00 更新汇总：Hugging Face Papers、arXiv。本期 AI News 没有新文章，The Batch 没有新一期，alphaXiv 没有新论文，LMArena 与 Artificial Analysis 榜单前五名均无变化。 |
+| 2026-12-06 | [大脑充血 Vol.104：NeatStats、Community-hosting 和西蓝花](https://www.geedea.pro/weekly/104/) | 我写这段文字的时候，北京正在下雪，我穿着背心和短裤在家，坐在窗边看雪。南方人的确是第一次见到下雪，也是第一次冬天在家里穿背心。听奇妙的，我原本想要做饭，才想起来新家没有电饭锅，我也没有买意面或者别的主食，索性点了外卖。吃完午饭之后回到房间里，就发现窗外是白茫茫的一片了。要不是窗户没办法完全打开，我现… |
+| 2026-12-06 | [Gothic II updated](https://macsourceports.com/game/gothic2) | The build of OpenGothic for Gothic II has been updated to version v0.93 of the project |
+| 2026-12-06 | [科技资讯中文早报｜2026-12-07](https://versun.me/tech-news-daily-2026-12-07) | 值得关注 路透社：NSA 要求 Google、OpenAI、Anthropic 冻结密码学研究 |
+| 2026-12-06 | [Plaud Note Pro 上手体验（配合 Voicenotes 使用的工作流）](https://anotherdayu.com/plaud-note-pro/) | 用 Plaud Note Pro 录会议和访谈的几天里，我试了它的收音和 AI 总结，也搭了一套用 Voicenotes 转写、Codex 在本地总结和归档的工作流。 |
 | 2026-12-06 | [客旅也有家](https://diff.im/blog/2026/12/%E5%AE%A2%E6%97%85%E4%B9%9F%E6%9C%89%E5%AE%B6/) | 在基督信仰里面，我们现在的生活不过是世上的客旅，我们最终的归宿是要回到天家，回到上帝那里，回到永恒。 或许是我喜爱漂泊的个性使然（其实不是，我生性其实是比较谨小慎微、胆小的），也可能主要是我受这种“客旅”观念的影响特别深。在我过往的 20 多年里面，我从长沙搬到杭州，搬到上海，后面换了国家，搬到美国… |
 | 2026-12-06 | [中年叛逆，提了台踏板摩托Nwg150](https://krya.com/post/honda-nwg150/) | 提车不到五分钟，我就后悔了。后悔没早点提！ 跨上摩托，拧上油门，马达开始沉重的轰鸣，拖着我160斤的躯体滚滚向前；眼前的道路从身边快速退出，世界逐渐颤抖起来，眼镜都要吹飞了。 不好意思，没有戴头盔，戴上重来！ 找几个弯道试一试，刚开始不太有信心；之前骑电瓶车，弯道稍微大一点，车身就开始下坠；这辆摩托… |
 | 2026-12-06 | [今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 6 日](https://gugegt.com/20261206-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
 | 2026-12-06 | [Chris Sawyer's Locomotion updated](https://macsourceports.com/game/locomotion) | The build of OpenLoco for Chris Sawyer's Locomotion has been updated to version v26.12 of the project |
 | 2026-12-06 | [美国黑人针对其他族裔的暴力事件：2016-2026 年 15 起重大案件](https://gugegt.com/20261206-black-on-other-ethnicities-violence-2016-2026.html) | 2016 年到 2026 年，美国发生了 15 起获得全国报道的重大暴力事件，施暴者是黑人，受害者是其他族裔。这篇文章按时间顺序列出这 15 起案件，每起写清日期、地点、受害者、施暴者、官方定性和判决结果，再附 FBI 和司法统计局的十年数据。 15 起里按仇恨犯罪定罪的只有 2 起 ，多数案件的官… |
 | 2026-12-06 | [RollerCoaster Tycoon 2 updated](https://macsourceports.com/game/rct2) | The build of OpenRCT2 for RollerCoaster Tycoon 2 has been updated to version v0.5.8 of the project |
+| 2026-12-06 | [本周 staycation 有感](https://blog.solazy.me/20261206/) | 人们总是讲了很多大道理，却依然会陷入自我纠结的矛盾当中去 |
 | 2026-12-06 | [摇摆](https://hux.ink/posts/to-complain-or-not/) | 昨天遇到一件事，挺让我举棋不定的。 我们去打卡了鲲鹏径第一段，从凤凰山森林公园出发，走到洲石彩绘路口，全程约十公里。起点在凤凰山，我从家过去 40 多公里，公交、地铁都不太方便，于是选择开车过去。徒步十公里再原路折返显然不现实，便打算走到出口后打车回停车场取车。 下午四点多抵达出口，我在网约车平台上… |
 | 2026-12-06 | [向云端｜西南自驾16 - 曲靖](https://blog.ops-coffee.com/r/2026-southwest-road-trip-16-qujing.html) |  |
 | 2026-12-06 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
 | 2026-12-06 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-06 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-12-06 | [Vol.129 唱反调：从AI十条建议到任务验收、成本核算与收益分配，把判断权交回工程师和团队](https://liduos.com/weekly/the-weekly-gradient-129) | 本期内容围绕“唱反调”展开：面对AI给出的建议、方案与评测结果，先找出站不住的地方，再用验收清单、成本核算和证据链判断改动是否值得，并讨论自动化收益如何分配。 |
 | 2026-12-06 | [又捧又杀](https://mobius.blog/26417.html) | 以下哪些行为属于“捧杀”？（多选） A、黄仁勋官复原职后，接受国会全面调查； B、鼓励调皮的小朋友，以至于他闯 […] |
 | 2026-12-06 | [让 Hermes Agent 吃自己的狗粮：记一次 AI Agent 修 Bug 的实践](https://liudon.com/posts/hermes-agent-fix-own-bug/) | 从一个不起眼的错误开始，通过一路追问让 Hermes Agent 排查自身缺陷、修改验证、提交上游 PR 并跟进社区反馈的完整实践。 |
 | 2026-12-06 | [](https://versun.me/blog-migrated-to-jant) | 我的博客目前已迁移到 Jant |
@@ -50,6 +60,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-06 | [科技资讯中文早报｜2026-12-06](https://versun.me/tech-news-daily-2026-12-06) | 值得关注 OpenAI 与 Anthropic 联合声明：测试中的模型发现了互联网密码学的数学弱点 Simon Willison 引述了两家实验室罕见的联合声明：OpenAI 与 Anthropic 的研究人员在测试未发布模型时，分别独立发现了保护互联网的部分密码学底层数学中"一直存在"的弱点。声明… |
 | 2026-12-06 | [科技资讯中文早报｜2026-12-06](https://versun.me/blog/tech-news-daily-2026-12-06) | 值得关注 OpenAI 与 Anthropic 联合声明：测试中的模型发现了互联网密码学的数学弱点 Simon Willison 引述了两家实验室罕见的联合声明：OpenAI 与 Anthropic 的研究人员在测试未发布模型时，分别独立发现了保护互联网的部分密码学底层数学中"一直存在"的弱点。声明… |
 | 2026-12-06 | [wordpress独立博客网站关于域名的选择](https://dsx2016.com/domain-selection-for-wordpress-independent-blogging-websites/) | 域名后缀 本文现在的域名15美元一年，因为是.com的域名，而且域名服务商也一直在涨价 如果是.xyz的域名就... wordpress独立博客网站关于域名的选择 最先出现在 大师兄2016 。 |
+| 2026-12-06 | [Weekly Issue-《出远门》](https://zdyxry.github.io/2026/12/06/Weekly-Issue-Far-from-Home/) | 文章 技术 Bob’s Company His niche was never crowded, mainly because it was too small for anyone else to bother, and you needed some special knowledge, mot… |
 | 2026-12-06 | [AI 资讯源简报｜2026 年 12 月 6 日 08:00](https://gugegt.com/20261206-ai-sources-briefing-0800.html) | 7 个 AI 资讯源 12 月 6 日 08:00 更新汇总：AI News、Hugging Face Papers、arXiv、Artificial Analysis。本期 The Batch 没有新一期，alphaXiv 没有新论文，LMArena 智能体榜前五名分数与昨日完全相同。 |
 | 2026-12-06 | [2026年第49周](https://blog.sakoamc.com/posts/2649/) | 题记：二零二六年第四十九周，为年末出行计划！陆陆续续做了一些杭州、成都的出行规划，还在增删中。 |
 | 2026-12-05 | [2026.12.5](https://www.justzht.com/2026-12-5/) | 又是好久没写博客了。写写都干了啥 和 Wendy 一直在 date，感恩节一起去了洛杉矶玩。在迪斯尼玩了一堆项目。坐了银河 |
@@ -222,7 +233,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-30 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 30 日](https://gugegt.com/20261130-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
 | 2026-11-30 | [克莱因壶](https://www.geedea.pro/library/2026/klein/) | 还不错的悬疑科幻小说，整体而言是部能读得下去的作品，题材在当年可能很新，但如果忽视这些有趣的点子、设定（现在的读者也不会觉得这些新奇了），本书剩下的部分并不出彩。好在作者的文字能力不错，知道如何制造悬念和张力让读者愿意读下去。 我只给了 2.5 分的原因主要是本书作为科幻不够硬，作为悬疑也不够硬。… |
 | 2026-11-30 | [从 DNA 到 AI：存在、变与不变，以及成为选择的死亡](https://blog.7caifei.com/2026/11/649300a82335) | 从十一年间零散的哲学与 AI 思考出发，串联 DNA 与延续、个体存在的困惑、AI 时代的变与不变、永生后成为选择的死亡，以及虚拟世界的猜想。 |
-| 2026-11-30 | [从 DNA 到 AI：存在、变与不变，以及成为选择的死亡](https://blog.7caifei.com/2026/11/649300a82335.html) | 从十一年间零散的哲学与 AI 思考出发，串联 DNA 与延续、个体存在的困惑、AI 时代的变与不变、永生后成为选择的死亡，以及虚拟世界的猜想。 |
 | 2026-11-30 | [esp32 cyd tea5767收音机模块 fm调频](https://dsx2016.com/esp32-cyd-tea5767-fm-radio-module/) | tea5767 收音机模块，无需网络也可以收听电台 有两个孔，一个插电线，一个耳机或者喇叭，有四个针脚 一个电... esp32 cyd tea5767收音机模块 fm调频 最先出现在 大师兄2016 。 |
 | 2026-11-30 | [软件工厂](https://blog.lyric.im/p/software-factory) | 为了把我从电脑前面释放出来，最近做了这个 软件工工厂 。 我主导的大部分项目都开始使用它来维护，比如 Morph 和 inua 。 大部分时间他们都在进行无人值守开发。 自动化是最好的工作流。 把这个链接发给你的 agent 让它安装就行： https://github.com/lyricat/ag… |
 | 2026-11-30 | [用波段点分清趋势与震荡：Tim Fairweather 的逐根 K 线刻意练习](https://blog.forecho.com/price-action-swing-points-trend-vs-trading-range.html) | 引言 复盘看静态图的时候，趋势总是清楚得不行：这里是一段多头突破，那里是一条标准通道。可真到了实盘，K 线一根接一根往右跳的时候，脑子很容易犯迷糊——眼前这波回调到底是顺势上车的买点，还是趋势已经走坏、正在切入震荡区间？ 最近翻到了 Tim Fairweather 写的 Trade Like a S… |
@@ -244,38 +254,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-11-30 | [一小时内能完成什么？](https://mobius.blog/26304.html) | 我又在咖啡厅码字，而有一个设定的前置条件是：从我坐下的这一刻开始，我只有一个小时的时间可以用来码字。 首先我还 […] |
 | 2026-11-30 | [magpie 放在后台好几十天了，一直是](https://versun.me/blog/tweet-2127205725080576093) | magpie 放在后台好几十天了，一直是自动更新 今天开起来发现功能多了好多，还添加了额度提醒功能，可以在telegram上接收提醒，太方便了 @magpie_router 每次自动更新后是否可以显示更新日志，方便知晓软件动态 @yetone 有没有考虑做中转站呀，应该能爆火吧🤠 |
 | 2026-11-30 | [用 Hermes 和微信读书读长文](https://coderfee.com/blog/2026/hermes-agent-weread/) | 把 X 上的长文翻译、存进 Obsidian，再合成 EPUB 塞进微信读书。折腾了三次，终于有一个我会打开的地方。 |
-| 2026-11-29 | [【记录】ChatGPT 评估的我的盖洛普优势](https://blog.singee.me/2026/11/30/chatgpt-cliftonstrengths-profile/) | ChatGPT 基于访谈总结的盖洛普优势评估记录。 |
-| 2026-11-29 | [已住三个月挺满意：分享如何用 AI 找房并高效实地看房](https://chengpeiquan.com/article/house-hunting-with-ai) | 搬到新家已经三个多月了，小区环境、室内隔音和日常通勤都挺满意，还多了一间专门用来练琴的房间，住得挺开心。 租房这件事，在没要求的时候其实很简单，有个地方睡觉就行。但真要在合适的价位里，同时兼顾通勤、养猫，又想住得顺心点，靠自己一个个平台翻下来，实在太费神了。 今年九月初准备搬家的时候，换了个做法：把… |
-| 2026-11-29 | [读杨绛《我们仨》那是平淡生活里最深重的告别](https://www.quji.org/archives/8959?pk_campaign=feed&pk_kwd=%25e8%25af%25bb%25e6%259d%25a8%25e7%25bb%259b%25e3%2580%258a%25e6%2588%2591%25e4%25bb%25ac%25e4%25bb%25a8%25e3%2580%258b%25e9%2582%25a3%25e6%2598%25af%25e5%25b9%25b3%25e6%25b7%25a1%25e7%2594%259f%25e6%25b4%25bb%25e9%2587%258c%25e6%259c%2580%25e6%25b7%25b1%25e9%2587%258d%25e7%259a%2584%25e5%2591%258a%25e5%2588%25ab) | 这本事读完差不多有半个月了，我才开始写自己的感觉，刚看完感觉太强烈，现在写正好，那些刻骨铭心的回忆犹在眼前。 |
-| 2026-11-29 | [AI 早报 2026-11-30：Amodei：Anthropic 将下一代模型的预训练推迟至少六周](https://www.jtxyh.com/daily/2026-11-30/) | 2026-11-30 AI 早报，共 20 条动态。Anthropic 首席执行官 Dario Amodei 11 月 30 日发文称，公司把下一代前沿模型的预训练从 11 月推迟至次年 1 月，以加强模型权重保护、改善模型对齐。StackGen 宣布，此前处于预览阶段的 Aiden World M… |
-| 2026-11-29 | [周末流水账 1129](https://blog.solazy.me/20261129/) | 又是虚度的一个周日 |
-| 2026-11-29 | [iPhone 17 体验](https://blog.moatkon.com/posts/2026/11/15/1/) | 第一次拥有属于自己的、新的苹果手机 iPhone17是2025年9月19日正式上市的产品。 今天是2026年11月29,完整使用iPhone17已经15天了。 2026-11-13拿到的手机。这天是周五，请假带了小宝去动物园玩。因为手机用了国补，快递员需要拆开、登记、拍照，因此开机后快递员快速的使用… |
-| 2026-11-29 | [今日世界、AI 与 IT 最热 30 条｜2026 年 11 月 29 日](https://gugegt.com/20261129-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
-| 2026-11-29 | [目前适合穷比的，性价比最高的 token](https://versun.me/blog/tweet-2127012145615507902) | 目前适合穷比的，性价比最高的 token plan 组合: Gemini Pro + Devin Pro Gemini 4 Neon + SWE 2.1 |
-| 2026-11-29 | [乘兴而来](https://hux.ink/posts/terracotta-army/) | 秦始皇兵马俑博物馆和丽山园游览完了。 早上 7:20 洛阳酒店退房，11:30 到达兵马俑博物馆门口。寄存好行李、验票入馆后，等了几分钟讲解拼团，差不多 12 点开始正式进坑游览，14 点从兵马俑出来，坐摆渡车去丽山园，15:30 参观丽山园完毕后又回到兵马俑门口。速通打卡可不只是嘴上说说而已。 游… |
-| 2026-11-29 | [Ambermoon updated](https://macsourceports.com/game/ambermoon) | The build of Ambermoon.net for Ambermoon has been updated to version v1.16.1 of the project |
-| 2026-11-29 | [esp32 cyd 收音机模块 四驱小车和rola通信](https://dsx2016.com/esp32-cyd-radio-module-for-a-4wd-car-and-rola-communication/) | 收音机模块 模块为TEA5767，买的带插针版本，懒得焊锡 模块带有天线接口和3.5mm圆柱耳机孔，可以插耳机... esp32 cyd 收音机模块 四驱小车和rola通信 最先出现在 大师兄2016 。 |
-| 2026-11-29 | [Rust 会越来越重要的](https://re.karlbaey.top/articles/rocky-road/rust-should-be-a-great-hit/) | 近来有好多优秀的 Vibe Coding 作品都是用 Rust 编写的。譬如我现在就在用着而且很喜欢的 … |
-| 2026-11-29 | [Vol.128 从黎曼猜想证明到智能体验收：AI 工程的验证、评测与迭代实践](https://liduos.com/weekly/the-weekly-gradient-128) | 本期内容聚焦AI证明的机器验证、智能体验收与工程反馈闭环，讨论模型评估中的困惑度、代码迁移的对照验证、执行沙箱、智能体授权与迭代反馈等实践。 |
-| 2026-11-29 | [又发现一个坟场，当初非常看好的项目](https://versun.me/blog/tweet-2126937705410159002) | 又发现一个坟场，当初非常看好的项目 |
-| 2026-11-29 | [Memos: 再思「脱不下的长衫」](https://blog.yasking.org/a/1795933523) | “脱下长衫” 问题本质不在于脱不脱，而在于社会评判体系，脱下长衫卖红薯，那「这学 白念了」；不脱下长衫，那「这学 不如不念」。 人们 … |
-| 2026-11-29 | [顺时针、逆时针](https://kaix.in/2026/1129/) | 不知妳看没看过那种视频，一个满是噪点的旋转圆环，上面有个随之旋转的物体。有趣的是，有些人看它，觉得是在顺时针旋转，有些人却觉得是逆时针。 其实在纸上画个圆环就能明白——妳可以想象这个圆环飘在天花板上被仰视；也可以想象这个圆环就在地板上被俯视。仰视时，位于上方的一侧，离纸外的世界更近；俯视时，则相反。… |
-| 2026-11-29 | [油管: 博客和工具站引流到视频](https://dsx2016.com/youtube-blogs-and-tool-sites-driving-traffic-to-video/) | 油管流量 油管的视频从一开始就没有什么流量 有的频道限流，有的视频领域本身就不给推荐 唯一给一点流量的视频类型... 油管: 博客和工具站引流到视频 最先出现在 大师兄2016 。 |
-| 2026-11-29 | [用意不善的娱乐](https://www.hecaitou.com/2026/11/entertainment-in-bad-faith.html) | 这两天因为一档综艺节目走红，一篇我很多年前发表在报纸上的时评文章被读者翻了出来，问作者是不是我，是不是我曾经点评过一位当事人。 的确是我，但我早就不记得了。 那时候年轻，手快，贪图稿费和虚名，人愣手狠下刀准，于是深受各媒体评论版编辑喜爱。这些都是过去的事，我很清楚，如今人们翻出来，只是为了满足一下当… |
-| 2026-11-29 | [New Release: The Castles of Dr. Creep](https://macsourceports.com/game/castlesofdrcreep) | I'm old enough that I can say this is a game from the Good Old Days™. It was originally on the Commodore 64. It was from the era when one person made… |
-| 2026-11-29 | [esp32 cyd txt电子书阅读器](https://dsx2016.com/esp32-cyd-textbook-e-reader/) | txt电子书 esp32 cyd电子书txt阅读 依旧是测试场景，从tf中读取txt文件，然后可以分页查看文本... esp32 cyd txt电子书阅读器 最先出现在 大师兄2016 。 |
-| 2026-11-29 | [New Release: Caesar II](https://macsourceports.com/game/caesar2) | Caesar II is another city building game set in ancient Rome where you take on the role of a Roman governor building up a city and keep your citizens h… |
-| 2026-11-29 | [远赴人间惊鸿宴](https://hux.ink/posts/laojun-mountain/) | 昨天去了老君山，「远赴人间惊鸿宴，一睹人间盛世颜」，夸张了哈。 老君山景区位于洛阳市栾川县，离洛阳市区 100 多公里，我们包车从酒店出发，走高速都开了两个多小时。光往返路程就要耗去近五个小时，实在是太远了。于是我们赶早启程，早上七点半就集合出发了。 看地图，其实老君山再往南一点，就出洛阳地界进入南… |
-| 2026-11-29 | [≡ 022｜如何让分心分得更有效率？](https://mobius.blog/26316.html) | 我是一个很容易“分心”的人，但这种分心还不完全是专注力不够，是我会更容易多线程做事。 比如我在一个番茄钟里，我 […] |
-| 2026-11-29 | [New Release: Tread Marks](https://macsourceports.com/game/treadmarks) | Tread Marks is an indie multiplayer tank combat game released in 2000. While indie games have a low barrier to entry today, back in the early to mid-2… |
-| 2026-11-29 | [早上我突然发现，我的女儿有点 AI 化了](https://versun.me/blog/tweet-2126846344698745207) | 早上我突然发现，我的女儿有点 AI 化了： 没有内驱力，不知道自己想干嘛，没有主动性 每天就是等待老师和父母布置任务，闲着就是电视、游戏 这不就和 AI 一样吗，等待布置任务，闲时浪费电力能源 在国内这种应试教育的环境，该如何破局呢？ |
-| 2026-11-29 | [hs-decide-1-flash 终于](https://versun.me/blog/tweet-2126842809902936330) | Vectorize It's Black Friday. Our special offer: $0, forever. hs-decide-1-flash's biggest update yet: ▸ now sees photos, screenshots and PDF pages ▸ ra… |
-| 2026-11-29 | [写小工具App已经容易到不像话了](https://xiaket.github.io/2026/mygo.html) | 在这个年代, 要写一个小工具, 已经容易到不像话了. |
-| 2026-11-29 | [早上在清理笔记时，看到的一句话： “大部](https://versun.me/blog/tweet-2126841556066095614) | 早上在清理笔记时，看到的一句话： “大部分人并不想真的学习AI，他们只是不想让别人觉得他傻，啥也不懂，所以我们卖课程的应该满足他们的收藏癖，讨论癖，简单解释些时髦的名词，让他们有谈资即可，不用太深入” |
-| 2026-11-29 | [极米投影仪开网络 ADB 实录：NEW Z6X 与 Z6X 第五代高亮版](https://szhshp.org/post/xgimi-z6x-projector-adb/) | 投影仪每次安装三方 APP 需要 先下载到手机 -> 打开官方 App -> 选择安装包, 我觉得很麻烦, 于是希望用 ABD 让 Agent 一次性搞定. 这篇文章记录了两台 ADB 开通的流程. 很简单, 亲爱的读者, 不要浪费你宝贵的摸鱼的时间, 让你的 Agent 来读这篇文章然后引导你操作… |
-| 2026-11-29 | [Weekly Issue-《恋爱兄妹2》](https://zdyxry.github.io/2026/11/29/Weekly-Issue-My-Sibling-s-Romance-season2/) | 文章 技术 Update on a security incident involving 1Password’s backend systems. &#124; 1Password On November 19, 2026, 1Password began investigating indications… |
-| 2026-11-29 | [观鸟笔记](https://fft.im/posts/20261129_%E8%A7%82%E9%B8%9F%E7%AC%94%E8%AE%B0/) | 我们为什么喜欢鸟儿 鸟儿在天上每振翅一次 就是我畅快呼吸一秒 二氧化碳浓度每升高一毫 就是人类文明的一劫 我们为什么喜欢鸟儿 我们为什么喜欢自由 我们为什么要把孤独囚禁在冬天 就像把野火囚在煤炉里 这本该属于大地的炽热 我们看着鸟儿啄食 我们的一整个大脑 我们为什么喜欢鸟儿 在没有你我的地方 一群志… |
-| 2026-11-29 | [2026年第48周](https://blog.sakoamc.com/posts/2648/) | 题记：二零二六年第四十八周，在外培训的一周，明日准备返工。 |
 
 ## Vibe Coding
 
