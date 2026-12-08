@@ -1,5 +1,89 @@
 [
   {
+    "title": "Tab Theme for Bear Blog",
+    "url": "https://anotherdayu.com/tab-bear-blog-theme/",
+    "date": "2026-12-08T17:36:58Z",
+    "description": "Tab is a Bear Blog theme with outlined navigation, a narrow reading column, and light and dark modes. Get the CSS and install it in three steps.",
+    "source_root_domain": "anotherdayu.com"
+  },
+  {
+    "title": "这次比特币回撤，才开始理解 “定投”",
+    "url": "https://smallyu.net/2026/12/08/%E8%BF%99%E6%AC%A1%E6%AF%94%E7%89%B9%E5%B8%81%E5%9B%9E%E6%92%A4%EF%BC%8C%E6%89%8D%E5%BC%80%E5%A7%8B%E7%90%86%E8%A7%A3%E2%80%9C%E5%AE%9A%E6%8A%95%E2%80%9D/",
+    "date": "2026-12-08T14:45:07Z",
+    "description": "前情提要： 《<a",
+    "source_root_domain": "smallyu.net"
+  },
+  {
+    "title": "现在这个年代私信越来越有价值了",
+    "url": "https://koukyo.site/notes/2026-12-08-2242/",
+    "date": "2026-12-08T14:42:23Z",
+    "description": "私信真的很重要，连接人获得的信息和仅仅做市场调研的信息密度和质量远远不同。现在有ai agent了，甚至通过一些方法可以使用agent team，获取互联网信息…",
+    "source_root_domain": "koukyo.site"
+  },
+  {
+    "title": "不再向任何人提建议",
+    "url": "https://diff.im/blog/2026/12/%E4%B8%8D%E5%86%8D%E5%90%91%E4%BB%BB%E4%BD%95%E4%BA%BA%E6%8F%90%E5%BB%BA%E8%AE%AE/",
+    "date": "2026-12-08T13:22:58Z",
+    "description": "我印象中，我有过一段时间（大概是 30 到 35 岁左右），特别喜欢给别人提意见、分享经验，告诉别人路应该怎么走，怎么去解决生活各方面的问题。 那个时候自己有了一些职场经验和人生阅历，吃过一些苦头，也找到过一些方向，就觉得自己有资历、有能力去帮助身边的人。 在我印象里，我至少给两三个亲戚朋友建议过让他们家的孩子去做程序员、从事相关的工作，具体细节已经想不起来了。 35 岁之后，我发现了两个有趣的现象： 第一种人，端着一副很谦逊的样子寻求我的建议或者反馈，但实际上那只不过是他们社交的一些套路。他们不会真的听进去任何建议，哪怕是一个字。对于这样的人，我深深感到完全是在浪费我的时间，甚至是在浪费我的口水。 第二种人，他们的确很真诚，也认认真真听了、理解了，但其实完全不会有任何改变。所以从情感上来说，我并没有因为这种人受到挫折，但从实际效果上来看，本质上也同样是浪费了时间。 经历了这样一个阶段，到了 40 岁之后，我基本上不再给任何人提任何意见，不做任何反馈，更不用说主动去分享了。 当然，我自己也发生了改变：绝大部分时候，我也不再听任何人的意见或者反馈。但这并不意味着没有成长。 在现实生活里，",
+    "source_root_domain": "diff.im"
+  },
+  {
+    "title": "LTX 模型非常“逼真”",
+    "url": "https://yipai.me/post/2560.html",
+    "date": "2026-12-08T12:09:00Z",
+    "description": "之前我坚决拒绝观看 AI 去码的片子。那时候的 AI 去码片，女优的逼不仅模糊，而且他妈的会自己动来动去！为此我还专门在 M-Team 的论坛发帖申请不要在无码分区包含 AI 去码的片，或者提供一种能快速过滤 AI 去码的片的筛选方式。但昨天看了一部 LTX 模型去码的片，细节很好很清晰，也没有逼动来动去的问题，可以说非常“逼真”。所以未来可能再也没有骑兵了",
+    "source_root_domain": "yipai.me"
+  },
+  {
+    "title": "Build an auto-updating photo gallery from your Bear Blog posts",
+    "url": "https://anotherdayu.com/bear-blog-moments/",
+    "date": "2026-12-08T12:04:00Z",
+    "description": "Set up an auto-updating photo gallery on Bear Blog. Copy the full Moments template, add it to a Page, and use it with Bear image hosting or S.EE.",
+    "source_root_domain": "anotherdayu.com"
+  },
+  {
+    "title": "Total Annihilation updated",
+    "url": "https://macsourceports.com/game/totalannihilation",
+    "date": "2026-12-08T12:00:41Z",
+    "description": "The build of Open Annihilation for Total Annihilation has been updated to version v0.9.6 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "在 CodeBuddy 中安装 Codex 扩展",
+    "url": "https://wcowin.work/develop/AI/codebuddy-codex-extension/",
+    "date": "2026-12-08T09:41:48Z",
+    "description": "在 CodeBuddy 中安装 Codex 扩展：命令行方案 VS Code 里能直接搜到 OpenAI 的 Codex 扩展（ openai.chatgpt ），CodeBuddy 里却搜不到。原因是两边连接的扩展市场不同：Codex 只上架在微软官方市场，而 CodeBuddy CN 默认使用 Open...",
+    "source_root_domain": "wcowin.work"
+  },
+  {
+    "title": "Might and Magic VII: For Blood and Honor updated",
+    "url": "https://macsourceports.com/game/mightandmagic7",
+    "date": "2026-12-08T09:08:07Z",
+    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-08T09:06:54Z",
+    "description": "The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261208 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "BLOG. RSS. AI.",
+    "url": "https://kaix.in/2026/1208/",
+    "date": "2026-12-08T05:53:13Z",
+    "description": "一个中文「博客聚合」网站 被讨论 ，天涯共此时，国外也有类似的网站 被讨论 。当然，仔细追究起来，两者差异或许也不小，前者使用了 AI 生成摘要以及在链接格式上有争议，具体我没来得及深究网站就已经不再公开了。 不过总之，好像还是没离开大家对何为「 公开 」的分歧。在 32-bit Cafè 社区那篇帖子里也有人抱怨说：「又来了一个不经允许就把别人打包收录进一个庞大的、脱离原语境的 RSS 列表的网站」。而我则以为 RSS 被用来干这件事毫不稀奇。 AI 的出现，或许让表达对这种事反感的理由加重了一分，毕竟许多人会说，AI 因此更容易利用这些被集中起来的文章。但从现实层面上来说，对公开内容完全掌控的期望注定落败，妳的公开内容几乎必然会被 检索、抓取、解析、复制、镜像、引用和转发 。 我希望互联网的参与者未来会有更清晰的分寸、边界。但是现在，有什么内容是妳无论如何都想公开表达、记录下来的吗？不管是不是会被任何人看到，不管别人是不是在妳漂亮的博客界面里看到，不管 AI 会不会模仿——我相信，这样的文章，反而是 AI 最难模仿的。 fin. 激赏 ！ 来信 。",
+    "source_root_domain": "kaix.in"
+  },
+  {
+    "title": "纽约太近",
+    "url": "https://www.hecaitou.com/2026/12/new-york-is-too-close.html",
+    "date": "2026-12-08T05:04:50Z",
+    "description": "42 岁的厨师梁杰才，广东恩平人，2022 年前往美国打工，最早是和表弟一起开餐车卖肠粉。最近两年终于熬出头，在纽约市布鲁克林区一家粤菜餐厅担任大厨，据说准备接家人前来团聚。然而在 11 月 25 日，他在下班路上遭到两名黑人小孩的殴打，最后他重伤送医救治无效，被活活打死。 为了生活，梁师傅每天要工作 11 个小时以上。新闻报道里说，回家之后他会用加了盐的热水泡脚，缓解足部疼痛。 网上的人们一方面在为梁师傅募款，用于支付医疗、葬礼以及家人赴美费用，目前已经募集超过 500 万美金。另一方面则陷入了深深的愤怒和失望，逐一点名亚裔尤其是华裔名人明星，问他们为什么还没有为此发声？利用肤色和族裔为自己捞尽好处的时候站在前面，等到这时候却沉默不语？ 事情发生在 11 月 25 日，感恩节前一天，然而事情一直到了 12 月初才引发关注。中间媒体的沉默震耳欲聋，有网友因此愤怒地质问：如果梁师傅不是黄色皮肤，两个凶手不是黑色皮肤，媒体也会是这种漠然的态度么？ 还有网友在追问：那些为了遥远加沙地区的人们而奔走呼喊的纽约名人和媒体，为什么对眼皮下发生的残酷暴行视而不见？是因为纽约距离自己太近了么？ 相反的",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
     "title": "Enemy Nations updated",
     "url": "https://macsourceports.com/game/enemynations",
     "date": "2026-12-08T04:02:14Z",
@@ -59,7 +143,7 @@
     "title": "周末薅了 Alipay HK 的羊毛 三笔共 240 HKD",
     "url": "https://sigge.cn/?p=C0GPiPUX",
     "date": "2026-12-08T02:51:57Z",
-    "description": "周末早晨，有群有在艾特我，问我要不要和他拼团，看了下是 Alipay HK 的羊毛，一个账号可以加入 3 次队伍，一轮 80 HKD，三轮就是 240 HKD。正好我的 Alipay HK 已经很久没用了，又喊了另一个群友，三个人半个小时就搞定了，不知道后面会不会被 Alipay 秋后算账。 付款用",
+    "description": "周末早晨，有群友在艾特我，问我要不要和他拼团，看了下是 Alipay HK 的羊毛，一个账号可以加入 3 次队伍，一轮 80 HKD，三轮就是 240 HKD。正好我的 Alipay HK 已经很久没用了，又喊了另一个群友，三个人半个小时就搞定了，不知道后面会不会被 Alipay 秋后算账。 付款用",
     "source_root_domain": "sigge.cn"
   },
   {
@@ -84,11 +168,53 @@
     "source_root_domain": "itaober.com"
   },
   {
+    "title": "BLAKE3 原理详解",
+    "url": "https://wcowin.work/blog/Cryptography/blake3/",
+    "date": "2026-12-08T00:00:00Z",
+    "description": "BLAKE3 原理详解：从文件指纹到并行哈希 假设你下载了一份软件发布包，发布者在可信页面上附了由 64 个十六进制字符组成的摘要。你可以在自己的电脑上对下载的文件计算 BLAKE3，再和发布者给出的值比较。只要文件的字节发生变化，比如少了一个换行、压缩包损坏，或者内容被替换，重算出的结果通常就会不同。 ...",
+    "source_root_domain": "wcowin.work"
+  },
+  {
+    "title": "密码学承诺",
+    "url": "https://wcowin.work/blog/Cryptography/cryptographic-commitment/",
+    "date": "2026-12-08T00:00:00Z",
+    "description": "密码学承诺：如何先锁定一个值，之后再公开 一个俱乐部拿出一件纪念品做密封竞价。大家今天提交报价，明天同时公开。主办方今天只能看到每个人交来的一串字符，明天却能用这串字符检查报价有没有被换过。密码学承诺把这种先提交、后公开的过程变成了可计算的规则。 摘要 本文用虚构竞价解释承诺的正确性、绑定性和隐藏...",
+    "source_root_domain": "wcowin.work"
+  },
+  {
+    "title": "Groth16 动手入门",
+    "url": "https://wcowin.work/blog/Cryptography/groth16-gnark/",
+    "date": "2026-12-08T00:00:00Z",
+    "description": "Groth16 动手入门：用 Go 生成并验证第一份证明 把乘积 35 公开，把选中的两个数留在证明者手中。验证者拿到一份证明后，能检查证明者是否知道满足指定乘法关系的两个域元素。我们用 Go 跑完编译、设置、出证和验证，再分别改动私有输入和公开输入，看程序在哪一步拒绝。 摘要 本文用 gnark...",
+    "source_root_domain": "wcowin.work"
+  },
+  {
+    "title": "Merkle 树与包含证明",
+    "url": "https://wcowin.work/blog/Cryptography/merkle-tree/",
+    "date": "2026-12-08T00:00:00Z",
+    "description": "Merkle 树与包含证明：怎样只用三个摘要验证一条记录 假设一个透明日志已经登记了八条记录，你想核对其中第六条。管理员给你记录本身和三个摘要，你手里还有一份事先通过可信渠道取得的日志根。三个摘要到底各代表什么？验证时为什么可以只看这一条记录？ 摘要 本文用八条虚构日志，从叶子到根构建一棵二叉 M...",
+    "source_root_domain": "wcowin.work"
+  },
+  {
+    "title": "Poseidon2 原理详解",
+    "url": "https://wcowin.work/blog/Cryptography/poseidon2/",
+    "date": "2026-12-08T00:00:00Z",
+    "description": "Poseidon2 原理详解：从有限域运算到哈希置换 当一段哈希计算需要写进算术电路，成本取决于证明系统怎样表达这些运算。按位算法可能需要拆位并约束各位的取值。Poseidon2 则直接用有限域上的加法、乘法和幂运算来设计置换。 摘要 本文先拆解 Poseidon2 置换的起始混合、全轮和部分轮，...",
+    "source_root_domain": "wcowin.work"
+  },
+  {
     "title": "湿岸",
     "url": "https://fft.im/posts/20261208_%E6%B9%BF%E5%B2%B8/",
     "date": "2026-12-08T00:00:00Z",
     "description": "落叶选择编译风 黑夜却编译不了梦 我的意思是 你独享了雨天的折扣 而枯树 顺手递给积雨云一个借口 如果天空必须兑现雨点 支起尼龙伞 就是必要的条件 两个殊途的念头 在颅骨里碰撞、闪烁 我该如何指令积雨云 去吸收多余的沉默 雨滴敲击着尼龙伞 沟渠吮吸着阴影 在地面生成河的脉络 看许多风顺着排水口 仓促地付诸东流 积水里 一场秋雨在漫游 于是鸭子下潜 成了一架潜水艇 细雨模拟出噪点 测绘浪的波形 在这场潮湿的光景里 人，不过是人的倒影",
     "source_root_domain": "fft.im"
+  },
+  {
+    "title": "我分享过 2,034 个开源项目，这 10 个涨星最猛，值得收藏！",
+    "url": "https://pythoncat.top/posts/2026-12-08-top10-open-source-projects/",
+    "date": "2026-12-08T00:00:00Z",
+    "description": "Python 潮流周刊分享过 2,034 个开源项目，我按「现在的 star ÷ 收录时的 star」排出增长最猛的 10 个：Open Notebook 涨了 357 倍，Pathway 159 倍，MinerU 112 倍，第十名 marimo 也有 51 倍。逐个看它们踩中了什么痛点，以及各自的使用代价。",
+    "source_root_domain": "pythoncat.top"
   },
   {
     "title": "Gothic II updated",
@@ -126,11 +252,32 @@
     "source_root_domain": "macsourceports.com"
   },
   {
+    "title": "价格行为学 - Rose 的微观读盘法则：Bad Signal Bar、实体重叠与配对原则",
+    "url": "https://blog.forecho.com/price-action-rose-micro-reading-rules.html",
+    "date": "2026-12-07T16:08:00Z",
+    "description": "引言 在复盘 Rose 2026 年 11 月 30 日那期 57 分钟的 ES 5 分钟图实盘视频 时，前两篇我们已经分别拆解了她的 ATR Bar 策略 和 震荡日里的 Limit Order Market 与被套解套逻辑 。 但如果只看大框架，实盘中你依然会在具体某根 K 线面前犯嘀咕： 这波回调到底还能不能拿波段？刚拉出一根强阳线是不是该反转了？Inside Bar 突破该看多远？站上 20 EMA 到底算不算真突破？ 这篇文章把 Rose 在这期复盘里反复用到的 5 条微观 K 线读盘法则 单独提炼出来，组成一张日常看盘可直接对照的“微观信号过滤器”。 一、Bad Signal Bar 与「实体重叠（Body Overlap）」法则 在价格行为交易里，很多大行情的起点并不是教科书级的漂亮阳线，而是一根很丑的反向 K 线——比如三推下跌末端突然收出一根大阴线，结果下一根阳线直接暴力反包涨了上去。这根很丑的起点 K 线，就是 Bad Signal Bar（劣质信号 K 线） 。 Rose 对 Bad Signal Bar 有两条极其实用的跟踪法则： 磁铁效应 ：行情启动后，价格极",
+    "source_root_domain": "forecho.com"
+  },
+  {
+    "title": "AI 早报 2026-12-08：字节跳动大调整：CEO梁汝波亲自兼任大模型部门负责人",
+    "url": "https://www.jtxyh.com/daily/2026-12-08/",
+    "date": "2026-12-07T16:00:00Z",
+    "description": "2026-12-08 AI 早报，共 21 条动态。字节跳动12月8日宣布新一轮组织架构调整，核心是产品与技术职能化。英伟达周一美股收跌 5.72% 至 130.87 美元，盘中一度跌 6.5%，上周五已跌 7.81%。彭博行业研究 12 月 7 日大幅下调新云服务商（neocloud）的资本开支预期：CoreWea…",
+    "source_root_domain": "jtxyh.com"
+  },
+  {
     "title": "R#131 情绪",
     "url": "https://blog.sakanano.moe/journals/random_131",
     "date": "2026-12-07T15:47:00Z",
     "description": "2026.12.01 ~ 2026.12.07",
     "source_root_domain": "sakanano.moe"
+  },
+  {
+    "title": "价格行为学 - 震荡日里的 Limit Order Market 与被套解套逻辑",
+    "url": "https://blog.forecho.com/price-action-rose-limit-order-market.html",
+    "date": "2026-12-07T15:45:00Z",
+    "description": "引言 做价格行为交易，最让人怀疑人生的日子，往往不是大暴跌，而是 看起来到处都是强突破、但你每追一笔都被精准扫损的震荡日（Trading Range Day） 。 上一篇我们重梳了 Rose 的 ATR Bar 策略 ，聊了她在 2026 年 11 月 30 日 ES 5 分钟图复盘里围绕 Bar 41 的双向收割。但如果你把那期 57 分钟的 实盘复盘视频 从头看到尾，会发现 Rose 反复强调的底层背景其实只有一句话： 今天是典型的 Limit Order Market（限价单市场），Stop Order（突破单）一整天几乎全军覆没。 这篇文章就把那期视频里关于 限价单市场识别、Doji 三分之一挂单法、以及最隐蔽的“被套单加仓保本（Scaling in to Break Even）”剧本 完整拆透，并对照 2026-11-30 的实盘走势逐段复盘。 一、如何第一时间确诊 Limit Order Market？ 在趋势日里，市场奖励突破单（Stop Order）：看到一根实体饱满的大阳线，在它上方 1 tick 挂追涨单，价格会顺势拉出第二段。但在震荡日里，游戏规则完全相反—— 机",
+    "source_root_domain": "forecho.com"
   },
   {
     "title": "2026促销期间黑五消费记录",
@@ -294,24 +441,10 @@
     "source_root_domain": "macsourceports.com"
   },
   {
-    "title": "Might and Magic VII: For Blood and Honor updated",
-    "url": "https://macsourceports.com/game/mightandmagic7",
-    "date": "2026-12-07T09:09:59Z",
-    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
     "title": "Dungeon Keeper updated",
     "url": "https://macsourceports.com/game/dungeonkeeper",
     "date": "2026-12-07T09:09:15Z",
     "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Dune II updated",
-    "url": "https://macsourceports.com/game/dune2",
-    "date": "2026-12-07T09:07:49Z",
-    "description": "The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261207 of the project",
     "source_root_domain": "macsourceports.com"
   },
   {
@@ -320,6 +453,20 @@
     "date": "2026-12-07T09:04:25Z",
     "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
     "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Apple Music 2026 年度最热歌曲：全球",
+    "url": "https://banzhuanriji.com/music/apple-music-global-top-100.html",
+    "date": "2026-12-07T08:46:00Z",
+    "description": "全球榜单依然是没听过的人不知道的歌，哈哈😄。排名歌曲歌手合作艺人专辑时长1Choosin' TexasElla Langley Choosin' Texas - Single3:522Man I...",
+    "source_root_domain": "banzhuanriji.com"
+  },
+  {
+    "title": "Apple Music 2026 年度最热歌曲：中国大陆",
+    "url": "https://banzhuanriji.com/music/apple-music-greater-cn-top-100.html",
+    "date": "2026-12-07T08:43:00Z",
+    "description": "大陆榜单还是那群人的那些歌，有点没招了。排名歌曲歌手专辑时长1晴天周杰伦叶惠美4:292搁浅周杰伦七里香3:583七里香周杰伦七里香4:574我怀念的孙燕姿逆光4:495爱错王力宏心中的日月3:...",
+    "source_root_domain": "banzhuanriji.com"
   },
   {
     "title": "父权解构之后，生物爹该何去何从",
@@ -369,6 +516,13 @@
     "date": "2026-12-07T03:06:44Z",
     "description": "《求医记》写于 2000 年，我刚从香格里拉回到昆明不久。今天找出来，是为了怀人。《求医记续》写于 2012 年，我从北京去深圳，算是一个续篇，一并也发在这里。 《求医记》 一想起过去48小时里我的癫狂迷乱，我就惭愧到内伤。以我精神的强悍和永恒，面对肉体的软弱和短暂，居然理性之光只一闪而过，而把哭爹叫娘之声留给了整个漫漫长夜。 每年立秋后，五行转为金，燥热渐升。虽然我每年这时候催动内息，打通任督二脉，使体内毒火散诸三万六千毛孔，但在体表还是会形成疖子，很是痛痒一阵子。 怪事年年有，今年特别多。疖子生尾椎，秋来发几颗。今年的疖子居然长到了尾椎上，一时不察，竟然发炎红肿，蔓延成拇指大小的一个硬块。 虽然我们的尾巴在很多年前就已经消失了，但是本来有尾巴的地方依然神经丛密布，血管纵横。血气既已不畅，疼痛遂生。而这个部位又十分棘手，站姿血液下行，肿胀加剧，疼痛难忍；坐姿受周围组织挤压，椅上似有钢钉，一触即跳；只能卧倒，而且只能是俯卧，整日地俯卧。趴了48小时，我的胸肌都压平了。 我曾以为疼痛会随时光的流逝而慢慢减轻，我猜对了开头，但没有猜中结尾。天长地久有时尽，此痛绵绵无绝期。每一次心跳，就像挨",
     "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "国产手机adb卸载失效之后，如何卸载预装APP",
+    "url": "https://banzhuanriji.com/blog/uninstall-prebuilt-app-stellar-canta-telemetrycleaner.html",
+    "date": "2026-12-07T02:57:00Z",
+    "description": "本文所有内容均为自己实验操作，不可以做任何保证。我只在自己的小米17 PRO MAX，HYPEROS 4上尝试了，如果你对自己的手机不太了解，或者询问AI之后发现没有确切的回答，那么请不要进行以...",
+    "source_root_domain": "banzhuanriji.com"
   },
   {
     "title": "少年白",
