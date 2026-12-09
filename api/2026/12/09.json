@@ -1,5 +1,89 @@
 [
   {
+    "title": "历史整洁之道：Clean (Git) History",
+    "url": "https://www.geedea.pro/article/clean-history/",
+    "date": "2026-12-09T17:08:43Z",
+    "description": "本文有些大胆地借用了 鲍勃大叔 1 的 Clean 系列书籍的标题，我想写的是如何在单人开发以及团队开发的过程中保持 Git 历史的可读性，本文也从较底层的视角讲解了分支及相关概念——也就是那些实用但学校里根本不教的东西，学校「跟上时代」的方式就是让学生乱写提示词、像老虎机一样用文生图模型快速 剽窃 艺术作品，然后将其称作「AI 融合 创作 」——此外还有一些经验之谈。 用指针和链表理解分支 commit 是对仓库（repository）变更的一条记录，是 Git 的基础构件块之一，相信你已经很熟悉了。所谓的 tag 和 branch （分支）也都是 commit 的延伸。 探索 Git 仓库 以 这个仓库 的 Git 历史为例： $ git log --oneline abdfa73 (HEAD -> v1.0.2, tag: v1.0.2, origin/v1.0.2) project: bump to version v1.0.2 977b2de deps: upgrade dependencies for security updates 6903e89 (tag: v1.0.",
+    "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "重要数据怎么在云端做加密冷备：聊聊 restic 与 Arklet",
+    "url": "https://atbug.com/encrypted-cold-backup-with-restic-and-arklet/",
+    "date": "2026-12-09T11:09:00Z",
+    "description": "TL;DR 重要数据做多副本与云端冷备，绕不开性价比和加密安全，可以用开源 restic 打底，再配合 Arklet 省掉日常维护。 重要数据上云，绕不开性价比与安全 电脑里真正丢不起的东西，往往只占硬盘很小一块空间：几年的笔记、证件扫描件、家庭照片、未推送的代码和配置文件。装系统可以重来，软件可以重下，唯独这些个人数据丢了就真找不回来。 只靠一块本地硬盘或家里的 NAS 并不算稳妥——硬盘会坏，设备会丢，误删也常常在同步发生后才被察觉。真正踏实的做法，是把核心数据做一份云端冷备，重要目录甚至在本地 NAS 和云端各留一份副本。 但数据一旦上云，立刻就会碰到两个很现实的权衡。 第一个是性价比。Mac 用户最先想到的通常是 iCloud，但它的容量档位切得很让人难受：200 GB 很快捉襟见肘，往上直接跳到 2 TB，价格一下拉高不少；更麻烦的是 iCloud 本质上是多端同步而不是冷备，同步进度时常玄学卡住，误删还会跟着同步过去。其他专业云备份服务同样大多按年订阅，长期开销不低。相比之下，很多人手里本来就有现成的网盘空间，或者可以用 Cloudflare R2、阿里云 OSS、腾讯云 ",
+    "source_root_domain": "atbug.com"
+  },
+  {
+    "title": "请用力蹬",
+    "url": "https://hux.ink/posts/lao-deng/",
+    "date": "2026-12-09T10:27:39Z",
+    "description": "前两天在一位博友的评论区吐槽，天天在 WorkBuddy 白嫖领积分，实际上就是在做空 AI 产业链。我等韭菜 7 月份以来亏得不要不要的，在座的各位都有一定责任。 这两天又琢磨了一下，好像不对，我应该感谢在座的各位白嫖党才是。 虽说咱们在白嫖，但平台可是实打实地在花钱。积分可以凭空发放，算力可不是凭空产生的。咱们嫖得越多，消耗的算力就越多，买芯片、买服务器、建数据中心的需求不也就跟着上去了么？ 至于各家平台花出去的钱要怎么挣回来，跑马圈地，这么多年的老套路，大厂们早就形成了路径依赖，壮士断腕、互相偷家，都是他们的拿手好戏。 我这几天就没少蹬，这回盯上了博客主页的时间线。原本还在琢磨怎么摆放合适，打开主页一看，我这主题不是现成就有一条黑又粗的分隔线吗，我让条目爬在这条线上不就实现了吗。想清楚了，开足马力蹬起来。 首轮蹬完上线后，有博友嫌丑，还有博友吐槽滚动时图标会抽动。 我谢谢你们，这不又有理由烧 Token 了么？ 改着改着，又觉得既然都有时间线了，何不再弄个热力图？刚刚又用白嫖来的积分蹬出了一个与时间线联动的热力图。 至于美与丑，不管了，反正我觉得在座的各位都骂不过 Gemini。",
+    "source_root_domain": "hux.ink"
+  },
+  {
+    "title": "Dungeon Keeper updated",
+    "url": "https://macsourceports.com/game/dungeonkeeper",
+    "date": "2026-12-09T09:09:03Z",
+    "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-09T09:05:37Z",
+    "description": "The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261209 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Xash3D FWGS updated",
+    "url": "https://macsourceports.com/sourceport/xash3d-fwgs",
+    "date": "2026-12-09T09:04:12Z",
+    "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "homelab：win 部署 app的静态web到pve ubuntu server",
+    "url": "https://dsx2016.com/homelab-deploying-a-static-web-app-on-pve-ubuntu-server-with-windows/",
+    "date": "2026-12-09T05:57:09Z",
+    "description": "web网站 在迁移docker服务到pve迷你小主机后 剩下的还有web网站，平时自己用react nativ... homelab：win 部署 app的静态web到pve ubuntu server 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "使用微信输入法 AI 录音笔配合 AI 处理会议记录",
+    "url": "https://www.shiguopeng.cn/posts/2026120913/",
+    "date": "2026-12-09T05:30:00Z",
+    "description": "这套用法已经深度用了大几十场会议：开会时直接开电脑端微信输入法自带的 AI 录音笔 录全程，散会后直接把生成的总结页截图丢给 Agent 接着干活。相比以前对着飞书纪要再自己重新讲给 AI 听，省事得多，信息损耗也小得多。 以前的问题 以前开完会，要么靠回忆，要么对着一大坨飞书会议纪要，再把背景和重点重新描述一遍给 AI 整条链路是 会议输入 -> 自己理解 -> 输出给 AI ，每过一手都是有损的：半小时后随口确认过的细节就模糊了，当时觉得不重要的点也会在转述时被顺手过滤掉 真正落到写代码、对字段或定方案时，踩坑的恰恰是这些在转述里丢掉的小细节 现在的工作流 开会时打开电脑端微信输入法的 AI 录音笔 录着，会上只管听和沟通 散会后等录音笔生成结构化总结页 不复制大段文字，直接把总结页截图发给 Agent 省掉人工转述，在 Agent 已经看懂上下文的基础上，直接追问边界情况、拆任务或写脚本/文档 实际效果 以一次核对素材命名规范的会议为例，录音笔整理出来的不是一大坨纯文本纪要，而是按主题拆好的结构化卡片： AI 录音笔总结截图 规则清晰 ：按中划线分 7 段、A/B 段怎么按 + ",
+    "source_root_domain": "shiguopeng.cn"
+  },
+  {
+    "title": "保持乐观并且耐心",
+    "url": "https://www.hecaitou.com/2026/12/on-staying-optimistic-and-patient.html",
+    "date": "2026-12-09T05:17:13Z",
+    "description": "我本来是个毫无耐心的人，不能怪我，完全是生理原因。任何人和事只要稍有延迟，我就会觉得沿着脊柱两侧有两条火舌窜起，一直向上延烧，「轰」地一声撞击后脑，然后脑袋就会发麻，太阳穴「突突」地跳个不停。 但我现在有了耐心，全都仰赖读者训练和栽培。 一般来说，我向朋友推荐什么餐厅，我内心都希望他们今晚就去。我向朋友推荐什么书籍，什么电影，也会抱着同样的期待。没有耐心的人就是会这样，无形之中给周围的人带来很大压力，哪怕是出于好心。但是读者根本不理会这一套，他们有他们的安排，他们有他们的时间表。这么多年来，类似下面的留言我不知道看过多少条： 这条留言出现在我 2022 年 1 月写的文章《 老白歧路亡命14年纪念 》下面，现在是 2026 年 12 月。这就是我每天会遇见的事情---从我的推荐到读者真正去尝试，时间是以年来计算。还有远比这更为夸张的事，有读者在看过我的推荐八年后通知我，自己终于看了《献给阿尔吉侬的花束》，说是确实好书。 我想，随着我的写作进入下一个十年，也许这种纪录会一次次被打破。总有一天，会有读者前来留言说：二十年前你推荐了...... 不需要我去学习耐心，当我反复目睹类似的留言，我",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "homelab：迁移win docker 开源应用 Homepage、Navidrome、Jellyfin",
+    "url": "https://dsx2016.com/migrating-open-source-applications-to-a-home-lab-win-docker-based-hosting-of-homepage-navidrome/",
+    "date": "2026-12-09T05:07:05Z",
+    "description": "第二次迁移 第一批迁移保证日常的业务正常运行 第二批迁移预备日常的娱乐方式，比如听音乐和看电影 所以迁移 Na... homelab：迁移win docker 开源应用 Homepage、Navidrome、Jellyfin 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "homelab：迁移win docker部分应用到迷你主机pve的ubuntu server",
+    "url": "https://dsx2016.com/migrating-windows-docker-components-from-my-homelab-to-an-ubuntu-server-mini-pc-running-pve/",
+    "date": "2026-12-09T04:35:51Z",
+    "description": "几个问题 迷你小主机安装pve后，一直闲置在，现在冬天来了，温度在0度左右，所以完全不用考虑散热问题 把pve... homelab：迁移win docker部分应用到迷你主机pve的ubuntu server 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "博客装修记：也谈站点备份",
+    "url": "https://blog.mfwt.top/index.php/archives/1796/",
+    "date": "2026-12-09T03:48:40Z",
+    "description": "自从年初站点因为Cloudcone进勒索而掉线且数据全丢之后，备份的重要性和必要性，应该也没有什么值得再去想的了：如果没有备份，两年以来书写的内容早就灰飞烟灭了。在那之后，笔者断断续续地给备份系...",
+    "source_root_domain": "mfwt.top"
+  },
+  {
     "title": "Plants vs. Zombies updated",
     "url": "https://macsourceports.com/game/pvz",
     "date": "2026-12-09T02:22:54Z",
@@ -70,6 +154,13 @@
     "source_root_domain": "itaober.com"
   },
   {
+    "title": "用 AI Agent 造一台 4 位红石计算机",
+    "url": "https://www.bmpi.dev/dev/redstone-computer-museum/",
+    "date": "2026-12-09T00:00:00Z",
+    "description": "记录在原版 Minecraft 中通过多 Agent 分阶段设计、验证并封装一台 28.6 万格步入式 4 位红石计算机博物馆的过程，以及留在 Domain Harness 里的工程检查。",
+    "source_root_domain": "bmpi.dev"
+  },
+  {
     "title": "科技资讯中文早报｜2026-12-09",
     "url": "https://versun.me/tech-news-daily-2026-12-09",
     "date": "2026-12-08T23:24:01Z",
@@ -77,11 +168,25 @@
     "source_root_domain": "versun.me"
   },
   {
+    "title": "Memos: 猜测 Notion 不再支持 Firefox 浏览器",
+    "url": "https://blog.yasking.org/a/1796812592",
+    "date": "2026-12-08T22:37:23Z",
+    "description": "前几天开始打开 Notion 就不太正常，一直转圈加载不出来，我还在想公司的网络又慢到新境界，直到这两天甚至打不开 Notion 页面 …",
+    "source_root_domain": "yasking.org"
+  },
+  {
     "title": "Tab Theme for Bear Blog",
     "url": "https://anotherdayu.com/tab-bear-blog-theme/",
     "date": "2026-12-08T17:36:00Z",
     "description": "Tab is a Bear Blog theme with outlined navigation, a narrow reading column, and light and dark modes. Get the CSS and install it in three steps.",
     "source_root_domain": "anotherdayu.com"
+  },
+  {
+    "title": "AI 早报 2026-12-09：字节启动今年最大组织调整：拆掉五年 BU 制，2026 年 AI 资本开支上修至 2000 亿元以上",
+    "url": "https://www.jtxyh.com/daily/2026-12-09/",
+    "date": "2026-12-08T16:00:00Z",
+    "description": "2026-12-09 AI 早报，共 20 条动态。12月8日，字节跳动发出全员邮件，启动大规模组织调整：拆掉运行五年的事业部制，全公司转向产品技术职能化，抖音、TikTok、今日头条的产品、研发和算法团队整合，由新成立的产品战略部门统筹。12月9日，韩国政府在紧急经济部长会议上宣布，将为 AI…",
+    "source_root_domain": "jtxyh.com"
   },
   {
     "title": "写在几次意外摘表睡觉之后",
@@ -110,6 +215,13 @@
     "date": "2026-12-08T13:22:58Z",
     "description": "我印象中，我有过一段时间（大概是 30 到 35 岁左右），特别喜欢给别人提意见、分享经验，告诉别人路应该怎么走，怎么去解决生活各方面的问题。 那个时候自己有了一些职场经验和人生阅历，吃过一些苦头，也找到过一些方向，就觉得自己有资历、有能力去帮助身边的人。 在我印象里，我至少给两三个亲戚朋友建议过让他们家的孩子去做程序员、从事相关的工作，具体细节已经想不起来了。 35 岁之后，我发现了两个有趣的现象： 第一种人，端着一副很谦逊的样子寻求我的建议或者反馈，但实际上那只不过是他们社交的一些套路。他们不会真的听进去任何建议，哪怕是一个字。对于这样的人，我深深感到完全是在浪费我的时间，甚至是在浪费我的口水。 第二种人，他们的确很真诚，也认认真真听了、理解了，但其实完全不会有任何改变。所以从情感上来说，我并没有因为这种人受到挫折，但从实际效果上来看，本质上也同样是浪费了时间。 经历了这样一个阶段，到了 40 岁之后，我基本上不再给任何人提任何意见，不做任何反馈，更不用说主动去分享了。 当然，我自己也发生了改变：绝大部分时候，我也不再听任何人的意见或者反馈。但这并不意味着没有成长。 在现实生活里，",
     "source_root_domain": "diff.im"
+  },
+  {
+    "title": "AI 不只是工具",
+    "url": "https://kaix.in/2026/1209/",
+    "date": "2026-12-08T12:19:13Z",
+    "description": "John Carmack curious about the anti-AI motivations： 用新工具做出更差的东西、粗制滥造（slop）的例子，你永远找得到。但也总会有一些成果的质量才是唯一标准的领域，更好的工具会把这条标准抬得更高。因为某些工具「不纯粹」，就不让它们真正上场竞争，这是自我设限。真正想找到最好工具的团队，正在 AI 里找到价值。 显然我并不是极度排斥 AI 的那类人，但问题是，真的可以把 AI 仅当作工具看待吗？ 当妳想写文章，所谓工具，可能是更有质感的纸张、出墨更流畅的笔、甚至查找起来更便捷的资料柜。如果妳知道要写什么，这些工具能帮妳把心中所思所想准确呈现出来；如果妳不知道，工具就只会待在那里。而 AI 不是工具，不管妳知不知道自己要写什么，它都在扭曲和模糊妳的所思所想方面发挥作用。 AI slop，不是说妳拿着比罗丹的好的多的锤子，却凿刻出了形体走样、神态扭捏的思想者；而更像是说，妳也不知怎么回事，总之就是抬起手来，三下两下对着思想者临摹出了长着胳膊比着 yeah，时尚俏皮的维纳斯，然后哇哦出声、一脸满足。 fin. 激赏 ！ 来信 。",
+    "source_root_domain": "kaix.in"
   },
   {
     "title": "LTX 模型非常“逼真”",
@@ -144,13 +256,6 @@
     "url": "https://macsourceports.com/game/mightandmagic7",
     "date": "2026-12-08T09:08:07Z",
     "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Dune II updated",
-    "url": "https://macsourceports.com/game/dune2",
-    "date": "2026-12-08T09:06:54Z",
-    "description": "The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261208 of the project",
     "source_root_domain": "macsourceports.com"
   },
   {
@@ -308,10 +413,10 @@
     "source_root_domain": "forecho.com"
   },
   {
-    "title": "AI 早报 2026-12-08：字节跳动大调整：CEO梁汝波亲自兼任大模型部门负责人",
+    "title": "AI 早报 2026-12-08：字节跳动调整产品与技术职能，梁汝波将直接负责 Seed Model",
     "url": "https://www.jtxyh.com/daily/2026-12-08/",
     "date": "2026-12-07T16:00:00Z",
-    "description": "2026-12-08 AI 早报，共 21 条动态。字节跳动12月8日宣布新一轮组织架构调整，核心是产品与技术职能化。英伟达周一美股收跌 5.72% 至 130.87 美元，盘中一度跌 6.5%，上周五已跌 7.81%。彭博行业研究 12 月 7 日大幅下调新云服务商（neocloud）的资本开支预期：CoreWea…",
+    "description": "2026-12-08 AI 早报，共 21 条动态。财联社 12 月 8 日报道，字节跳动调整产品和技术部门的职责，CEO 梁汝波将直接负责大模型部门 Seed Model。《纽约时报》12 月 7 日在美国联邦法院对 SpaceX Super Intelligence（原 xAI）提起版权诉讼，路透社 12 月…",
     "source_root_domain": "jtxyh.com"
   },
   {
@@ -494,20 +599,6 @@
     "url": "https://macsourceports.com/game/ambermoon",
     "date": "2026-12-07T12:00:41Z",
     "description": "The build of Ambermoon.net for Ambermoon has been updated to version v1.17.0 of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Dungeon Keeper updated",
-    "url": "https://macsourceports.com/game/dungeonkeeper",
-    "date": "2026-12-07T09:09:15Z",
-    "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Xash3D FWGS updated",
-    "url": "https://macsourceports.com/sourceport/xash3d-fwgs",
-    "date": "2026-12-07T09:04:25Z",
-    "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
     "source_root_domain": "macsourceports.com"
   },
   {

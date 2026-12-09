@@ -27,6 +27,18 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-09 | [历史整洁之道：Clean (Git) History](https://www.geedea.pro/article/clean-history/) | 本文有些大胆地借用了 鲍勃大叔 1 的 Clean 系列书籍的标题，我想写的是如何在单人开发以及团队开发的过程中保持 Git 历史的可读性，本文也从较底层的视角讲解了分支及相关概念——也就是那些实用但学校里根本不教的东西，学校「跟上时代」的方式就是让学生乱写提示词、像老虎机一样用文生图模型快速 剽窃… |
+| 2026-12-09 | [重要数据怎么在云端做加密冷备：聊聊 restic 与 Arklet](https://atbug.com/encrypted-cold-backup-with-restic-and-arklet/) | TL;DR 重要数据做多副本与云端冷备，绕不开性价比和加密安全，可以用开源 restic 打底，再配合 Arklet 省掉日常维护。 重要数据上云，绕不开性价比与安全 电脑里真正丢不起的东西，往往只占硬盘很小一块空间：几年的笔记、证件扫描件、家庭照片、未推送的代码和配置文件。装系统可以重来，软件可以… |
+| 2026-12-09 | [请用力蹬](https://hux.ink/posts/lao-deng/) | 前两天在一位博友的评论区吐槽，天天在 WorkBuddy 白嫖领积分，实际上就是在做空 AI 产业链。我等韭菜 7 月份以来亏得不要不要的，在座的各位都有一定责任。 这两天又琢磨了一下，好像不对，我应该感谢在座的各位白嫖党才是。 虽说咱们在白嫖，但平台可是实打实地在花钱。积分可以凭空发放，算力可不是… |
+| 2026-12-09 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
+| 2026-12-09 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261209 of the project |
+| 2026-12-09 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-12-09 | [homelab：win 部署 app的静态web到pve ubuntu server](https://dsx2016.com/homelab-deploying-a-static-web-app-on-pve-ubuntu-server-with-windows/) | web网站 在迁移docker服务到pve迷你小主机后 剩下的还有web网站，平时自己用react nativ... homelab：win 部署 app的静态web到pve ubuntu server 最先出现在 大师兄2016 。 |
+| 2026-12-09 | [使用微信输入法 AI 录音笔配合 AI 处理会议记录](https://www.shiguopeng.cn/posts/2026120913/) | 这套用法已经深度用了大几十场会议：开会时直接开电脑端微信输入法自带的 AI 录音笔 录全程，散会后直接把生成的总结页截图丢给 Agent 接着干活。相比以前对着飞书纪要再自己重新讲给 AI 听，省事得多，信息损耗也小得多。 以前的问题 以前开完会，要么靠回忆，要么对着一大坨飞书会议纪要，再把背景和重… |
+| 2026-12-09 | [保持乐观并且耐心](https://www.hecaitou.com/2026/12/on-staying-optimistic-and-patient.html) | 我本来是个毫无耐心的人，不能怪我，完全是生理原因。任何人和事只要稍有延迟，我就会觉得沿着脊柱两侧有两条火舌窜起，一直向上延烧，「轰」地一声撞击后脑，然后脑袋就会发麻，太阳穴「突突」地跳个不停。 但我现在有了耐心，全都仰赖读者训练和栽培。 一般来说，我向朋友推荐什么餐厅，我内心都希望他们今晚就去。我向… |
+| 2026-12-09 | [homelab：迁移win docker 开源应用 Homepage、Navidrome、Jellyfin](https://dsx2016.com/migrating-open-source-applications-to-a-home-lab-win-docker-based-hosting-of-homepage-navidrome/) | 第二次迁移 第一批迁移保证日常的业务正常运行 第二批迁移预备日常的娱乐方式，比如听音乐和看电影 所以迁移 Na... homelab：迁移win docker 开源应用 Homepage、Navidrome、Jellyfin 最先出现在 大师兄2016 。 |
+| 2026-12-09 | [homelab：迁移win docker部分应用到迷你主机pve的ubuntu server](https://dsx2016.com/migrating-windows-docker-components-from-my-homelab-to-an-ubuntu-server-mini-pc-running-pve/) | 几个问题 迷你小主机安装pve后，一直闲置在，现在冬天来了，温度在0度左右，所以完全不用考虑散热问题 把pve... homelab：迁移win docker部分应用到迷你主机pve的ubuntu server 最先出现在 大师兄2016 。 |
+| 2026-12-09 | [博客装修记：也谈站点备份](https://blog.mfwt.top/index.php/archives/1796/) | 自从年初站点因为Cloudcone进勒索而掉线且数据全丢之后，备份的重要性和必要性，应该也没有什么值得再去想的了：如果没有备份，两年以来书写的内容早就灰飞烟灭了。在那之后，笔者断断续续地给备份系... |
 | 2026-12-09 | [Plants vs. Zombies updated](https://macsourceports.com/game/pvz) | The build of PvZ Portable for Plants vs. Zombies has been updated to version 0.3.1 of the project |
 | 2026-12-09 | [k8s 上微服务滚动更新Nacos优雅下线服务](https://199604.com/3772) | k8s 上微服务滚动更新Nacos优雅下线服务 记录时间：2026-12-09 环境：Kubernetes + […] |
 | 2026-12-09 | [以爱之名捆绑恶](https://mobius.blog/26442.html) | 先说一个新闻：之前，杭州举办了免费给流浪狗发放过冬暖窝的活动，还有明星为其站台，呼吁以公益之名，为杭州市内的流 […] |
@@ -37,18 +49,21 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-09 | [Atlantis III: The New World updated](https://macsourceports.com/game/atlantis3) | The build of Atlantis Native for Atlantis III: The New World has been updated to version 1.0.3 of the project |
 | 2026-12-09 | [Atlantis: The Lost Tales updated](https://macsourceports.com/game/atlantis) | The build of Atlantis Native for Atlantis: The Lost Tales has been updated to version 1.0.3 of the project |
 | 2026-12-09 | [Memos #2026-12-08](https://blog.itaober.com/memos/memo_20261208012651_a0pvxs) | 09:31 我挺敏感的，但表达自己的真实情感比较困难，会有羞耻感。 所以现在会假装钝感一些，让自己看着无所谓来体现自己的成熟。 21:47 周菲戈版的《Simon》太顶级了！ https://b23.tv/Ywipawg |
+| 2026-12-09 | [用 AI Agent 造一台 4 位红石计算机](https://www.bmpi.dev/dev/redstone-computer-museum/) | 记录在原版 Minecraft 中通过多 Agent 分阶段设计、验证并封装一台 28.6 万格步入式 4 位红石计算机博物馆的过程，以及留在 Domain Harness 里的工程检查。 |
 | 2026-12-08 | [科技资讯中文早报｜2026-12-09](https://versun.me/tech-news-daily-2026-12-09) | 值得关注 Google 发布 Nano Banana 3：可分层、可抠对象的精确图像编辑模型 |
+| 2026-12-08 | [Memos: 猜测 Notion 不再支持 Firefox 浏览器](https://blog.yasking.org/a/1796812592) | 前几天开始打开 Notion 就不太正常，一直转圈加载不出来，我还在想公司的网络又慢到新境界，直到这两天甚至打不开 Notion 页面 … |
 | 2026-12-08 | [Tab Theme for Bear Blog](https://anotherdayu.com/tab-bear-blog-theme/) | Tab is a Bear Blog theme with outlined navigation, a narrow reading column, and light and dark modes. Get the CSS and install it in three steps. |
+| 2026-12-08 | [AI 早报 2026-12-09：字节启动今年最大组织调整：拆掉五年 BU 制，2026 年 AI 资本开支上修至 2000 亿元以上](https://www.jtxyh.com/daily/2026-12-09/) | 2026-12-09 AI 早报，共 20 条动态。12月8日，字节跳动发出全员邮件，启动大规模组织调整：拆掉运行五年的事业部制，全公司转向产品技术职能化，抖音、TikTok、今日头条的产品、研发和算法团队整合，由新成立的产品战略部门统筹。12月9日，韩国政府在紧急经济部长会议上宣布，将为 AI… |
 | 2026-12-08 | [写在几次意外摘表睡觉之后](https://blog.solazy.me/20261208/) | 最近有机会没有睡觉戴表，感觉异常的好 |
 | 2026-12-08 | [这次比特币回撤，才开始理解 “定投”](https://smallyu.net/2026/12/08/%E8%BF%99%E6%AC%A1%E6%AF%94%E7%89%B9%E5%B8%81%E5%9B%9E%E6%92%A4%EF%BC%8C%E6%89%8D%E5%BC%80%E5%A7%8B%E7%90%86%E8%A7%A3%E2%80%9C%E5%AE%9A%E6%8A%95%E2%80%9D/) | 前情提要： 《<a |
 | 2026-12-08 | [现在这个年代私信越来越有价值了](https://koukyo.site/notes/2026-12-08-2242/) | 私信真的很重要，连接人获得的信息和仅仅做市场调研的信息密度和质量远远不同。现在有ai agent了，甚至通过一些方法可以使用agent team，获取互联网信息… |
 | 2026-12-08 | [不再向任何人提建议](https://diff.im/blog/2026/12/%E4%B8%8D%E5%86%8D%E5%90%91%E4%BB%BB%E4%BD%95%E4%BA%BA%E6%8F%90%E5%BB%BA%E8%AE%AE/) | 我印象中，我有过一段时间（大概是 30 到 35 岁左右），特别喜欢给别人提意见、分享经验，告诉别人路应该怎么走，怎么去解决生活各方面的问题。 那个时候自己有了一些职场经验和人生阅历，吃过一些苦头，也找到过一些方向，就觉得自己有资历、有能力去帮助身边的人。 在我印象里，我至少给两三个亲戚朋友建议过让… |
+| 2026-12-08 | [AI 不只是工具](https://kaix.in/2026/1209/) | John Carmack curious about the anti-AI motivations： 用新工具做出更差的东西、粗制滥造（slop）的例子，你永远找得到。但也总会有一些成果的质量才是唯一标准的领域，更好的工具会把这条标准抬得更高。因为某些工具「不纯粹」，就不让它们真正上场竞争，这是自… |
 | 2026-12-08 | [LTX 模型非常“逼真”](https://yipai.me/post/2560.html) | 之前我坚决拒绝观看 AI 去码的片子。那时候的 AI 去码片，女优的逼不仅模糊，而且他妈的会自己动来动去！为此我还专门在 M-Team 的论坛发帖申请不要在无码分区包含 AI 去码的片，或者提供一种能快速过滤 AI 去码的片的筛选方式。但昨天看了一部 LTX 模型去码的片，细节很好很清晰，也没有逼动… |
 | 2026-12-08 | [Build an auto-updating photo gallery from your Bear Blog posts](https://anotherdayu.com/bear-blog-moments/) | Set up an auto-updating photo gallery on Bear Blog. Copy the full Moments template, add it to a Page, and use it with Bear image hosting or S.EE. |
 | 2026-12-08 | [Total Annihilation updated](https://macsourceports.com/game/totalannihilation) | The build of Open Annihilation for Total Annihilation has been updated to version v0.9.6 of the project |
 | 2026-12-08 | [在 CodeBuddy 中安装 Codex 扩展](https://wcowin.work/develop/AI/codebuddy-codex-extension/) | 在 CodeBuddy 中安装 Codex 扩展：命令行方案 VS Code 里能直接搜到 OpenAI 的 Codex 扩展（ openai.chatgpt ），CodeBuddy 里却搜不到。原因是两边连接的扩展市场不同：Codex 只上架在微软官方市场，而 CodeBuddy CN 默认使用… |
 | 2026-12-08 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
-| 2026-12-08 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261208 of the project |
 | 2026-12-08 | [BLOG. RSS. AI.](https://kaix.in/2026/1208/) | 一个中文「博客聚合」网站 被讨论 ，天涯共此时，国外也有类似的网站 被讨论 。当然，仔细追究起来，两者差异或许也不小，前者使用了 AI 生成摘要以及在链接格式上有争议，具体我没来得及深究网站就已经不再公开了。 不过总之，好像还是没离开大家对何为「 公开 」的分歧。在 32-bit Cafè 社区那篇… |
 | 2026-12-08 | [纽约太近](https://www.hecaitou.com/2026/12/new-york-is-too-close.html) | 42 岁的厨师梁杰才，广东恩平人，2022 年前往美国打工，最早是和表弟一起开餐车卖肠粉。最近两年终于熬出头，在纽约市布鲁克林区一家粤菜餐厅担任大厨，据说准备接家人前来团聚。然而在 11 月 25 日，他在下班路上遭到两名黑人小孩的殴打，最后他重伤送医救治无效，被活活打死。 为了生活，梁师傅每天要工… |
 | 2026-12-08 | [Enemy Nations updated](https://macsourceports.com/game/enemynations) | The build of EnemyNationsRevival for Enemy Nations has been updated to version 3.00.017 of the project |
@@ -71,7 +86,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-07 | [如何识别坏人？](https://blog.brmys.cn/f-114) | 关联主题:: 同级:: 2026-12-07_星期一 下一级:: 这里的坏人，大致是这样的：先往最坏处猜你的动机，再给你扣一个标签，然后用这个标签把你固定在某个位置上。 坏人是什么样的呢？ 1、往往是“对人不对事”。（如喷子） 正常情况下的聊天是“对事不对人， 但坏人不是，坏人往往是： 1）先预设一… |
 | 2026-12-07 | [New Release: MDK](https://macsourceports.com/game/mdk) | MDK came out of Shiny Entertainment, the studio behind Earthworm Jim , and it has the same oddball sense of humor. You play as a janitor on a space st… |
 | 2026-12-07 | [价格行为学 - Rose 的微观读盘法则：Bad Signal Bar、实体重叠与配对原则](https://blog.forecho.com/price-action-rose-micro-reading-rules.html) | 引言 在复盘 Rose 2026 年 11 月 30 日那期 57 分钟的 ES 5 分钟图实盘视频 时，前两篇我们已经分别拆解了她的 ATR Bar 策略 和 震荡日里的 Limit Order Market 与被套解套逻辑 。 但如果只看大框架，实盘中你依然会在具体某根 K 线面前犯嘀咕： 这波… |
-| 2026-12-07 | [AI 早报 2026-12-08：字节跳动大调整：CEO梁汝波亲自兼任大模型部门负责人](https://www.jtxyh.com/daily/2026-12-08/) | 2026-12-08 AI 早报，共 21 条动态。字节跳动12月8日宣布新一轮组织架构调整，核心是产品与技术职能化。英伟达周一美股收跌 5.72% 至 130.87 美元，盘中一度跌 6.5%，上周五已跌 7.81%。彭博行业研究 12 月 7 日大幅下调新云服务商（neocloud）的资本开支预… |
+| 2026-12-07 | [AI 早报 2026-12-08：字节跳动调整产品与技术职能，梁汝波将直接负责 Seed Model](https://www.jtxyh.com/daily/2026-12-08/) | 2026-12-08 AI 早报，共 21 条动态。财联社 12 月 8 日报道，字节跳动调整产品和技术部门的职责，CEO 梁汝波将直接负责大模型部门 Seed Model。《纽约时报》12 月 7 日在美国联邦法院对 SpaceX Super Intelligence（原 xAI）提起版权诉讼，路… |
 | 2026-12-07 | [R#131 情绪](https://blog.sakanano.moe/journals/random_131) | 2026.12.01 ~ 2026.12.07 |
 | 2026-12-07 | [价格行为学 - 震荡日里的 Limit Order Market 与被套解套逻辑](https://blog.forecho.com/price-action-rose-limit-order-market.html) | 引言 做价格行为交易，最让人怀疑人生的日子，往往不是大暴跌，而是 看起来到处都是强突破、但你每追一笔都被精准扫损的震荡日（Trading Range Day） 。 上一篇我们重梳了 Rose 的 ATR Bar 策略 ，聊了她在 2026 年 11 月 30 日 ES 5 分钟图复盘里围绕 Bar… |
 | 2026-12-07 | [祸不单行](https://blog.solazy.me/20261207/) | 看标题你一定认为我要输出负面情绪了…… |
@@ -99,8 +114,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-07 | [2026在日本，我的年度好物分享](https://song.al/2026haowu) | 写在前面 2026年是我在日本的第六年了。从2021年来到日本开始，每到年末，我都会盘点我今年的消费情况，并且将其中高频使用且体验感好的产品写出来分享给大家，今年也不例外。 与其说总结年度好物，其实更像是对这一年的回顾。由于随着年龄的增长，我对数码类的产品需求越来越低，因此今年还是把“生活篇”放在前… |
 | 2026-12-07 | [今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 7 日](https://gugegt.com/20261207-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
 | 2026-12-07 | [Ambermoon updated](https://macsourceports.com/game/ambermoon) | The build of Ambermoon.net for Ambermoon has been updated to version v1.17.0 of the project |
-| 2026-12-07 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
-| 2026-12-07 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-07 | [Apple Music 2026 年度最热歌曲：全球](https://banzhuanriji.com/music/apple-music-global-top-100.html) | 全球榜单依然是没听过的人不知道的歌，哈哈😄。排名歌曲歌手合作艺人专辑时长1Choosin' TexasElla Langley Choosin' Texas - Single3:522Man I... |
 | 2026-12-07 | [Apple Music 2026 年度最热歌曲：中国大陆](https://banzhuanriji.com/music/apple-music-greater-cn-top-100.html) | 大陆榜单还是那群人的那些歌，有点没招了。排名歌曲歌手专辑时长1晴天周杰伦叶惠美4:292搁浅周杰伦七里香3:583七里香周杰伦七里香4:574我怀念的孙燕姿逆光4:495爱错王力宏心中的日月3:... |
 | 2026-12-07 | [父权解构之后，生物爹该何去何从](https://blog.est.im/2026/stderr-35) | 2026年，感恩节前一天的夜里，纽约 Brooklyn，一位广东籍的厨师， 梁杰财 ，被黑人小孩哥抢了帽子之后动手争执，两男（12岁 17岁）一女（15岁）尾随至地铁站，然后梁被放倒，踢死。 群里讨论这个，多半是 asian hate，其次是如何防身。有提倡折叠登，有说辣椒水的，也有鼓吹人手一把AK… |
