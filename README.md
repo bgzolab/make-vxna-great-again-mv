@@ -27,7 +27,19 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-09 | [Plants vs. Zombies updated](https://macsourceports.com/game/pvz) | The build of PvZ Portable for Plants vs. Zombies has been updated to version 0.3.1 of the project |
+| 2026-12-09 | [k8s 上微服务滚动更新Nacos优雅下线服务](https://199604.com/3772) | k8s 上微服务滚动更新Nacos优雅下线服务 记录时间：2026-12-09 环境：Kubernetes + […] |
+| 2026-12-09 | [以爱之名捆绑恶](https://mobius.blog/26442.html) | 先说一个新闻：之前，杭州举办了免费给流浪狗发放过冬暖窝的活动，还有明星为其站台，呼吁以公益之名，为杭州市内的流 […] |
+| 2026-12-09 | [Gothic II updated](https://macsourceports.com/game/gothic2) | The build of OpenGothic for Gothic II has been updated to version v0.96 of the project |
+| 2026-12-09 | [一部关不上门的电梯](https://www.dufengyan.com/elevator-overload/) | 电梯超载，下去一个人就行。可最后下去的，偏偏是那个讲道理的人。 |
+| 2026-12-09 | [Atlantis Evolution updated](https://macsourceports.com/game/atlantis4) | The build of Atlantis Native for Atlantis Evolution has been updated to version 1.0.3 of the project |
+| 2026-12-09 | [Atlantis II updated](https://macsourceports.com/game/atlantis2) | The build of Atlantis Native for Atlantis II has been updated to version 1.0.3 of the project |
+| 2026-12-09 | [Atlantis III: The New World updated](https://macsourceports.com/game/atlantis3) | The build of Atlantis Native for Atlantis III: The New World has been updated to version 1.0.3 of the project |
+| 2026-12-09 | [Atlantis: The Lost Tales updated](https://macsourceports.com/game/atlantis) | The build of Atlantis Native for Atlantis: The Lost Tales has been updated to version 1.0.3 of the project |
+| 2026-12-09 | [Memos #2026-12-08](https://blog.itaober.com/memos/memo_20261208012651_a0pvxs) | 09:31 我挺敏感的，但表达自己的真实情感比较困难，会有羞耻感。 所以现在会假装钝感一些，让自己看着无所谓来体现自己的成熟。 21:47 周菲戈版的《Simon》太顶级了！ https://b23.tv/Ywipawg |
+| 2026-12-08 | [科技资讯中文早报｜2026-12-09](https://versun.me/tech-news-daily-2026-12-09) | 值得关注 Google 发布 Nano Banana 3：可分层、可抠对象的精确图像编辑模型 |
 | 2026-12-08 | [Tab Theme for Bear Blog](https://anotherdayu.com/tab-bear-blog-theme/) | Tab is a Bear Blog theme with outlined navigation, a narrow reading column, and light and dark modes. Get the CSS and install it in three steps. |
+| 2026-12-08 | [写在几次意外摘表睡觉之后](https://blog.solazy.me/20261208/) | 最近有机会没有睡觉戴表，感觉异常的好 |
 | 2026-12-08 | [这次比特币回撤，才开始理解 “定投”](https://smallyu.net/2026/12/08/%E8%BF%99%E6%AC%A1%E6%AF%94%E7%89%B9%E5%B8%81%E5%9B%9E%E6%92%A4%EF%BC%8C%E6%89%8D%E5%BC%80%E5%A7%8B%E7%90%86%E8%A7%A3%E2%80%9C%E5%AE%9A%E6%8A%95%E2%80%9D/) | 前情提要： 《<a |
 | 2026-12-08 | [现在这个年代私信越来越有价值了](https://koukyo.site/notes/2026-12-08-2242/) | 私信真的很重要，连接人获得的信息和仅仅做市场调研的信息密度和质量远远不同。现在有ai agent了，甚至通过一些方法可以使用agent team，获取互联网信息… |
 | 2026-12-08 | [不再向任何人提建议](https://diff.im/blog/2026/12/%E4%B8%8D%E5%86%8D%E5%90%91%E4%BB%BB%E4%BD%95%E4%BA%BA%E6%8F%90%E5%BB%BA%E8%AE%AE/) | 我印象中，我有过一段时间（大概是 30 到 35 岁左右），特别喜欢给别人提意见、分享经验，告诉别人路应该怎么走，怎么去解决生活各方面的问题。 那个时候自己有了一些职场经验和人生阅历，吃过一些苦头，也找到过一些方向，就觉得自己有资历、有能力去帮助身边的人。 在我印象里，我至少给两三个亲戚朋友建议过让… |
@@ -43,10 +55,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-08 | [Cannon Fodder updated](https://macsourceports.com/game/cannonfodder) | The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261207 of the project |
 | 2026-12-08 | [Cannon Fodder 2 updated](https://macsourceports.com/game/cannonfodder2) | The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261207 of the project |
 | 2026-12-08 | [New Release: The AMC Squad](https://macsourceports.com/game/amcsquad) | Here's a neat one I had never heard of before someone sent it to me. Imagine if they kept making Duke Nukem 3D games. Well, they did make several expa… |
-| 2026-12-08 | [Atlantis Evolution updated](https://macsourceports.com/game/atlantis4) | The build of Atlantis Native for Atlantis Evolution has been updated to version 1.0.2 of the project |
-| 2026-12-08 | [Atlantis II updated](https://macsourceports.com/game/atlantis2) | The build of Atlantis Native for Atlantis II has been updated to version 1.0.2 of the project |
-| 2026-12-08 | [Atlantis III: The New World updated](https://macsourceports.com/game/atlantis3) | The build of Atlantis Native for Atlantis III: The New World has been updated to version 1.0.2 of the project |
-| 2026-12-08 | [Atlantis: The Lost Tales updated](https://macsourceports.com/game/atlantis) | The build of Atlantis Native for Atlantis: The Lost Tales has been updated to version 1.0.2 of the project |
 | 2026-12-08 | [周末薅了 Alipay HK 的羊毛 三笔共 240 HKD](https://sigge.cn/?p=C0GPiPUX) | 周末早晨，有群友在艾特我，问我要不要和他拼团，看了下是 Alipay HK 的羊毛，一个账号可以加入 3 次队伍，一轮 80 HKD，三轮就是 240 HKD。正好我的 Alipay HK 已经很久没用了，又喊了另一个群友，三个人半个小时就搞定了，不知道后面会不会被 Alipay 秋后算账。 付款用 |
 | 2026-12-08 | [起风了](https://mobius.blog/26434.html) | 坐在窗边，突然刮起了一阵风，冰冷撞在玻璃上，把昨日的橙色阳光冲淡得泛白，冰冷比阳光更刺眼。特别是在不远处，还有 […] |
 | 2026-12-08 | [AI Agent 安全配置：Mac 上的 SSH 私钥加密与授权](https://depp.wang/2026/ai-agent-ssh-security/) | 我用 Mac mini 远程开发和定时同步 Obsidian，用 MacBook Air 做日常操作。这篇记录四种 SSH 私钥管理方案的区别，以及我怎么给两台 Mac 配密钥。示例里的密钥文件名、仓库路径和 Secretive 路径都要按实际情况替换。 |
@@ -58,7 +66,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-08 | [Poseidon2 原理详解](https://wcowin.work/blog/Cryptography/poseidon2/) | Poseidon2 原理详解：从有限域运算到哈希置换 当一段哈希计算需要写进算术电路，成本取决于证明系统怎样表达这些运算。按位算法可能需要拆位并约束各位的取值。Poseidon2 则直接用有限域上的加法、乘法和幂运算来设计置换。 摘要 本文先拆解 Poseidon2 置换的起始混合、全轮和部分轮，.… |
 | 2026-12-08 | [湿岸](https://fft.im/posts/20261208_%E6%B9%BF%E5%B2%B8/) | 落叶选择编译风 黑夜却编译不了梦 我的意思是 你独享了雨天的折扣 而枯树 顺手递给积雨云一个借口 如果天空必须兑现雨点 支起尼龙伞 就是必要的条件 两个殊途的念头 在颅骨里碰撞、闪烁 我该如何指令积雨云 去吸收多余的沉默 雨滴敲击着尼龙伞 沟渠吮吸着阴影 在地面生成河的脉络 看许多风顺着排水口 仓促… |
 | 2026-12-08 | [我分享过 2,034 个开源项目，这 10 个涨星最猛，值得收藏！](https://pythoncat.top/posts/2026-12-08-top10-open-source-projects/) | Python 潮流周刊分享过 2,034 个开源项目，我按「现在的 star ÷ 收录时的 star」排出增长最猛的 10 个：Open Notebook 涨了 357 倍，Pathway 159 倍，MinerU 112 倍，第十名 marimo 也有 51 倍。逐个看它们踩中了什么痛点，以及各自… |
-| 2026-12-07 | [Gothic II updated](https://macsourceports.com/game/gothic2) | The build of OpenGothic for Gothic II has been updated to version v0.94 of the project |
 | 2026-12-07 | [科技资讯中文早报｜2026-12-08](https://versun.me/tech-news-daily-2026-12-08) | 值得关注 椭圆曲线加密被攻破，业界紧急转向后量子密码 |
 | 2026-12-07 | [古有曹植七步成诗，现今我一英里成文](https://diff.im/blog/2026/12/%E5%8F%A4%E6%9C%89%E6%9B%B9%E6%A4%8D%E4%B8%83%E6%AD%A5%E6%88%90%E8%AF%97%E7%8E%B0%E4%BB%8A%E6%88%91%E4%B8%80%E8%8B%B1%E9%87%8C%E6%88%90%E6%96%87/) | 抱歉我用了 1 英里（也就是 1 Mile），因为在美国生活习惯了。也可以说 1.6 公里成文吧 :D 我很喜欢写东西。回想起来，这个习惯应该从 2001 年开始写 blog 时就养成了。写文章对我来说不算是什么难事，非但不难，反倒是成了我的生活习惯，成为我的生活方式。 它对我来说有点像运动和健身：… |
 | 2026-12-07 | [如何识别坏人？](https://blog.brmys.cn/f-114) | 关联主题:: 同级:: 2026-12-07_星期一 下一级:: 这里的坏人，大致是这样的：先往最坏处猜你的动机，再给你扣一个标签，然后用这个标签把你固定在某个位置上。 坏人是什么样的呢？ 1、往往是“对人不对事”。（如喷子） 正常情况下的聊天是“对事不对人， 但坏人不是，坏人往往是： 1）先预设一… |
@@ -67,6 +74,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-07 | [AI 早报 2026-12-08：字节跳动大调整：CEO梁汝波亲自兼任大模型部门负责人](https://www.jtxyh.com/daily/2026-12-08/) | 2026-12-08 AI 早报，共 21 条动态。字节跳动12月8日宣布新一轮组织架构调整，核心是产品与技术职能化。英伟达周一美股收跌 5.72% 至 130.87 美元，盘中一度跌 6.5%，上周五已跌 7.81%。彭博行业研究 12 月 7 日大幅下调新云服务商（neocloud）的资本开支预… |
 | 2026-12-07 | [R#131 情绪](https://blog.sakanano.moe/journals/random_131) | 2026.12.01 ~ 2026.12.07 |
 | 2026-12-07 | [价格行为学 - 震荡日里的 Limit Order Market 与被套解套逻辑](https://blog.forecho.com/price-action-rose-limit-order-market.html) | 引言 做价格行为交易，最让人怀疑人生的日子，往往不是大暴跌，而是 看起来到处都是强突破、但你每追一笔都被精准扫损的震荡日（Trading Range Day） 。 上一篇我们重梳了 Rose 的 ATR Bar 策略 ，聊了她在 2026 年 11 月 30 日 ES 5 分钟图复盘里围绕 Bar… |
+| 2026-12-07 | [祸不单行](https://blog.solazy.me/20261207/) | 看标题你一定认为我要输出负面情绪了…… |
 | 2026-12-07 | [2026促销期间黑五消费记录](https://www.quji.org/archives/8997?pk_campaign=feed&pk_kwd=2026%25e4%25bf%2583%25e9%2594%2580%25e6%259c%259f%25e9%2597%25b4%25e9%25bb%2591%25e4%25ba%2594%25e6%25b6%2588%25e8%25b4%25b9%25e8%25ae%25b0%25e5%25bd%2595) | 主要是双十一和黑五的一些消费，记录一下。记录下我的剁手记录，方便回顾。 |
 | 2026-12-07 | [《关键时刻行动手册》01 遇到困境怎么办？](https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/002-%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/002-%E5%90%B4%E5%86%9B%E6%9D%A5%E4%BF%A12/%E3%80%8A%E5%85%B3%E9%94%AE%E6%97%B6%E5%88%BB%E8%A1%8C%E5%8A%A8%E6%89%8B%E5%86%8C%E3%80%8B01-%E9%81%87%E5%88%B0%E5%9B%B0%E5%A2%83%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F) | 01 遇到困境怎么办？.mp3 01 遇到困境怎么办？.pdf 笔记： 遇到困境时的三个错误做法： 1、第⼀种是赌徒⼼理： 当⼀个⼈开始以赌徒⼼理追求⽬标时，也会吸引来那些利⽤他的⼼理压⼒、迎合他的需要，趁机赚便宜的⼈。 2、第⼆种错误的做法是在成败还没有完全确定时，⼀看苗头不对，马上改变策略。 今… |
 | 2026-12-07 | [《吴军来信2》学习目录](https://blog.brmys.cn/4-Archives/%E8%AF%AD%E9%9B%80%E7%9F%A5%E8%AF%86%E5%BA%93-2025.08.22/%E8%8B%8F%E8%8B%8F%E7%9A%84%E8%BE%93%E5%87%BA%E3%80%90Output%E3%80%91/002-%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/002-%E5%90%B4%E5%86%9B%E6%9D%A5%E4%BF%A12/%E3%80%8A%E5%90%B4%E5%86%9B%E6%9D%A5%E4%BF%A12%E3%80%8B%E5%AD%A6%E4%B9%A0%E7%9B%AE%E5%BD%95) | 发刊词-用一年时间，重建底层逻辑 《关键时刻行动手册》01 遇到困境怎么办？. |
@@ -241,7 +249,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-02 | [32 开的小书才是最适合阅读的书](https://huhuhang.com/post/thinking/why-i-prefer-pocket-sized-books) | AI 真的让我们的生活变好了吗？还是更焦虑了？ |
 | 2026-12-02 | [今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 2 日](https://gugegt.com/20261202-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
 | 2026-12-02 | [Moment 2026-12-02](https://sigge.cn/?p=z99vzbj11rpa) | 余晖🌇 |
-| 2026-12-02 | [Moment 2026-12-02](https://sigge.cn/2026/12/02/z99vzbj11rpa) | 夕阳🌇 |
 | 2026-12-02 | [Star Wars Jedi Knight: Jedi Academy updated](https://macsourceports.com/game/swjkja) | The build of OpenJK (Single Player) for Star Wars Jedi Knight: Jedi Academy has been updated to the latest code of the project |
 | 2026-12-02 | [Star Wars Jedi Knight II: Jedi Outcast updated](https://macsourceports.com/game/swjk2) | The build of OpenJO (OpenJK Project, Single Player) for Star Wars Jedi Knight II: Jedi Outcast has been updated to the latest code of the project |
 | 2026-12-02 | [LLMs are prokaryotes: AI slop as the Great Oxidation Event](https://blog.est.im/2026/stderr-34) | Adapted and translated from my Chinese version A few days ago, @blueemi99 on 𝕏 was testing Claude Fable stumbled across something strange. One more th… |
@@ -261,33 +268,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-02 | [Memos #2026-12-01](https://blog.itaober.com/memos/memo_20261201015659_uwrtrn) | 10:09 播客中老刘的这段话挺感触。人在同一件事能收获的满足感是不同的，有人能收获 90%，剩下的 10% 在生活中轻松得到。而有人只能获得 10%，就需要花更大的力气去通过别的东西来充实。他们根本上是没有办法在这件事上相处好的。 那我认为好朋友，就是无论多久没联系，再见时还保持着以前的相处方式，… |
 | 2026-12-02 | [AI 资讯源简报｜2026 年 12 月 2 日 08:00](https://gugegt.com/20261202-ai-sources-briefing-0800.html) | 7 个 AI 资讯源 12 月 2 日 08:00 更新汇总：smol.ai、The Batch、Hugging Face Papers、alphaXiv、arXiv、LMArena、Artificial Analysis。 |
 | 2026-12-02 | [小猫换牙](https://coderfee.com/blog/2026/kitten-teeth/) | 小猫换牙了。看着它嘴里那排小牙，我想起自己小时候换牙的往事。 |
-| 2026-12-01 | [Magic Carpet 2: The Netherworlds updated](https://macsourceports.com/game/magiccarpet2) | The build of remc2 for Magic Carpet 2: The Netherworlds has been updated to version 0.9.18.0-20261201 of the project |
-| 2026-12-01 | [Toots 446 2026 Nov.15 - Nov.21](https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261121/) | 「猪头肉配折耳根。」 |
-| 2026-12-01 | [AI 早报 2026-12-02：前谷歌首席科学家 Jeff Dean 创办的 Discovery Loop 完成 12 亿美元种子轮融资](https://www.jtxyh.com/daily/2026-12-02/) | 2026-12-02 AI 早报，共 54 条动态。美西时间 2026 年 12 月 2 日 07:00（美东时间 10:00，北京时间 23:00），人工智能初创公司 Discovery Loop 联合创始人兼首席执行官 Jeff Dean 在官网博客及 X 平台宣布，公司已完成 12… |
-| 2026-12-01 | [New Release: Master of Orion II: Battle at Antares](https://macsourceports.com/game/masteroforion2) | Master of Orion II improves upon the original game with better graphics, more alien races, more systems to maintain, and harder difficulty. Most retai… |
-| 2026-12-01 | [2026年12月JR站台推人事件](https://springwood.me/JR-accident-2026-12/) | （摘要）JR站台没有屏蔽门是因为它是类似于普铁和高铁的模式，但问题关键不在屏蔽门，而在长期心理扭曲的影响。 |
-| 2026-12-01 | [esp32 cyd 四轮小车](https://dsx2016.com/esp32-cyd-four-wheeled-robot-car/) | 四轮小车 本来以为是手掌大小的小车，结果是两个手掌大小的小车 有点超出心理预期，因为感觉光是轮子就有手掌大小，... esp32 cyd 四轮小车 最先出现在 大师兄2016 。 |
-| 2026-12-01 | [清者无法自清](https://blog.solazy.me/20261201/) | 清者无法自清，也没必要自证 |
-| 2026-12-01 | [今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 1 日](https://gugegt.com/20261201-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
-| 2026-12-01 | [Reims-Go：让 Windows 跑 macOS 虚拟机也能用上独显加速，开箱即用](https://xubiaolin.github.io/2026/12/01/shi-yong-gong-ju/reims-go-windows-pao-macos-xu-ni-ji-du-xian-jia-su-kai-xiang-ji-yong/) | 提到在 Windows 电脑上体验 macOS，相信不少人都踩过坑： 用 VMware + 解锁补丁？ 光是到处找不知来源的镜像、改 .vmx 配置就能折腾半天；好不容易装上了，因为 没有显卡硬件加速 ，拖动窗口像看 PPT，动画掉帧到怀疑人生，根本没法拿来干活。 折腾黑苹果（Hackintosh）… |
-| 2026-12-01 | [夕阳式 macOS 桌面端折腾记](https://www.geedea.pro/article/macos-desktop/) | 三年以前我写过一篇《 Manjaro 桌面折腾记 》，当时还是大一。回看的时候我发现自己，呃…… 竟然以赖在 Windows 系统上为傲吗？甚至还没有掌握如今我已经离不开的 Vim 键位。年轻的我还是有点太嫩了。 还有 Obsidian、Notion、Flomo、X-Mind…… 滴答清单？都是什么… |
-| 2026-12-01 | [轻量 Claude Code 多账号切换方案](https://blog.dejavu.moe/posts/claude-multi-account-switching-solution/) | 一个本地易用的 Claude 多账号切换方案，支持 Windows、macOS、Linux。 |
-| 2026-12-01 | [The Settlers II updated](https://macsourceports.com/game/settlers2) | The build of Return to the Roots for The Settlers II has been updated to the latest code of the project |
-| 2026-12-01 | [2026开发者还能在哪些平台赚被动收入？我调研了几十个平台，给你一个答案](https://koukyo.site/posts/developer-passive-income-platform-research/) | 我用相似向量查询的方式找到了一两百个开发者被动收入平台，一个个筛选过去，最后我觉得还能做的只剩三个 |
-| 2026-12-01 | [信用卡从夯到拉排名，招商银行我给到拉完了](https://sigge.cn/?p=vw6sqjLu) | 今天做一份我在用的内地信用卡，从夯到拉的个人排名，算今年的信用卡年度总结吧。我目前未销户的内地银行信用卡有中国银行、工商银行、建设银行、农业银行、交通银行、招商银行、华夏银行，此排名仅从我个人使用感受排名。因为样本数太少，我只分三个等级：夯、NPC、拉完了。 首先中行信用卡，我给到NPC吧，没啥权益 |
-| 2026-12-01 | [信用卡从夯到拉排名，招商银行我给到拉完了](https://sigge.cn/2026/12/01/vw6sqjLu) | 今天做一份我在用的内地信用卡，从夯到拉的个人排名，算今年的信用卡年度总结吧。我目前未销户的内地银行信用卡有中国银行、工商银行、建设银行、农业银行、交通银行、招商银行、华夏银行，此排名仅从我个人使用感受排名。因为样本数太少，我只分三个等级：夯、NPC、拉完了。 首先中行信用卡，我给到NPC吧，没啥权益 |
-| 2026-12-01 | [Hermes Agent 容器重建后，Chromium 为什么无法启动？](https://liudon.com/posts/hermes-agent-chromium-singleton-lock/) | Hermes Agent 升级重建容器后，持久卷上残留的 SingletonLock 导致 Chromium 拒绝启动。本文梳理从故障排查、判断链分析到停止路径清理的完整修复方案。 |
-| 2026-12-01 | [根据我的所有帖子，请告诉我一个在与你长时](https://versun.me/blog/tweet-2127628014846656999) | Yifan Xu 根据我的所有帖子，请告诉我一个在与你长时间交谈中，最像我的人物。只需说出他的名字即可@grok https://twitter.com/khazzz1c/status/2127387715394236916 根据我的所有帖子，请告诉我一个在与你长时间交谈中，最像我的人物。只需说出他… |
-| 2026-12-01 | [可以运行在浏览器里的 linux 系统](https://versun.me/blog/tweet-2127607763706802669) | Pooya Parsa [ unkernel 0.3 ] New kernel drivers, all in your browser tab: 🔌 USB 📟 Serial 📶 Bluetooth 📷 Camera and 🎙️ Mic 🌐 Built-in Tailscale 可以运行在浏览器… |
-| 2026-12-01 | [esp32 cyd 跳棋 游戏 离线单机](https://dsx2016.com/esp32-cyd-checkers-offline-single-player-game/) | 跳棋 小时候玩的跳棋是弹珠放在棋盘上，可以放5个盘位，多人对战，3人或者5人 这个cyd的盘位是竖屏，两人对战... esp32 cyd 跳棋 游戏 离线单机 最先出现在 大师兄2016 。 |
-| 2026-12-01 | [硅基 原核生命 的曙光](https://blog.est.im/2026/stderr-33) | 看到 一则 Claude 轶事 blueemi99 在测试 Claude Fable 时发现，模型在完整输出内容后，还在结尾十分诚恳地向用户打了个小报告： One more thing you should know: throughout this session, blocks labelled… |
-| 2026-12-01 | [“沈伯洋”为何会失败？](https://mobius.blog/26326.html) | 标题故意加了双引号，是为了先叠个甲，今天并不是在聊政治。 在民进党台北市长选举中，沈伯洋失败了，而在众多的“失 […] |
-| 2026-12-01 | [esp32 cyd 数独 游戏 离线 单机](https://dsx2016.com/esp32-cyd-sudoku-game-offline-single-player-version/) | 数独 依旧是ai查看开源项目，然后开发一个类似的游戏，比如数独 刷入后能用，但是样式和交互有许多需要微调的地方... esp32 cyd 数独 游戏 离线 单机 最先出现在 大师兄2016 。 |
-| 2026-12-01 | [esp32 cyd 五子棋 游戏 单机离线](https://dsx2016.com/esp32-cyd-offline-standalone-gomoku-game/) | 五子棋 打发时间备用，无论是树莓派，还是esp32，极客风最常见的就是街机游戏小盒子 现在流行ai，懒得吐槽，... esp32 cyd 五子棋 游戏 单机离线 最先出现在 大师兄2016 。 |
-| 2026-12-01 | [哎，AI 订阅每个月换来换去好烦啊！！！](https://versun.me/blog/tweet-2127564558713979160) | 哎，AI 订阅每个月换来换去好烦啊！！！ 每天都要担心我用的模型降智了没？额度够用吗？要再买个号还是直接升级？会被封号吗？我的工具支持吗？上一个订阅取消了吗？ 太烦了！ |
-| 2026-12-01 | [我把这些年折腾过的设备、软件和网络，整理成一本手册](https://depp.wang/2026/personal-system-handbook/) | 这些年，我折腾过不少设备、软件和网络，也写过一些使用经验。 比如，我用 Obsidian 记笔记、写文章，通过 GitHub 备份，再把需要发布的文章同步到博客和公众号。家里常开的 Mac mini 兼做 NAS 和个人服务器，出门后也可以通过网络访问家里的文件和服务。 这些东西平时我都在用，但以前… |
-| 2026-12-01 | [设备与软件：先搭一个稳定的生产力环境](https://depp.wang/2026/devices-and-software/) | 买电脑，是选 Mac 还是 Windows？ 以前我选电脑，更多是看配置。后来用的设备多了，我发现还得先想清楚：这台电脑要做什么，会不会经常带出门，有没有其他设备可以分担任务。弄清楚这些，选电脑时就不会只盯着某一项配置了。 这是《一个程序员的个人系统搭建手册》的第一篇。我想从每天都要接触的设备和软件… |
-| 2026-12-01 | [Memos #2026-11-30](https://blog.itaober.com/memos/memo_20261130032608_qu1kxn) | 11:26 |
 
 ## Vibe Coding
 
