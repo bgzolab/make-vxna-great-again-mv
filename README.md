@@ -27,12 +27,21 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-10 | [代发：我的「囤积狂」母亲](https://www.hecaitou.com/2026/12/guest-post-my-hoarder-mom.html) | 在《 望风而起，此念依依 》一文里出现的那位老友，今天找到我，想让我帮他发布一下悼念母亲的文章，因为除了我这里，他也没有别的什么渠道去发布。而他多年来在英文报纸做事，极少写中文，因此他先写用英文写了一篇，然后又自己翻译为中文。我看过之后，经得他的同意，做了一些文辞上的修改，以更符合中文的表达方式。… |
+| 2026-12-10 | [MQTT Pilot：我做了一个桌面 MQTT 调试工具](http://onlytl.com/archives/tuTOvuCX) | MQTT Pilot：我做了一个桌面 MQTT 调试工具 平时做 IoT 相关的开发，调 MQTT 用得最多的还是 MQTTX。单连一两个 Broker、发几条测试报文，确实挺顺手。不过项目一旦多起来，有些地方用着就开始别扭了： 同一个项目里有开发、测试、生产好几个 Broker，连接列表一长就只能… |
+| 2026-12-10 | [没有爽文，看着好压抑](https://mobius.blog/26450.html) | 这个标题，来自一则“弹幕”。 最近跟别人介绍日剧时，聊到了 2015 年的日剧《问题餐厅》，就想着干脆自己也回 […] |
+| 2026-12-10 | [植物](https://fft.im/posts/20261210_%E6%A4%8D%E7%89%A9/) | 植物的生命力 比我旺盛多少 我的两个眼珠 结出名为泪的果实 嚎啕大哭就是硕果累累 我的两排牙齿 就是脑袋的果核 老了之后才吐出来 我的两只耳朵 一组对生叶片 常青而不枯黄 我的一颗心脏 虫蛀过才跳动 生命造就生命 我的一身骨头 取下一截做柴火 便再也长不出新枝桠 |
+| 2026-12-09 | [微调自己](https://diff.im/blog/2026/12/%E5%BE%AE%E8%B0%83%E8%87%AA%E5%B7%B1/) | 以我有限的见识和经历来说，我觉得没有一个群体像基督徒父母这样，那么关注亲子教育。更要命的是，很多时候在一起谈论亲子教育，这群父母大部分时候不是去卷娃、鸡娃（当然私底下也是挺卷的），聚在一起时大多是在学习怎样改变父母自己本身，而不是试图去改变孩子。比如说，让自己更多去接纳、包容孩子，让自己延迟发怒，让… |
+| 2026-12-09 | [Gothic II updated](https://macsourceports.com/game/gothic2) | The build of OpenGothic for Gothic II has been updated to version v0.97 of the project |
+| 2026-12-09 | [科技资讯中文早报｜2026-12-10](https://versun.me/tech-news-daily-2026-12-10) | 值得关注 Claude 上线 async tools：agent 不再为等待工具结果而停摆 |
 | 2026-12-09 | [历史整洁之道：Clean (Git) History](https://www.geedea.pro/article/clean-history/) | 本文有些大胆地借用了 鲍勃大叔 1 的 Clean 系列书籍的标题，我想写的是如何在单人开发以及团队开发的过程中保持 Git 历史的可读性，本文也从较底层的视角讲解了分支及相关概念——也就是那些实用但学校里根本不教的东西，学校「跟上时代」的方式就是让学生乱写提示词、像老虎机一样用文生图模型快速 剽窃… |
+| 2026-12-09 | [](https://versun.me/tweet-2130623889340580211) | Little Snitch 7 这次升级好大，特别是 AI 分析功能，不用再抓瞎某个链接是干嘛用的了 |
 | 2026-12-09 | [重要数据怎么在云端做加密冷备：聊聊 restic 与 Arklet](https://atbug.com/encrypted-cold-backup-with-restic-and-arklet/) | TL;DR 重要数据做多副本与云端冷备，绕不开性价比和加密安全，可以用开源 restic 打底，再配合 Arklet 省掉日常维护。 重要数据上云，绕不开性价比与安全 电脑里真正丢不起的东西，往往只占硬盘很小一块空间：几年的笔记、证件扫描件、家庭照片、未推送的代码和配置文件。装系统可以重来，软件可以… |
 | 2026-12-09 | [请用力蹬](https://hux.ink/posts/lao-deng/) | 前两天在一位博友的评论区吐槽，天天在 WorkBuddy 白嫖领积分，实际上就是在做空 AI 产业链。我等韭菜 7 月份以来亏得不要不要的，在座的各位都有一定责任。 这两天又琢磨了一下，好像不对，我应该感谢在座的各位白嫖党才是。 虽说咱们在白嫖，但平台可是实打实地在花钱。积分可以凭空发放，算力可不是… |
 | 2026-12-09 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-09 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261209 of the project |
 | 2026-12-09 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-12-09 | [](https://versun.me/tweet-2130546292451607036) | 让 Neon 删减代码，预估的删减行数还挺准的 |
 | 2026-12-09 | [homelab：win 部署 app的静态web到pve ubuntu server](https://dsx2016.com/homelab-deploying-a-static-web-app-on-pve-ubuntu-server-with-windows/) | web网站 在迁移docker服务到pve迷你小主机后 剩下的还有web网站，平时自己用react nativ... homelab：win 部署 app的静态web到pve ubuntu server 最先出现在 大师兄2016 。 |
 | 2026-12-09 | [使用微信输入法 AI 录音笔配合 AI 处理会议记录](https://www.shiguopeng.cn/posts/2026120913/) | 这套用法已经深度用了大几十场会议：开会时直接开电脑端微信输入法自带的 AI 录音笔 录全程，散会后直接把生成的总结页截图丢给 Agent 接着干活。相比以前对着飞书纪要再自己重新讲给 AI 听，省事得多，信息损耗也小得多。 以前的问题 以前开完会，要么靠回忆，要么对着一大坨飞书会议纪要，再把背景和重… |
 | 2026-12-09 | [保持乐观并且耐心](https://www.hecaitou.com/2026/12/on-staying-optimistic-and-patient.html) | 我本来是个毫无耐心的人，不能怪我，完全是生理原因。任何人和事只要稍有延迟，我就会觉得沿着脊柱两侧有两条火舌窜起，一直向上延烧，「轰」地一声撞击后脑，然后脑袋就会发麻，太阳穴「突突」地跳个不停。 但我现在有了耐心，全都仰赖读者训练和栽培。 一般来说，我向朋友推荐什么餐厅，我内心都希望他们今晚就去。我向… |
@@ -42,7 +51,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-09 | [Plants vs. Zombies updated](https://macsourceports.com/game/pvz) | The build of PvZ Portable for Plants vs. Zombies has been updated to version 0.3.1 of the project |
 | 2026-12-09 | [k8s 上微服务滚动更新Nacos优雅下线服务](https://199604.com/3772) | k8s 上微服务滚动更新Nacos优雅下线服务 记录时间：2026-12-09 环境：Kubernetes + […] |
 | 2026-12-09 | [以爱之名捆绑恶](https://mobius.blog/26442.html) | 先说一个新闻：之前，杭州举办了免费给流浪狗发放过冬暖窝的活动，还有明星为其站台，呼吁以公益之名，为杭州市内的流 […] |
-| 2026-12-09 | [Gothic II updated](https://macsourceports.com/game/gothic2) | The build of OpenGothic for Gothic II has been updated to version v0.96 of the project |
 | 2026-12-09 | [一部关不上门的电梯](https://www.dufengyan.com/elevator-overload/) | 电梯超载，下去一个人就行。可最后下去的，偏偏是那个讲道理的人。 |
 | 2026-12-09 | [Atlantis Evolution updated](https://macsourceports.com/game/atlantis4) | The build of Atlantis Native for Atlantis Evolution has been updated to version 1.0.3 of the project |
 | 2026-12-09 | [Atlantis II updated](https://macsourceports.com/game/atlantis2) | The build of Atlantis Native for Atlantis II has been updated to version 1.0.3 of the project |
@@ -254,33 +262,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-03 | [从 Codex 到 Paseo：我的 AI 工具是怎么配合的](https://depp.wang/2026/agent-tools/) | 现在使用 AI Agent，我电脑里会用到好几个工具： Codex App 、 Codex CLI 、 cmux 、 Paseo ，还有做视频和语音的 ChatCut 、 ElevenLabs 等。它们有些功能是重叠的，但我用下来发现，没有一个工具能解决所有问题，配合起来反而更顺手。 |
 | 2026-12-03 | [后量子密码学：ML-KEM 与 ML-DSA 原理详解](https://wcowin.work/blog/Cryptography/post-quantum-ml-kem-ml-dsa/) | 后量子密码学：ML-KEM 与 ML-DSA 原理详解 打开一个 HTTPS 网站时，浏览器要完成两件事。第一件事是和服务器建立一份只有双方知道的秘密，后面的数据就用从这份秘密派生的密钥加密。第二件事是确认和自己交换密钥的确实是要访问的服务器。迁移到后量子密码时，这两件事要分别处理。ML-KEM 负… |
 | 2026-12-03 | [AI 资讯源简报｜2026 年 12 月 3 日 08:00](https://gugegt.com/20261203-ai-sources-briefing-0800.html) | 7 个 AI 资讯源 12 月 3 日 08:00 更新汇总：AI News、Hugging Face Papers、alphaXiv、arXiv、LMArena、Artificial Analysis。本期 The Batch 没有新一期。 |
-| 2026-12-02 | [New Release: Command & Conquer: Tiberian Sun](https://macsourceports.com/game/cncts) | Command & Conquer: Tiberian Sun is the second game in the mainline Command & Conquer series. It features new gameplay elements, enhanced graphics, and… |
-| 2026-12-02 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
-| 2026-12-02 | [AI 早报 2026-12-03：Anthropic 公布 Claude 给出的希尔伯特空间不变子空间问题反例](https://www.jtxyh.com/daily/2026-12-03/) | 2026-12-03 AI 早报，共 68 条动态。12 月 2 日，Anthropic 在公开的 formal-math 代码库中发布一篇署名 Claude 的论文及对应的 Lean 4 形式化证明。意法半导体（STMicroelectronics）于瑞士日内瓦时间 12 月 3… |
-| 2026-12-02 | [如何克服拖延症](https://blog.solazy.me/20261202/) | 今天想聊聊拖延症 |
-| 2026-12-02 | [读书小结二十](https://jubeny.com/2026/12/book-summaries-20/) | 永不告别 一本写韩国济州四三事件的小说，从”我”（庆荷）和仁善的友谊，引出仁善及其母亲对家族悲剧的探索，继而一窥整个历史事件。母亲对兄长下落的追寻，仁善对母亲努力的继承，而庆荷又将接力讲述，从一个家庭的悲剧，到千万人的悲剧不被遗忘。 |
-| 2026-12-02 | [32 开的小书才是最适合阅读的书](https://huhuhang.com/post/thinking/why-i-prefer-pocket-sized-books) | AI 真的让我们的生活变好了吗？还是更焦虑了？ |
-| 2026-12-02 | [今日世界、AI 与 IT 最热 30 条｜2026 年 12 月 2 日](https://gugegt.com/20261202-world-ai-it-daily-hot-30.html) | 每天 30 条，世界 10 条，IT 10 条，AI 10 条，按热度排。 |
-| 2026-12-02 | [Moment 2026-12-02](https://sigge.cn/?p=z99vzbj11rpa) | 余晖🌇 |
-| 2026-12-02 | [Star Wars Jedi Knight: Jedi Academy updated](https://macsourceports.com/game/swjkja) | The build of OpenJK (Single Player) for Star Wars Jedi Knight: Jedi Academy has been updated to the latest code of the project |
-| 2026-12-02 | [Star Wars Jedi Knight II: Jedi Outcast updated](https://macsourceports.com/game/swjk2) | The build of OpenJO (OpenJK Project, Single Player) for Star Wars Jedi Knight II: Jedi Outcast has been updated to the latest code of the project |
-| 2026-12-02 | [LLMs are prokaryotes: AI slop as the Great Oxidation Event](https://blog.est.im/2026/stderr-34) | Adapted and translated from my Chinese version A few days ago, @blueemi99 on 𝕏 was testing Claude Fable stumbled across something strange. One more th… |
-| 2026-12-02 | [假如没有两次世界大战](https://blog.est.im/2026/stdin-23) | 前几天去给娃开了家长会。老师说这个班的孩子行为表现都还过得去，都没有太过分的，但就是不爱学习。眼看着 双减 越减越水，课时越来越少，成绩的未来是悲观的。 很多娃考试就差临门一脚，比如一问第三人称都要加 s ，但是考试就是忘记填上。数学提醒一下易错点都记得，但是自己做就是每次考每次错 有些科目老师说，… |
-| 2026-12-02 | [给亲爱的菲特们](https://www.hecaitou.com/2026/12/a-note-to-my-dear-buffetts.html) | 今天我慰问了我所有认识的张菲特、王菲特、李菲特，因为他们所有人的本尊巴菲特老爷子逝世了，享年 96 岁。对于一个喝了一辈子可口可乐的人来说，这个岁数没有任何遗憾。 我在 2000 年知道「巴菲特」这个名字，距离我大学毕业刚刚过去三年。当时我在香格里拉机场上班，认识了塔台管制员张菲特。我们都从昆明前来… |
-| 2026-12-02 | [博客加速实践：全链路缓存与 CDN 智能刷新](https://liudon.com/posts/hugo-blog-caching-and-cdn-sync/) | 面向国内海外双线路博客的全链路缓存方案：资源分层缓存以及基于构建产物 Diff 的 CDN 自动刷新与定时预热。 |
-| 2026-12-02 | [我的一个小破开源项目竟然也通过了 Qod](https://versun.me/blog/tweet-2127966990329647331) | 我的一个小破开源项目竟然也通过了 Qoder Developer Pass，送了一个月的 Ultra ！ Thanks! @qoderaiide |
-| 2026-12-02 | [话疗](https://lynkxu.com/blog/2026-12-02-talk-to-heal.html) | 说到这个谐音梗，大家应该都想到的是赵本山小品《心病》里的那句： |
-| 2026-12-02 | [- SWE 2.1 max 的代码能力和](https://versun.me/blog/tweet-2127954984662909274) | - SWE 2.1 max 的代码能力和 Gemini 4 Hydrogen high 差不多 - Gemini 4 的所有模型都不要用最高档位的思考层级 |
-| 2026-12-02 | [生日快乐](https://mobius.blog/26358.html) | 标题不是在祝福谁生日快乐。 只是单纯因为在电梯里，看到一个小女孩戴着一个生日快乐的皇冠。她在电梯里挨个向人介绍 […] |
-| 2026-12-02 | [New Release: Skyroads](https://macsourceports.com/game/skyroads) | Skyroads is a remake of Kosmonaut where you move forward and jump over or move to avoid obstacles over a series of levels. I'd say there's some backst… |
-| 2026-12-02 | [esp3 cyd RDA5807M 收音机模块](https://dsx2016.com/esp32-based-rda5807m-am-fm-radio-module/) | 收音机模块 我让ai推荐收音机模块，它推荐TEA5767，等我调频设置好了，可以接收几个电台 大数据给我推荐了... esp3 cyd RDA5807M 收音机模块 最先出现在 大师兄2016 。 |
-| 2026-12-02 | [esp32 cyd 四驱小车 两自由度舵机云台FPV云台](https://dsx2016.com/esp32-cyd-quadrotor-car-with-dual-axis-gimbal-fpv-mount/) | 舵机云台 昨天把esp32 cyd四驱小车简单设置前进和后退，并且手机蓝牙app控制 这意味着在空旷的地方，小... esp32 cyd 四驱小车 两自由度舵机云台FPV云台 最先出现在 大师兄2016 。 |
-| 2026-12-02 | [用了 gemini 4 模型这么多天，感](https://versun.me/blog/tweet-2127925108731941319) | 用了 gemini 4 模型这么多天，感觉它的上下限都非常宽， 换句话说，这个模型非常吃 harness 再换句话说，老手使用它能发挥出 fable 的能力，新手使用它可能只有豆包的能力 |
-| 2026-12-02 | [100刀的 Gemini Ultra 和](https://versun.me/blog/tweet-2127920934212505624) | 100刀的 Gemini Ultra 和 Claude Pro 的额度差不多？ 真多假的 |
-| 2026-12-02 | [好酷！ https://usemagpi](https://versun.me/blog/tweet-2127919594799337743) | yetone Magpie 的贡献者卡片是有防伪标识的，望周知 好酷！ https://usemagpie.ai/c/versun |
-| 2026-12-02 | [Memos #2026-12-01](https://blog.itaober.com/memos/memo_20261201015659_uwrtrn) | 10:09 播客中老刘的这段话挺感触。人在同一件事能收获的满足感是不同的，有人能收获 90%，剩下的 10% 在生活中轻松得到。而有人只能获得 10%，就需要花更大的力气去通过别的东西来充实。他们根本上是没有办法在这件事上相处好的。 那我认为好朋友，就是无论多久没联系，再见时还保持着以前的相处方式，… |
-| 2026-12-02 | [AI 资讯源简报｜2026 年 12 月 2 日 08:00](https://gugegt.com/20261202-ai-sources-briefing-0800.html) | 7 个 AI 资讯源 12 月 2 日 08:00 更新汇总：smol.ai、The Batch、Hugging Face Papers、alphaXiv、arXiv、LMArena、Artificial Analysis。 |
-| 2026-12-02 | [小猫换牙](https://coderfee.com/blog/2026/kitten-teeth/) | 小猫换牙了。看着它嘴里那排小牙，我想起自己小时候换牙的往事。 |
 
 ## Vibe Coding
 
