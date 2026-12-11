@@ -27,6 +27,25 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-11 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.1.1 of the project\n\nhttps://macsourceports.com/source… |
+| 2026-12-11 | [Quetoo updated](https://macsourceports.com/game/quetoo) | The build of Quetoo has been updated to version v1.0.149 of the project |
+| 2026-12-11 | [价格行为学 - Rose 的 Buy Zone 与 Sell Zone：精确画法与实盘交易规则](https://blog.forecho.com/price-action-rose-buy-sell-zones.html) | 引言 在听 Rose 的盘后复盘（例如 2026-12-08 标普 500 复盘视频 ），或者看她在 Discord 里的实盘标注时， Buy Zone（买区 / Demand Zone） 和 Sell Zone（卖区 / Supply Zone） 是出现频率最高的两个词。 它们不是靠感觉随便画的支… |
+| 2026-12-11 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261211 of the project |
+| 2026-12-11 | [腾讯云2026年双12秒杀活动 2核2G5M58元年 2核4G5M88元年 4核8G12M298元年](https://www.cheshirex.com/11831.html) | 腾讯云今天公布了2026年的双12活动，看了下价格挺低的，有需求的可以考虑下。 活动地址：https://cu […] |
+| 2026-12-11 | [AI 太缺钱了：英伟达从卖铲子转向收租金](https://wenfeixiang.com/2026/12/the-ai-industry-is-short-of-money/) | 从 OpenAI 在2022年11月30日发布 ChatGPT开始，到现在 4年的时间，围绕 AGI 为目标的 […] |
+| 2026-12-11 | [廉价的「对不起」](https://blog.solazy.me/20261211/) | 把最近发生在身边的一件真事儿抽象出来聊聊，又是关于道歉的 |
+| 2026-12-11 | [2026年买过的东西](https://www.uncoverman.com/bought-in-2026.html) | <img src="https://i.see.you/2026/12/11/ui4B/bought-in-2026.jpg" alt="bought-in-2026" loading="eager" fetchpriority="high" decoding="async" srcset="htt… |
+| 2026-12-11 | [](https://versun.me/tweet-2131292546706133164) | 🚨 SlowMist TI Alert 🚨 HashiCorp has suffered a software supply chain attack involving two compromised GitHub bot accounts and malicious CI/CD workflow… |
+| 2026-12-11 | [如何学油画](https://1byte.io/articles/painting/) | 从在美国留学的时候到后来去旅游，每个地方的博物馆和美术馆我都会去看看。2002 年我留学的第一年就去了大都会博物馆，当时了解不多只是看看热闹。后来有了些背景知识，看得也多了，就逐步有了更多兴趣，萌生了尝试一下油画的想法。今年五月份我又去了一趟西班牙，回来以后就开始在空闲时间画油画。毕竟纯线上的问题… |
+| 2026-12-11 | [](https://versun.me/tweet-2131266602691879316) | “上天有时候不想给你你想要的，他只想给你最适合你的东西” “失败也很好，说明上天另有安排” “无论什么结果，请相信这是最好的安排” 我今天刷到的一个很治愈我的视频，应该是我的今年最佳时刻 https://www.bilibili.com/video/BV1uT1QzbEmM/ |
+| 2026-12-11 | [为什么 AI 看得懂照片，却认不准一张户型图？](https://www.tortorse.com/archives/how-ai-sees-a-floor-plan/) | 从户型蓝图到视觉 Token |
+| 2026-12-11 | [一拳解决战斗](https://www.hecaitou.com/2026/12/one-punch-is-all-it-takes.html) | 之前我发过自己很多年前的旧文《 求医记 》，就有网友评论说：真好呀，真好呀，当年的文章满满的活人感。不像现在，和菜头用了 AI 之后，就被取了平均值，平滑了，无聊了。 虚空鉴 AI 这种事情如今很常见，落在我头上也不意外。哪怕我曾经专门写过自己的写作和 AI 之间具体什么关系，我究竟如何使用 AI，… |
+| 2026-12-11 | [流水账新生产线](https://hux.ink/posts/new-pipeline/) | 最近一个半月记了 15 篇流水账，差不多三天一篇，颇有点年末冲指标的味道。 倒不是年底的生活突然变得丰富多彩了，日子还是那些日子，只不过现在想记录点什么，比以前省事多了。 我发现很多人跟我一样，倒不是不愿意更新博客，而是觉得从码字到发布的流程有点长，想着晚点再写，搁着搁着也就没了下文。 我的博客是… |
+| 2026-12-11 | [写了一个节日头像小程序](https://www.liesauer.net/blog/post/1056.html) | 使用简单超易上手，超多素材且不定期更新，在不同的节日中给自己的头像加点趣味吧。 ## 扫码体验 ![节日头像宣传图.png](https://storage.liesauer.net/2026... |
+| 2026-12-11 | [](https://versun.me/tweet-2131227178784477472) | magpie 有点太臃肿了🥲， 换回 cc switch了，才发现全面改版了，挺不错的 |
+| 2026-12-11 | [博客加速实践：把 Twikoo 评论区也搬回国内](https://liudon.com/posts/hugo-blog-twikoo-self-hosted/) | 记录将 Twikoo 评论系统从 Netlify 迁回国内 VPS 自部署的实践。 |
+| 2026-12-11 | [AI is 0 and 1, life is e.](https://mobius.blog/26460.html) | 标题这句话，是跟我的加拿大老丈人酒过三巡之后，聊着聊着就得出的结论。 AI is 0 and 1, life […] |
+| 2026-12-11 | [](https://versun.me/tweet-2131195665795723689) | Introducing mote, a tiny token-frugal agent that’s 2,300 lines of Python. Mote runs Gumroad, from customer support to product development and finance.… |
 | 2026-12-11 | [下一个三年，要学什么？](https://www.linggandianbo.com/newsletter-143/) | 一个做了三年的计时器、一门读了六年的数学，还有三篇关于我们该如何过日子的文章｜灵感电波 #143 |
 | 2026-12-11 | [从三门问题说起，有了新信息，要不要改主意？](https://depp.wang/2026/monty-hall-problem/) | 之前在微信视频号刷到一个电影片段，讲的是「三门问题」。当时看完就收藏了。今天又翻出来，想弄清楚一件事：为什么明明只剩 |
 | 2026-12-10 | [科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html) | 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔… |
@@ -34,16 +53,18 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-10 | [Gothic II updated](https://macsourceports.com/game/gothic2) | The build of OpenGothic for Gothic II has been updated to version v0.99 of the project |
 | 2026-12-10 | [记一次博客深度潜伏黑产劫持（Googlebot Cloaking）排查与清剿全记录](https://www.quji.org/archives/9015?pk_campaign=feed&pk_kwd=%25e8%25ae%25b0%25e4%25b8%2580%25e6%25ac%25a1%25e5%258d%259a%25e5%25ae%25a2%25e6%25b7%25b1%25e5%25ba%25a6%25e6%25bd%259c%25e4%25bc%258f%25e9%25bb%2591%25e4%25ba%25a7%25e5%258a%25ab%25e6%258c%2581%25ef%25bc%2588googlebot-cloaking%25ef%25bc%2589%25e6%258e%2592%25e6%259f%25a5%25e4%25b8%258e%25e6%25b8%2585%25e5%2589%25bf) | 这个黑产特别恶心，也是我粗心大意了，这位黑子没有对我的博客进行任何的可见的破坏，我就一直更新博客文章内容，并没 […] |
 | 2026-12-10 | [重要的问题](https://mazzzystar.com/important-questions) | 这是我在 2025 年 11 月写的旧文 ， 发布在公众号上不久我就删掉了<span |
+| 2026-12-10 | [AI 早报 2026-12-11：六国边境系统被曝“上帝模式”漏洞：奥特曼、盖茨等名人护照全裸奔](https://www.jtxyh.com/daily/2026-12-11/) | 2026-12-11 AI 早报，共 15 条动态。独立安全研究员伊顿·兹维尔 12 月 10 日在伦敦黑帽欧洲大会上披露，尼日利亚、埃塞俄比亚、加纳、赞比亚、斯里兰卡、斐济六国的护照、签证和边境系统存在严重漏洞，数百万旅客的护照扫描件、签证申请和行程记录唾手可得，攻击者甚至能直接批准或拒绝签证、改… |
 | 2026-12-10 | [Memos: 这年头，吃点利息不容易](https://blog.yasking.org/a/1796915277) | 借助 AI 可真方便。 微众银行理财页面上展示的年化收益率有 2.x%、3.x%，我把收益截图、转入转出记录和最终余额发给 ChatGPT 和 … |
+| 2026-12-10 | [别再推荐酸菜鱼了](https://blog.solazy.me/20261210/) | 今天想聊聊去一个饭店吃饭的必经环节 —— 点菜 |
 | 2026-12-10 | [朋友一起创业到底该怎么分配股权？](https://koukyo.site/posts/startup-equity-split/) | 家里亲戚问能不能拿自家商铺免租金跟朋友入个股，我赶紧劝他别干。一个出钱一个出力，股份到底怎么分才不至于赚了嫌少、亏了翻脸？ |
 | 2026-12-10 | [](https://versun.me/tweet-2131021505295450215) | 我突然发现， 我在上海已经快10年了， 我在现在的公司已经工作快7年了， 我也太无聊了吧！怎么会这么无聊！ |
+| 2026-12-10 | [use billion context to compress context](https://blog.mkacg.com/2026/12/10/use-billion-context-to-compress-context/) | 最近发现了一个不错的项目，叫 billion-context ，作用是压缩上下文，并且还能在必要时刻自动解压缩之前的内容，使用起来能始终把上下文使用压在 17% |
 | 2026-12-10 | [Lemmings updated](https://macsourceports.com/game/lemmings) | The build of Ultimate Lemmings for Lemmings has been updated to version v3.1 of the project |
 | 2026-12-10 | [告别 iCloud 2TB：用开源 restic 给 Mac 做加密冷备的完整实践](https://atbug.com/restic-encrypted-cold-backup-macos-guide/) | TL;DR 重要数据做多副本与云端冷备，绕不开性价比和加密安全，用开源 restic 可以在 macOS 上搭出完整的加密冷备方案。 重要数据上云，绕不开性价比与安全 电脑里真正丢不起的东西，往往只占硬盘很小一块空间：几年的笔记、证件扫描件、家庭照片、未推送的代码和本地配置文件。装系统可以重来，软件… |
 | 2026-12-10 | [Plants vs. Zombies updated](https://macsourceports.com/game/pvz) | The build of PvZ Portable for Plants vs. Zombies has been updated to version 0.3.2 of the project |
 | 2026-12-10 | [homelab:设置strata无审查版本SC117/Qwen4-35B-A3B-abliterated-Strata](https://dsx2016.com/homelab-setting-up-the-uncensored-strata-model-sc117-qwen4-35b-a3b-abliterated-strata/) | 无审查版本 本地大模型。本地ai说的最多的是可以免费使用，不需要昂贵的付费api 但用的最多的就两类，一类是公... homelab:设置strata无审查版本SC117/Qwen4-35B-A3B-abliterated-Strata 最先出现在 大师兄2016 。 |
 | 2026-12-10 | [无题-2026年12月10日](https://banzhuanriji.com/blog/2026-12-10.html) | AI是开发界的智子吗？我不排除有人做计算机界的基础研究。我的意思是，程序界的智子。大家似乎被封锁了开发的思维，重复的在老产品的地基上筑高台。AI 会不会成为软件开发领域的智子？它没有阻止人类写代... |
 | 2026-12-10 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
-| 2026-12-10 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261210 of the project |
 | 2026-12-10 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-10 | [代发：我的「囤积狂」母亲](https://www.hecaitou.com/2026/12/guest-post-my-hoarder-mom.html) | 在《 望风而起，此念依依 》一文里出现的那位老友，今天找到我，想让我帮他发布一下悼念母亲的文章，因为除了我这里，他也没有别的什么渠道去发布。而他多年来在英文报纸做事，极少写中文，因此他先写用英文写了一篇，然后又自己翻译为中文。我看过之后，经得他的同意，做了一些文辞上的修改，以更符合中文的表达方式。… |
 | 2026-12-10 | [MQTT Pilot：我做了一个桌面 MQTT 调试工具](http://onlytl.com/archives/tuTOvuCX) | MQTT Pilot：我做了一个桌面 MQTT 调试工具 平时做 IoT 相关的开发，调 MQTT 用得最多的还是 MQTTX。单连一两个 Broker、发几条测试报文，确实挺顺手。不过项目一旦多起来，有些地方用着就开始别扭了： 同一个项目里有开发、测试、生产好几个 Broker，连接列表一长就只能… |
@@ -55,7 +76,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-09 | [科技资讯中文早报｜2026-12-10](https://versun.me/tech-news-daily-2026-12-10) | 值得关注 Claude 上线 async tools：agent 不再为等待工具结果而停摆 |
 | 2026-12-09 | [](https://versun.me/tweet-2130794872730992716) | 谷歌订阅支持第三方 agents 使用了，但仅限于 Ultra 用户，且额度是另算的。家庭组成员也不行，只能是付款人 首批支持名单：Amp, fx, Herems, omp, OpenClaw, OpenCode, Pi 之前非常高调的 T3 反而没有😂 |
 | 2026-12-09 | [历史整洁之道：Clean (Git) History](https://www.geedea.pro/article/clean-history/) | 本文有些大胆地借用了 鲍勃大叔 1 的 Clean 系列书籍的标题，我想写的是如何在单人开发以及团队开发的过程中保持 Git 历史的可读性，本文也从较底层的视角讲解了分支及相关概念——也就是那些实用但学校里根本不教的东西，学校「跟上时代」的方式就是让学生乱写提示词、像老虎机一样用文生图模型快速 剽窃… |
-| 2026-12-09 | [AI 早报 2026-12-10：Rivian 亮出无人驾驶出租车 D2：2028 年上 Uber，Uber 再掏 2.5 亿美元](https://www.jtxyh.com/daily/2026-12-10/) | 2026-12-10 AI 早报，共 27 条动态。Rivian 在 12 月 9 日的 Autonomy & AI Day 上发布了专为 Uber 打造的无人驾驶出租车 D2，基于 R2 SUV，计划 2028 年在旧金山和迈阿密率先载客，首批 1 万辆，2031 年前扩到 25 座城市、最多 5… |
+| 2026-12-09 | [AI 早报 2026-12-10：Rivian 展示与 Uber 合作的 D2 无人驾驶出租车，计划 2028 年上线](https://www.jtxyh.com/daily/2026-12-10/) | 2026-12-10 AI 早报，共 27 条动态。Rivian 在 12 月 9 日的 Autonomy & AI Day 展示了基于 R2 平台的 D2，计划于 2028 年通过 Uber 网络提供无人驾驶出行服务。路透社 12 月 10 日援引知情人士称，DeepSeek 正考虑以约 2500… |
 | 2026-12-09 | [Sega Saturn 游戏：仙剑奇侠传](https://springwood.me/saturn-sword-and-fairy/) | （摘要）Sega Saturn 版的仙剑，2D头像经过重新绘制，其他内容与 Windows 版基本一致，但可以在 macOS 上用模拟器稳定地运行，这是优点。本次玩时在最后发生了一点小意外。 |
 | 2026-12-09 | [博客 About Me 页更新](https://blog.solazy.me/20261209/) | 今天难得更新了一下博客的固定页面 |
 | 2026-12-09 | [](https://versun.me/tweet-2130623889340580211) | Little Snitch 7 这次升级好大，特别是 AI 分析功能，不用再抓瞎某个链接是干嘛用的了 |
@@ -72,6 +93,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-09 | [k8s 上微服务滚动更新Nacos优雅下线服务](https://199604.com/3772) | k8s 上微服务滚动更新Nacos优雅下线服务 记录时间：2026-12-09 环境：Kubernetes + […] |
 | 2026-12-09 | [以爱之名捆绑恶](https://mobius.blog/26442.html) | 先说一个新闻：之前，杭州举办了免费给流浪狗发放过冬暖窝的活动，还有明星为其站台，呼吁以公益之名，为杭州市内的流 […] |
 | 2026-12-09 | [一部关不上门的电梯](https://www.dufengyan.com/elevator-overload/) | 电梯超载，下去一个人就行。可最后下去的，偏偏是那个讲道理的人。 |
+| 2026-12-09 | [Atlantis Native updated](https://macsourceports.com/sourceport/atlantisnative) | The build of Atlantis Native for the Atlantis series of games has been updated to version 1.0.3 of the project\n\nhttps://macsourceports.com/sourcepor… |
 | 2026-12-09 | [Atlantis Evolution updated](https://macsourceports.com/game/atlantis4) | The build of Atlantis Native for Atlantis Evolution has been updated to version 1.0.3 of the project |
 | 2026-12-09 | [Atlantis II updated](https://macsourceports.com/game/atlantis2) | The build of Atlantis Native for Atlantis II has been updated to version 1.0.3 of the project |
 | 2026-12-09 | [Atlantis III: The New World updated](https://macsourceports.com/game/atlantis3) | The build of Atlantis Native for Atlantis III: The New World has been updated to version 1.0.3 of the project |
