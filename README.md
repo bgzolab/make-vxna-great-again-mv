@@ -27,9 +27,25 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-13 | [《更自由还是更疲惫》 读书笔记之一：停止把一种人为安排当作自然秩序来接受](https://blog.mzh.ren/zh/posts/2026/12/freer-or-more-exhausted/) | 如果马克思突然来到今天的世界，他最惊讶的事情，大概不会是资本主义仍然存在——而是它已经渗透到现代生活的方方面面。 异化之刃将人们逼至绝望悬崖的最边缘：越来沉重的住房压力、越来越漫长的工作时间、越来越严重的财富分化，以及越来越人多对未来缺乏确定感…这些问题指向同一个核心： 一个社会究竟应该怎样组织生产… |
+| 2026-12-13 | [仇可报，爱难求](https://hux.ink/posts/clayface/) | 昨天去大沙河亲子骑行，在公园停好车，把两辆自行车从后备箱搬出来，结果骑了不到 500 米就下起雨来了。无奈又折返回去，把自行车重新搬回车上。娘俩去逛宜家，我干脆在车上补了个觉，最近睡眠实在太差了。 一个多小时后，风停了，雨顿了，我也充好电了。重新从后备箱把自行车搬出来，去大沙河–深圳湾放电。娘俩在前… |
+| 2026-12-13 | [Memos: 给 OMP 提交了一个小 PR](https://blog.yasking.org/a/1797172396) | 现在给开源项目提交 PR 门槛很低了，omp stats 的页面，有个 UI 统计图的布局，看着一直不对，我一直等着哪个版本修复，结果更新 … |
+| 2026-12-13 | [Atlantis Native updated](https://macsourceports.com/sourceport/atlantisnative) | The build of Atlantis Native for the Atlantis series of games has been updated to version 1.0.4 of the project\n\nhttps://macsourceports.com/sourcepor… |
+| 2026-12-13 | [大众点评新等级解读](https://blog.solazy.me/20261213/) | 今天闲聊两句大众点评的新等级 |
+| 2026-12-13 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
+| 2026-12-13 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of Quake3e for Quake III: Arena has been updated to the latest code of the project |
+| 2026-12-13 | [换了claude开发](https://cufezhusy.github.io/issue-32/) | 这两周研究了一下claude开发模拟城市游戏，觉得比较好的一点是claude code自己有个虚拟机，所以在周一到周五上班的时候我也能遥控claude干一些活，另外周末晚上坐在沙发上看电视的时候也能指挥claude干活。 如果我能坐时光机回去告诉18岁那时候玩模拟城市，对游戏里某些特性懊恼不已的自己… |
+| 2026-12-13 | [](https://versun.me/tweet-2132027529800376696) | 如果明天全球断网，你的电脑里有什么能帮你活下去？🤔 推荐一个很有意思的开源桌面软件 Lastbook：它把生存百科、离线地图（含水源/医院/避难所）和本地 AI 打包进了一个离线库（7.7GB 到 388GB 可选），哪怕在深山或极端断网环境下，也能随时向本地 AI 提问求生指南 https://l… |
+| 2026-12-13 | [homelab：设置rss订阅源](https://dsx2016.com/homelab-setting-up-rss-feed-sources/) | rss订阅源 第一个是GitHub Trending，关注开源项目排行版，尤其是ai相关的项目 第二个是新闻信... homelab：设置rss订阅源 最先出现在 大师兄2016 。 |
+| 2026-12-13 | [音乐专辑收藏列表（2026）](https://www.hecaitou.com/2026/12/music-album-collection-2026.html) | 整理了一下我目前收藏的所有音乐专辑，写成目录在这里备份： 一、 实体 CD 列表 Bill Evans - Everybody Still Digs Bill Evans: A Career Retrospective (1956–1980) Gerry Mulligan - Night Light… |
+| 2026-12-13 | [麻将里的人生哲学](https://www.hecaitou.com/2026/12/life-lessons-from-the-mahjong-table.html) | 有古代圣贤曾经一语道破打麻将的心要：「 顶上家，卡下家，防对家。」四川人喜欢打麻将，于是又做了增补：「 顶上家，卡下家，防对家，洗白三家。」洗白，意思是赢光。 这里的「洗白三家」已经超出了技巧的范围，而是上升到了个人愿景。所以我又做了增补：「 顶上家，卡下家，防对家，只做清一色，努力卷光三家。」也就… |
+| 2026-12-13 | [New Release: Pinball Fantasies](https://macsourceports.com/game/pinballfantasies) | Pinball Fantasies is the sequel to Pinball Dreams . It came out originally for the Amiga and was ported to everything from MS-DOS to the Super Nintend… |
+| 2026-12-13 | [Typembed 3.0.0](https://7yper.com/6539) | Typembed 3.0.0 将 Typecho 版 Typembed 与 WordPress 版 Smartideo 统一为 Typembed。两个版本共用链接解析、播放器和配置规则，并分别提... |
+| 2026-12-13 | [gpt-6.3 和 GTA6](https://blog.est.im/2026/stdin-25) | @CuiMao 花费了我6个小时，我复刻了GTA6 的宣传片。通过我这个视频你可以直观的了解GPT 6.3 建模强大的实力。 https://x.com/CuiMao/status/2131703415290188218 我观察到，即使现在sota的AI，在处理手如何握枪，抓方向盘这个细节，依然非常… |
 | 2026-12-13 | [New Release: Arma: Cold War Assault](https://macsourceports.com/game/armacwa) | Arma: Cold War Assault was originally released as Operation Flashpoint: Cold War Crisis , a tactical military shooter simulator where you play as the… |
 | 2026-12-13 | [≡ 024｜帮你筛选好“优质内容”的服务究竟有没有用？](https://mobius.blog/26479.html) | 这周我还是忍不住聊了一些有关 AI 的事情，这可不怪我，怪就怪我不小心回顾了一下 2016 年的日剧《问题餐厅 […] |
 | 2026-12-13 | [Memos #2026-12-12](https://blog.itaober.com/memos/memo_20261212131130_lzycfp) | 21:19 刘振东中间一段话挺触动我，大致是他六千块钱分三期免息买了一台电动车，后面手头有点钱后，花了一两千换了个很好的电池，原来的二手卖了又抵了九百。 开着改装后的车骑在路上，感觉自己的人生尽在掌握，感觉自己有未来了。想骑多远就能骑多远，进入电瓶车心流模式，很开心。 人就是得看这么一个一个小的幸福… |
+| 2026-12-13 | [iPhone 不用电脑也能装 IPA：SideInstaller 小白教程](https://zhcn.xyz/article/sideinstaller-iphone-ipa-no-computer-guide) | 不用越狱、不用电脑，iOS 27 的 iPhone 自己就能装 SideStore、LiveContainer 和自定义 IPA——SideInstaller，2,716 星的开源安装器，从装到续签一步一步跟着做。 |
 | 2026-12-12 | [](https://versun.me/tweet-2131901543335231671) | 所以现在 iOS 最好用的输入法是哪个？微信？豆包？还是啥 |
 | 2026-12-12 | [](https://versun.me/tweet-2131899403942461802) | 看了这么多的 OpenAI 6.3 Astra 评测，似乎表明了这个模型只适合做 3D，代码依旧不能碰 |
 | 2026-12-12 | [科技资讯中文早报｜2026-12-13](https://versun.me/tech-news-daily-2026-12-13) | 值得关注 GPT-6.3 Astra 发布次日：采用速度创纪录，官方“从未见过增长这么快” |
@@ -89,7 +105,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-11 | [New Release: MechWarrior](https://macsourceports.com/game/mechwarrior) | Before MechWarrior 2 made the series a household name (well, in certain households), there was the original MechWarrior , made by Dynamix and publishe… |
 | 2026-12-11 | [New Release: MechWarrior 3](https://macsourceports.com/game/mechwarrior3) | MechWarrior 3 is the one a lot of people picture when they think of the series in its prime. The license had been bouncing around by then: Activision… |
 | 2026-12-11 | [New Release: MechWarrior 3: Pirate's Moon](https://macsourceports.com/game/mechwarrior3pm) | Pirate's Moon is the expansion pack for MechWarrior 3 , and it came out the same year. Instead of fighting the Clans you're up against pirates, with a… |
-| 2026-12-11 | [AI 早报 2026-12-12：MiniMax 内部模型 MIM 向受信任机构开放小范围内测，公开版 M4 限制部分前沿能力](https://www.jtxyh.com/daily/2026-12-12/) | 2026-12-12 AI 早报，共 6 条动态。MiniMax 12 月 11 日宣布，内部模型 MIM（MiniMax Internal Model）即日起向受信任的机构、企业和研究人员开放小范围内测。ACE Music 12 月 12 日在 GitHub 为 V1 Flash v0.1.0 补… |
+| 2026-12-11 | [AI 早报 2026-12-12：ACE Music V1 Flash 新增桌面安装包，可在本地生成整首歌](https://www.jtxyh.com/daily/2026-12-12/) | 2026-12-12 AI 早报，共 6 条动态。ACE Music 12 月 12 日在 GitHub 为 V1 Flash v0.1.0 补上 macOS（Apple 芯片）、Windows 和 Linux 的桌面安装包。白宫 12 月 11 日发布 NSPM-19，要求联邦文职机构在获授权、适… |
 | 2026-12-11 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.1.1 of the project\n\nhttps://macsourceports.com/source… |
 | 2026-12-11 | [价格行为学 - Rose 的 Buy Zone 与 Sell Zone：精确画法与实盘交易规则](https://blog.forecho.com/price-action-rose-buy-sell-zones.html) | 引言 在听 Rose 的盘后复盘（例如 2026-12-08 标普 500 复盘视频 ），或者看她在 Discord 里的实盘标注时， Buy Zone（买区 / Demand Zone） 和 Sell Zone（卖区 / Supply Zone） 是出现频率最高的两个词。 它们不是靠感觉随便画的支… |
 | 2026-12-11 | [腾讯云2026年双12秒杀活动 2核2G5M58元年 2核4G5M88元年 4核8G12M298元年](https://www.cheshirex.com/11831.html) | 腾讯云今天公布了2026年的双12活动，看了下价格挺低的，有需求的可以考虑下。 活动地址：https://cu […] |
@@ -125,7 +141,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-10 | [Plants vs. Zombies updated](https://macsourceports.com/game/pvz) | The build of PvZ Portable for Plants vs. Zombies has been updated to version 0.3.2 of the project |
 | 2026-12-10 | [homelab:设置strata无审查版本SC117/Qwen4-35B-A3B-abliterated-Strata](https://dsx2016.com/homelab-setting-up-the-uncensored-strata-model-sc117-qwen4-35b-a3b-abliterated-strata/) | 无审查版本 本地大模型。本地ai说的最多的是可以免费使用，不需要昂贵的付费api 但用的最多的就两类，一类是公... homelab:设置strata无审查版本SC117/Qwen4-35B-A3B-abliterated-Strata 最先出现在 大师兄2016 。 |
 | 2026-12-10 | [无题-2026年12月10日](https://banzhuanriji.com/blog/2026-12-10.html) | AI是开发界的智子吗？我不排除有人做计算机界的基础研究。我的意思是，程序界的智子。大家似乎被封锁了开发的思维，重复的在老产品的地基上筑高台。AI 会不会成为软件开发领域的智子？它没有阻止人类写代... |
-| 2026-12-10 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
 | 2026-12-10 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-10 | [代发：我的「囤积狂」母亲](https://www.hecaitou.com/2026/12/guest-post-my-hoarder-mom.html) | 在《 望风而起，此念依依 》一文里出现的那位老友，今天找到我，想让我帮他发布一下悼念母亲的文章，因为除了我这里，他也没有别的什么渠道去发布。而他多年来在英文报纸做事，极少写中文，因此他先写用英文写了一篇，然后又自己翻译为中文。我看过之后，经得他的同意，做了一些文辞上的修改，以更符合中文的表达方式。… |
 | 2026-12-10 | [MQTT Pilot：我做了一个桌面 MQTT 调试工具](http://onlytl.com/archives/tuTOvuCX) | MQTT Pilot：我做了一个桌面 MQTT 调试工具 平时做 IoT 相关的开发，调 MQTT 用得最多的还是 MQTTX。单连一两个 Broker、发几条测试报文，确实挺顺手。不过项目一旦多起来，有些地方用着就开始别扭了： 同一个项目里有开发、测试、生产好几个 Broker，连接列表一长就只能… |
@@ -153,7 +168,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-09 | [k8s 上微服务滚动更新Nacos优雅下线服务](https://199604.com/3772) | k8s 上微服务滚动更新Nacos优雅下线服务 记录时间：2026-12-09 环境：Kubernetes + […] |
 | 2026-12-09 | [以爱之名捆绑恶](https://mobius.blog/26442.html) | 先说一个新闻：之前，杭州举办了免费给流浪狗发放过冬暖窝的活动，还有明星为其站台，呼吁以公益之名，为杭州市内的流 […] |
 | 2026-12-09 | [一部关不上门的电梯](https://www.dufengyan.com/elevator-overload/) | 电梯超载，下去一个人就行。可最后下去的，偏偏是那个讲道理的人。 |
-| 2026-12-09 | [Atlantis Native updated](https://macsourceports.com/sourceport/atlantisnative) | The build of Atlantis Native for the Atlantis series of games has been updated to version 1.0.3 of the project\n\nhttps://macsourceports.com/sourcepor… |
 | 2026-12-09 | [Atlantis Evolution updated](https://macsourceports.com/game/atlantis4) | The build of Atlantis Native for Atlantis Evolution has been updated to version 1.0.3 of the project |
 | 2026-12-09 | [Atlantis II updated](https://macsourceports.com/game/atlantis2) | The build of Atlantis Native for Atlantis II has been updated to version 1.0.3 of the project |
 | 2026-12-09 | [Atlantis III: The New World updated](https://macsourceports.com/game/atlantis3) | The build of Atlantis Native for Atlantis III: The New World has been updated to version 1.0.3 of the project |

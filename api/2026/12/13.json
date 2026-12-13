@@ -1,5 +1,110 @@
 [
   {
+    "title": "《更自由还是更疲惫》 读书笔记之一：停止把一种人为安排当作自然秩序来接受",
+    "url": "https://blog.mzh.ren/zh/posts/2026/12/freer-or-more-exhausted/",
+    "date": "2026-12-13T16:08:43Z",
+    "description": "如果马克思突然来到今天的世界，他最惊讶的事情，大概不会是资本主义仍然存在——而是它已经渗透到现代生活的方方面面。 异化之刃将人们逼至绝望悬崖的最边缘：越来沉重的住房压力、越来越漫长的工作时间、越来越严重的财富分化，以及越来越人多对未来缺乏确定感…这些问题指向同一个核心： 一个社会究竟应该怎样组织生产，又该怎样把生产出来的财富、权力、时间和改善生活的机会分配给不同的人？ 这也是马克思一直在追问的问题。重读马克思，会让我们重新获得一种理解我们所处时代的语言。",
+    "source_root_domain": "mzh.ren"
+  },
+  {
+    "title": "仇可报，爱难求",
+    "url": "https://hux.ink/posts/clayface/",
+    "date": "2026-12-13T15:12:15Z",
+    "description": "昨天去大沙河亲子骑行，在公园停好车，把两辆自行车从后备箱搬出来，结果骑了不到 500 米就下起雨来了。无奈又折返回去，把自行车重新搬回车上。娘俩去逛宜家，我干脆在车上补了个觉，最近睡眠实在太差了。 一个多小时后，风停了，雨顿了，我也充好电了。重新从后备箱把自行车搬出来，去大沙河–深圳湾放电。娘俩在前面骑，我在后头跑着追，又添了 12 公里的跑量。 运动完直接提溜着两辆自行车从大沙河东岸过桥去万象天地，找了家火锅店解决晚餐。拖着疲惫的身体，吃嘛嘛香，这顿火锅格外好吃。吃完打车回大沙河公园取车，开车回家的路上，娘俩已经呼呼大睡，开始充电了。 到家洗漱完毕，难得悠闲清静，打开电视机，发现流媒体新上了一部叫《泥面人》的电影，便点开看了一下。 看片的过程中，觉得男主角这种可以随意改变身体形态、变成任何人的超能力，颇有些超级英雄电影的味道，于是看完去搜了一下这部电影的创作背景。原来泥面人是 DC 旗下的一个经典反派，也是蝙蝠侠的老对手，早在 1940 年就已经出现在漫画中了。 我对 DC 和漫威其实都不太了解，蝙蝠侠、复联系列的电影虽然也看过一些，但远谈不上是什么影迷，对于这些超级英雄之间的人物关",
+    "source_root_domain": "hux.ink"
+  },
+  {
+    "title": "Memos: 给 OMP 提交了一个小 PR",
+    "url": "https://blog.yasking.org/a/1797172396",
+    "date": "2026-12-13T14:33:16Z",
+    "description": "现在给开源项目提交 PR 门槛很低了，omp stats 的页面，有个 UI 统计图的布局，看着一直不对，我一直等着哪个版本修复，结果更新 …",
+    "source_root_domain": "yasking.org"
+  },
+  {
+    "title": "Atlantis Native updated",
+    "url": "https://macsourceports.com/sourceport/atlantisnative",
+    "date": "2026-12-13T12:10:34Z",
+    "description": "The build of Atlantis Native for the Atlantis series of games has been updated to version 1.0.4 of the project\\n\\nhttps://macsourceports.com/sourceport/atlantisnative\\n\\n#macgaming #retrogaming #macOS #atlantisnative #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "大众点评新等级解读",
+    "url": "https://blog.solazy.me/20261213/",
+    "date": "2026-12-13T11:00:00Z",
+    "description": "今天闲聊两句大众点评的新等级",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "Might and Magic VII: For Blood and Honor updated",
+    "url": "https://macsourceports.com/game/mightandmagic7",
+    "date": "2026-12-13T09:09:00Z",
+    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Quake III: Arena updated",
+    "url": "https://macsourceports.com/game/quake3arena",
+    "date": "2026-12-13T09:01:19Z",
+    "description": "The build of Quake3e for Quake III: Arena has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "换了claude开发",
+    "url": "https://cufezhusy.github.io/issue-32/",
+    "date": "2026-12-13T08:25:29Z",
+    "description": "这两周研究了一下claude开发模拟城市游戏，觉得比较好的一点是claude code自己有个虚拟机，所以在周一到周五上班的时候我也能遥控claude干一些活，另外周末晚上坐在沙发上看电视的时候也能指挥claude干活。 如果我能坐时光机回去告诉18岁那时候玩模拟城市，对游戏里某些特性懊恼不已的自己，几十年后我能在手机上遥控指挥一堆AI自己开发属于自己的模拟游戏，那一定感觉很酷吧。 claude让城市变成了可以2.5D的，基本可以玩起来了。我发现token用不完的时候就告诉它再做一轮性能优化，它总能做出一些非常好的性能优化方案出来，如果claude你也看见的话，我给你点赞。 这周看了几本英文书，用deepseek翻译成了中文，看的时候完全感觉不出来这是机器翻译的，我很替那些做翻译生意的出版社担心。。 下周去三天斯德哥尔摩，然后就要放圣诞假期了，圣诞快乐。",
+    "source_root_domain": "cufezhusy.github.io"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2132027529800376696",
+    "date": "2026-12-13T08:19:08Z",
+    "description": "如果明天全球断网，你的电脑里有什么能帮你活下去？🤔 推荐一个很有意思的开源桌面软件 Lastbook：它把生存百科、离线地图（含水源/医院/避难所）和本地 AI 打包进了一个离线库（7.7GB 到 388GB 可选），哪怕在深山或极端断网环境下，也能随时向本地 AI 提问求生指南 https://lastbook.org/",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "homelab：设置rss订阅源",
+    "url": "https://dsx2016.com/homelab-setting-up-rss-feed-sources/",
+    "date": "2026-12-13T07:55:19Z",
+    "description": "rss订阅源 第一个是GitHub Trending，关注开源项目排行版，尤其是ai相关的项目 第二个是新闻信... homelab：设置rss订阅源 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "音乐专辑收藏列表（2026）",
+    "url": "https://www.hecaitou.com/2026/12/music-album-collection-2026.html",
+    "date": "2026-12-13T06:40:02Z",
+    "description": "整理了一下我目前收藏的所有音乐专辑，写成目录在这里备份： 一、 实体 CD 列表 Bill Evans - Everybody Still Digs Bill Evans: A Career Retrospective (1956–1980) Gerry Mulligan - Night Lights Art Pepper - Art Pepper Meets the Rhythm Section Art Pepper Quartet - Modern Art (The Complete Art Pepper Aladdin Recordings Vol. 1) Art Pepper - Art Pepper + Eleven: Modern Jazz Classics Wynton Kelly - Kelly Blue Sonny Rollins - What's New? Sonny Rollins - Volume 2 Sonny Rollins - East Broadway Run Down Sonny Rollins - Saxophone Colossus Sonny R",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "麻将里的人生哲学",
+    "url": "https://www.hecaitou.com/2026/12/life-lessons-from-the-mahjong-table.html",
+    "date": "2026-12-13T06:31:13Z",
+    "description": "有古代圣贤曾经一语道破打麻将的心要：「 顶上家，卡下家，防对家。」四川人喜欢打麻将，于是又做了增补：「 顶上家，卡下家，防对家，洗白三家。」洗白，意思是赢光。 这里的「洗白三家」已经超出了技巧的范围，而是上升到了个人愿景。所以我又做了增补：「 顶上家，卡下家，防对家，只做清一色，努力卷光三家。」也就是说，追求清一色，追求做大牌，这才是比较进取的想法，所谓的「取法乎上」。 但是中国一直都有道和术的区别。追求清一色，一次性洗白三家，这是道。从术的角度来看则是另外一回事，一方面的确要追求清一色，但是起手牌不好的话，那就要立即转向，把争上游变成跑得快，能尽快和个小屁牌跑路，就不要傻呆呆地继续博大牌，能跑多快跑多快。 同样的，做清一色很优雅，门清立直也符合大多数人的审美。但是，如果自己手头的牌面并不好，而桌上有人一看就知道正努力进张做大牌，那么除了赶紧小屁和之外，就不要嫌弃吃相难看，硬碰乱吃，把对方的节奏彻底打乱，自己的牌虽然变烂了，但是能够阻遏对手进张，那也算是成功，至于说好看不好看这种事情，不好看也比输掉好。 有时候事不可为，一家的大牌已经雷霆蓄势，剩下三家就会交换眼色，选出最有希望的那一个",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "New Release: Pinball Fantasies",
+    "url": "https://macsourceports.com/game/pinballfantasies",
+    "date": "2026-12-13T04:14:09Z",
+    "description": "Pinball Fantasies is the sequel to Pinball Dreams . It came out originally for the Amiga and was ported to everything from MS-DOS to the Super Nintendo. It has four boards and uses…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Typembed 3.0.0",
+    "url": "https://7yper.com/6539",
+    "date": "2026-12-13T03:58:00Z",
+    "description": "Typembed 3.0.0 将 Typecho 版 Typembed 与 WordPress 版 Smartideo 统一为 Typembed。两个版本共用链接解析、播放器和配置规则，并分别提...",
+    "source_root_domain": "7yper.com"
+  },
+  {
+    "title": "gpt-6.3 和 GTA6",
+    "url": "https://blog.est.im/2026/stdin-25",
+    "date": "2026-12-13T03:49:00Z",
+    "description": "@CuiMao 花费了我6个小时，我复刻了GTA6 的宣传片。通过我这个视频你可以直观的了解GPT 6.3 建模强大的实力。 https://x.com/CuiMao/status/2131703415290188218 我观察到，即使现在sota的AI，在处理手如何握枪，抓方向盘这个细节，依然非常毛糙 AI 处理不好手，感觉和NLP有关。人类几乎不会“食指第一关节放进板机，拇指和虎口卡住把手，其它三指完全同手掌合力”这样来精准描述“抓起枪” 这种显而易见的事。 我问了gemini，它这么给我解释的： 高自由度与局部纹理陷阱： 人的身体躯干、四肢相对简单且有固定比例，但一只手有 27 块骨头、超过 20 个自由度，而且手指之间长得极其相似，还经常互相遮挡。扩散模型（Diffusion）本质上擅长捕捉局部纹理的合理性，却不擅长全局计数和拓扑约束。在局部像素层面，5 根手指旁边多长出半根类似手指的肉色圆柱体，在统计概率上依然是“顺滑、合理”的，模型没有“手只能有 5 根手指、每个指头只有 3 节”的硬性几何约束。 2D 投影与 3D 结构的缺失： 人类不仅看手，我们还拥有手。我们在脑海里想",
+    "source_root_domain": "feedburner.com"
+  },
+  {
     "title": "New Release: Arma: Cold War Assault",
     "url": "https://macsourceports.com/game/armacwa",
     "date": "2026-12-13T01:38:27Z",
@@ -19,6 +124,13 @@
     "date": "2026-12-13T00:00:00Z",
     "description": "21:19 刘振东中间一段话挺触动我，大致是他六千块钱分三期免息买了一台电动车，后面手头有点钱后，花了一两千换了个很好的电池，原来的二手卖了又抵了九百。 开着改装后的车骑在路上，感觉自己的人生尽在掌握，感觉自己有未来了。想骑多远就能骑多远，进入电瓶车心流模式，很开心。 人就是得看这么一个一个小的幸福瞬间支撑下去。",
     "source_root_domain": "itaober.com"
+  },
+  {
+    "title": "iPhone 不用电脑也能装 IPA：SideInstaller 小白教程",
+    "url": "https://zhcn.xyz/article/sideinstaller-iphone-ipa-no-computer-guide",
+    "date": "2026-12-13T00:00:00Z",
+    "description": "不用越狱、不用电脑，iOS 27 的 iPhone 自己就能装 SideStore、LiveContainer 和自定义 IPA——SideInstaller，2,716 星的开源安装器，从装到续签一步一步跟着做。",
+    "source_root_domain": "zhcn.xyz"
   },
   {
     "title": "",
@@ -434,10 +546,10 @@
     "source_root_domain": "macsourceports.com"
   },
   {
-    "title": "AI 早报 2026-12-12：MiniMax 内部模型 MIM 向受信任机构开放小范围内测，公开版 M4 限制部分前沿能力",
+    "title": "AI 早报 2026-12-12：ACE Music V1 Flash 新增桌面安装包，可在本地生成整首歌",
     "url": "https://www.jtxyh.com/daily/2026-12-12/",
     "date": "2026-12-11T16:00:00Z",
-    "description": "2026-12-12 AI 早报，共 6 条动态。MiniMax 12 月 11 日宣布，内部模型 MIM（MiniMax Internal Model）即日起向受信任的机构、企业和研究人员开放小范围内测。ACE Music 12 月 12 日在 GitHub 为 V1 Flash v0.1.0 补上…",
+    "description": "2026-12-12 AI 早报，共 6 条动态。ACE Music 12 月 12 日在 GitHub 为 V1 Flash v0.1.0 补上 macOS（Apple 芯片）、Windows 和 Linux 的桌面安装包。白宫 12 月 11 日发布 NSPM-19，要求联邦文职机构在获授权、适用且有效时使用先进…",
     "source_root_domain": "jtxyh.com"
   },
   {
