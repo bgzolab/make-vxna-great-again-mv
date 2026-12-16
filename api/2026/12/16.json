@@ -1,5 +1,12 @@
 [
   {
+    "title": "空腹力",
+    "url": "https://www.geedea.pro/library/2026/kuufuku-wa-naze-ii-ka/",
+    "date": "2026-12-16T16:35:14Z",
+    "description": "我读科普书有个习惯，拿到书会翻到最后几页看有没有写参考文献，没有的话，就在书里翻找脚注和章节末尾的注解。这本书什么都没有，唯一能为这本书严谨性和正确性做背书的就是书封上写在作者名字旁边的「医学博士」四个字——也就是说，这本书是否有用非常存疑。 不仅如此，越往后读，就越觉得作者是个中医信徒。我不是诋毁中医，可是作者讨论中医的方式完全是在给中医抹黑，一点具有说服力的材料都拿不出来，书中写的全是无从考证的经验。到最后，作者已然大摇大摆地谈起阳性体质和阴性体质，说偏阳性体质的人要多吃阴性食物，阴性体质的人要多吃阳性食物。搞笑的是，作者从未给出阳性体质和阴性体质的准确定义，就连判断标准都没有，只有「阳性体质的人一般……」这种模糊的论述；食物的定义也同样糟糕，甚至有按照颜色划分的标准。装模作样地画了个表之后，先是说黑色、黄色的食物是阳性食物，后来又解释说，咖喱和咖啡是例外、是阴性食物。不知道的以为我在学法语呢。 另外，怎么敢写「诺贝尔奖得主」几个字的？编辑和出版社也是有点神奇。这本书的出版社是天津科学技术出版社。石原结实本人的确是具有合法行医资质的医生，但他并不是诺奖得主，他与诺奖得主的关系，仅仅",
+    "source_root_domain": "geedea.pro"
+  },
+  {
     "title": "Might and Magic VII: For Blood and Honor updated",
     "url": "https://macsourceports.com/game/mightandmagic7",
     "date": "2026-12-16T09:15:30Z",
@@ -26,6 +33,13 @@
     "date": "2026-12-16T09:06:05Z",
     "description": "The build of ioquake3 for Quake III: Arena has been updated to the latest code of the project",
     "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "当 AI 开始拆解游戏：那些正在被重新移植到 PC 的主机游戏",
+    "url": "https://banzhuanriji.com/blog/ai-game-recompilation.html",
+    "date": "2026-12-16T09:00:38Z",
+    "description": "本文无意冒犯、伪装各已有商标和主体 如果您觉得自己的权益收到侵害，可以在本文留言或者联系 m@fuckbaid […] 当 AI 开始拆解游戏：那些正在被重新移植到 PC 的主机游戏 最先出现在 搬砖日记 。",
+    "source_root_domain": "banzhuanriji.com"
   },
   {
     "title": "亲情真的是英雄的软肋吗？",
@@ -110,6 +124,13 @@
     "date": "2026-12-15T16:00:00Z",
     "description": "写作的意义 16 Dec, 2026 写作写给谁？未来的自己。 写作的意义：记录当下，在未来回顾。 写作的媒介：博客（纯文本 Org-mode 公开发表）。 为什么要公开写作：因为有这样一种信念——期待与有趣的陌生人交流。 写作的方法：尽可能地还原自己的真实想法，表达自己的真实观点。 源文（.org） #随笔",
     "source_root_domain": "tianheg.co"
+  },
+  {
+    "title": "AI 早报 2026-12-16：意法半导体与 AWS 签第二笔数十亿美元协议，供 AI 数据中心激光芯片",
+    "url": "https://www.jtxyh.com/daily/2026-12-16/",
+    "date": "2026-12-15T16:00:00Z",
+    "description": "2026-12-16 AI 早报，共 25 条动态。意法半导体 12 月 16 日与亚马逊云科技（AWS）签下第二份多年期、数十亿美元的供货协议，为 AI 数据中心光互连供应磷化铟连续波激光芯片。肯塔基、新墨西哥、新罕布什尔、路易斯安那和罗得岛五州总检察长 12 月 16 日在罗得岛联邦法院起诉…",
+    "source_root_domain": "jtxyh.com"
   },
   {
     "title": "不要怀念过去",

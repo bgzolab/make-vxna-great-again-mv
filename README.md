@@ -27,10 +27,12 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-16 | [空腹力](https://www.geedea.pro/library/2026/kuufuku-wa-naze-ii-ka/) | 我读科普书有个习惯，拿到书会翻到最后几页看有没有写参考文献，没有的话，就在书里翻找脚注和章节末尾的注解。这本书什么都没有，唯一能为这本书严谨性和正确性做背书的就是书封上写在作者名字旁边的「医学博士」四个字——也就是说，这本书是否有用非常存疑。 不仅如此，越往后读，就越觉得作者是个中医信徒。我不是诋毁… |
 | 2026-12-16 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
 | 2026-12-16 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-16 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
 | 2026-12-16 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of ioquake3 for Quake III: Arena has been updated to the latest code of the project |
+| 2026-12-16 | [当 AI 开始拆解游戏：那些正在被重新移植到 PC 的主机游戏](https://banzhuanriji.com/blog/ai-game-recompilation.html) | 本文无意冒犯、伪装各已有商标和主体 如果您觉得自己的权益收到侵害，可以在本文留言或者联系 m@fuckbaid […] 当 AI 开始拆解游戏：那些正在被重新移植到 PC 的主机游戏 最先出现在 搬砖日记 。 |
 | 2026-12-16 | [亲情真的是英雄的软肋吗？](https://mobius.blog/26663.html) | 起了个早八，去看了《复仇者联盟 5》。其一，起太早还没有吃早饭，本来就够生气了；其二，这个早八还是为了看这部电 […] |
 | 2026-12-16 | [VS Code多账号登录切换](https://www.liesauer.net/blog/post/1070.html) | VSCode 多账号管理其实是 24 年就推出的功能，最近才挖掘出来使用，在 VS Code 里面切换 Copilot 就方便多了，分享一下。在额度告急的时候用 Copilot Free 撑一撑... |
 | 2026-12-16 | [我做了一个网络监测站点](https://www.cheshirex.com/11862.html) | 最近斥“巨资”做了一个监控VPS服务商网络情况的网站https://www.hanami.cc/。目前还只是基 […] |
@@ -43,6 +45,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-16 | [艾尔登法环剧情知识整理](https://11010.net/p/elder-ring-reback/) | 昨天晚上闺女写完作业早，说好一块玩会儿《双人成行》，结果打开游戏要更新，最近 Xbox 晚上更新游戏好慢，我打开艾尔登法环玩了会儿（目前在湖中找魔法学院钥匙）。晚上睡前看了会儿攻略视频，感觉遗忘了好多东西，于是针对自己遗忘做了简单整理。 下面纯属个人理解，依然很多未解之谜 游戏世界观 黄金律法在玛莉… |
 | 2026-12-15 | [科技资讯中文早报｜2026-12-16](https://versun.me/tech-news-daily-2026-12-16) | 值得关注 OpenAI Skydive：语音驱动 ChatGPT 接管 Mac，速度号称提升 17 倍 |
 | 2026-12-15 | [写作的意义](https://tianheg.co/posts/why-i-write-a-blog/) | 写作的意义 16 Dec, 2026 写作写给谁？未来的自己。 写作的意义：记录当下，在未来回顾。 写作的媒介：博客（纯文本 Org-mode 公开发表）。 为什么要公开写作：因为有这样一种信念——期待与有趣的陌生人交流。 写作的方法：尽可能地还原自己的真实想法，表达自己的真实观点。 源文（.org… |
+| 2026-12-15 | [AI 早报 2026-12-16：意法半导体与 AWS 签第二笔数十亿美元协议，供 AI 数据中心激光芯片](https://www.jtxyh.com/daily/2026-12-16/) | 2026-12-16 AI 早报，共 25 条动态。意法半导体 12 月 16 日与亚马逊云科技（AWS）签下第二份多年期、数十亿美元的供货协议，为 AI 数据中心光互连供应磷化铟连续波激光芯片。肯塔基、新墨西哥、新罕布什尔、路易斯安那和罗得岛五州总检察长 12 月 16 日在罗得岛联邦法院起诉… |
 | 2026-12-15 | [不要怀念过去](https://yipai.me/post/2561.html) | 这个想法，是我上周下班路上才意识到的。有些想法还是想到了及时记录下来为好：上周在“不要怀念从前”这件事上想的挺多，现在却几乎记不起来其中的逻辑了。不知道什么时候看过一个说法：怀念过去的人，往往是生活不如意的人。我生活不如意吗？从某种世俗的观点看，似乎也谈不上。然而评价生活是否如意，却不能从外部来看。… |
 | 2026-12-15 | [买包子](https://blog.solazy.me/20261215/) | 今天几个发生在我和我妈之间的生活小事儿 |
 | 2026-12-15 | [给博客做一份年度报告：Blog Wrapped 2026](https://liudon.com/posts/blog-wrapped-2026/) | 借助 AI 做了个开源的博客年度报告工具 Blog Wrapped：输入博客网址，一分钟回顾这一年的写作记录。 |
