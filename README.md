@@ -27,17 +27,31 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-17 | [Ambermoon updated](https://macsourceports.com/game/ambermoon) | The build of Ambermoon.net for Ambermoon has been updated to version v1.17.1 of the project |
+| 2026-12-17 | [好好的你查他干什么玩意呢](https://mobius.blog/26793.html) | 跟一个人聊天，他对美国国会调查黄仁勋这件事非常恼火，因为调查得越深入，他在山顶接盘的英伟达就跌得越惨。 我反问 […] |
+| 2026-12-17 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
+| 2026-12-17 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261217 of the project |
+| 2026-12-17 | [Cannon Fodder updated](https://macsourceports.com/game/cannonfodder) | The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261217 of the project |
+| 2026-12-17 | [Cannon Fodder 2 updated](https://macsourceports.com/game/cannonfodder2) | The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261217 of the project |
+| 2026-12-17 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-12-17 | [AI Infra：从 Tenstorrent 看 AI 芯片架构的演进](https://luweiqing.com/gossip/AI-Infra-Tenstorrent-AI.html) | 过去十年，AI 芯片的技术竞争主要围绕算力展开。更先进的制程、更多的计算单元、更高的浮点运算能力，支撑了大模型训练规模的持续扩张。进入推理时代，衡量算力价值的标准正在发生变化。对于推理服务商而言... |
+| 2026-12-17 | [活动星系](https://physnya.top/astro-physics/lesson-12-active-galaxies/) | 星暴星系：在红外光度明显高于光学光度，内部有巨大恒星形成的爆发区. 极亮红外星系：红外波段释放大部分能量的星系. 活动星系核 (AGN)：中心区域有一个极小而极亮的核，有强的非热连续谱. 活动星系的数量约为正常星系总数的 1 % 1\% 1% . |
+| 2026-12-17 | [引力波天文学简介](https://physnya.top/compact-object/lesson-13-intro-gravitational-waves/) | 电磁波的辐射是： P = 2 3 q 2 ∣ v ⃗ ˙ ∣ 2 3 c 3 = 2 D ¨ 2 3 c 2 P = \frac{2}{3}\frac{q^2&#124;\dot{\vec{v}}&#124;^2}{3c^3}=\frac{2\ddot{D}^2}{3c^2} P = 3 2 ​ 3 c 3 q 2 ∣… |
+| 2026-12-17 | [Type Ia 和核塌缩型的偏振](https://physnya.top/posts/note-on-polarimetry-of-supernova/) | 注意 导师在组会做的一个小报告，权当备忘录 Why geometry? A new dimension. How to measure? Polometry. Ia 的两个问题是：我们不知道它是简并还是非简并的 (也就是伴星是不是也是白矮星)；也不知道激波的某些具体细节. 而核塌缩型超新星的爆炸也很… |
+| 2026-12-17 | [聊聊阿斯巴甜](https://www.evan.xin/5156/) | 很多无糖食品里都有阿斯巴甜，不少人听过它的争议，却不清楚到底是什么。 阿斯巴甜是一种低热量人工甜味剂，甜度大约 […] |
+| 2026-12-17 | [说王即王菲，是名王菲](https://www.hecaitou.com/2026/12/Merely Called Faye Wong.html) | 这两天一直在循环王菲的新专辑《是名王菲》。按照我的个人标准，这就是好专辑的证据---能循环下去而不会伸手点关闭。 我算是赶上了好时候。王菲出了新专辑（严格说是 EP，我知道了，不用纠正了），而且是免费放在流媒体上，我刚好又有免费送的会员。然后还在听王菲的人都开始气血衰微，不是以一群血气方刚的青少年为… |
 | 2026-12-17 | [homelab：磁盘空间和数据恢复](https://dsx2016.com/homelab-disk-space-and-data-recovery/) | 数据恢复 5t的移动硬盘花了45个小时扫描，终于扫描完毕 一共恢复了1t的视频，但是最核心的视频没有被恢复，还... homelab：磁盘空间和数据恢复 最先出现在 大师兄2016 。 |
 | 2026-12-17 | [New Release: Jump 'n Bump](https://macsourceports.com/game/jumpnbump) | Jump 'n Bump is a 1998 freeware DOS game where up to four bunnies hop around a level trying to land on each other's heads, which squishes the victim i… |
 | 2026-12-17 | [New Release: Warcraft: Orcs & Humans](https://macsourceports.com/game/warcraft) | Warcraft: Orcs & Humans is the first game in the Warcraft series and it definitely reflects the games of the day - namely that the RTS was a relativel… |
 | 2026-12-17 | [Warcraft II: Tides of Darkness updated](https://macsourceports.com/game/warcraft2) | The build of Wargus for Warcraft II: Tides of Darkness has been updated to version 3.3.3-20261216 of the project |
+| 2026-12-17 | [用价格行为百科全书读懂开盘到午盘：Brad Wolff 的二元决策与早盘剧本](https://blog.forecho.com/brad-wolff-open-to-midday-encyclopedia-guide.html) | 引言 看完了 Brooks Trading Course 频道里 Brad Wolff 的那场公开课—— Using Encyclopedia on the Open, Opening Range, and up to Midday ，感触挺深的。 我自己以前学 Al Brooks 价格行为学时，也… |
 | 2026-12-17 | [读完《如何掌握金钱的游戏》，我给自己写了一份财富操作手册](https://depp.wang/2026/wealth-day/) | 12 月 8 日，Noah 在 X 上发了一篇长文，叫《如何掌握金钱的游戏》。全文读下来大概要半个小时。我看的时候，发出来还不到十天，页面上的浏览量已经有三千多万了。我也把这篇文章翻译成了中文。 原文 · 中文译文 文章里的投资思路其实跟我以前听过的差不多，比如定期买费率低的指数基金、别借钱炒股。读… |
 | 2026-12-17 | [如何掌握金钱的游戏](https://depp.wang/2026/money-game/) | 这篇文章是我用 Antigravity Gemini 4 Neon(Low) 翻译的。原文是 Noah（@antibearthesis）在 X 上发表的 《How to Master the Game of Money》 。 一页纸，每年一天，用一生去复利。 很多人都有过这样的时刻：某个握着你薪水生… |
 | 2026-12-17 | [UZDoom updated](https://macsourceports.com/sourceport/uzdoom) | The build of UZDoom for the DOOM engine series of games has been updated to version 5.0.4 of the project\n\nhttps://macsourceports.com/sourceport/uzdo… |
+| 2026-12-17 | [把安卓手机变成 MCP 服务器：DroidPod 让 Muse 直接操控手机](https://zhcn.xyz/article/droidpod-android-mcp-server-guide) | 一个 APK，不用电脑、不用 root，把备用安卓手机变成远程 MCP 服务器，Muse 能读通知、开应用、点按输入。原理、装法和权限风险一次讲清。 |
 | 2026-12-16 | [科技资讯中文早报｜2026-12-17](https://versun.me/tech-news-daily-2026-12-17) | 值得关注 Google 发布 Gemini Titanium：面向网络防御的前沿模型 |
 | 2026-12-16 | [](https://versun.me/tweet-2133338048528359671) | Muse Video 2 by @AIatMeta is the #1 video model in the world, making Meta the #1 video lab overall. It leads by the largest margin of all the models i… |
 | 2026-12-16 | [空腹力](https://www.geedea.pro/library/2026/kuufuku-wa-naze-ii-ka/) | 我读科普书有个习惯，拿到书会翻到最后几页看有没有写参考文献，没有的话，就在书里翻找脚注和章节末尾的注解。这本书什么都没有，唯一能为这本书严谨性和正确性做背书的就是书封上写在作者名字旁边的「医学博士」四个字——也就是说，这本书是否有用非常存疑。 不仅如此，越往后读，就越觉得作者是个中医信徒。我不是诋毁… |
-| 2026-12-16 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
 | 2026-12-16 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-16 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
 | 2026-12-16 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of ioquake3 for Quake III: Arena has been updated to the latest code of the project |
@@ -54,15 +68,12 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-16 | [艾尔登法环剧情知识整理](https://11010.net/p/elder-ring-reback/) | 昨天晚上闺女写完作业早，说好一块玩会儿《双人成行》，结果打开游戏要更新，最近 Xbox 晚上更新游戏好慢，我打开艾尔登法环玩了会儿（目前在湖中找魔法学院钥匙）。晚上睡前看了会儿攻略视频，感觉遗忘了好多东西，于是针对自己遗忘做了简单整理。 下面纯属个人理解，依然很多未解之谜 游戏世界观 黄金律法在玛莉… |
 | 2026-12-15 | [科技资讯中文早报｜2026-12-16](https://versun.me/tech-news-daily-2026-12-16) | 值得关注 OpenAI Skydive：语音驱动 ChatGPT 接管 Mac，速度号称提升 17 倍 |
 | 2026-12-15 | [写作的意义](https://tianheg.co/posts/why-i-write-a-blog/) | 写作的意义 16 Dec, 2026 写作写给谁？未来的自己。 写作的意义：记录当下，在未来回顾。 写作的媒介：博客（纯文本 Org-mode 公开发表）。 为什么要公开写作：因为有这样一种信念——期待与有趣的陌生人交流。 写作的方法：尽可能地还原自己的真实想法，表达自己的真实观点。 源文（.org… |
-| 2026-12-15 | [AI 早报 2026-12-16：意法半导体与 AWS 签第二笔数十亿美元协议，供 AI 数据中心激光芯片](https://www.jtxyh.com/daily/2026-12-16/) | 2026-12-16 AI 早报，共 25 条动态。意法半导体 12 月 16 日与亚马逊云科技（AWS）签下第二份多年期、数十亿美元的供货协议，为 AI 数据中心光互连供应磷化铟连续波激光芯片。肯塔基、新墨西哥、新罕布什尔、路易斯安那和罗得岛五州总检察长 12 月 16 日在罗得岛联邦法院起诉… |
+| 2026-12-15 | [AI 早报 2026-12-16：意法半导体与 AWS 签第二笔数十亿美元协议，供 AI 数据中心激光芯片](https://www.jtxyh.com/daily/2026-12-16/) | 2026-12-16 AI 早报，共 25 条动态。意法半导体 12 月 16 日与亚马逊云科技（AWS）签下第二份多年期、数十亿美元的供货协议，为 AI 数据中心光互连供应磷化铟连续波激光芯片。罗得岛州、肯塔基州、新墨西哥州和新罕布什尔州的总检察长于 12 月 16 日在罗得岛州联邦地区法院提起诉… |
 | 2026-12-15 | [不要怀念过去](https://yipai.me/post/2561.html) | 这个想法，是我上周下班路上才意识到的。有些想法还是想到了及时记录下来为好：上周在“不要怀念从前”这件事上想的挺多，现在却几乎记不起来其中的逻辑了。不知道什么时候看过一个说法：怀念过去的人，往往是生活不如意的人。我生活不如意吗？从某种世俗的观点看，似乎也谈不上。然而评价生活是否如意，却不能从外部来看。… |
 | 2026-12-15 | [买包子](https://blog.solazy.me/20261215/) | 今天几个发生在我和我妈之间的生活小事儿 |
 | 2026-12-15 | [给博客做一份年度报告：Blog Wrapped 2026](https://liudon.com/posts/blog-wrapped-2026/) | 借助 AI 做了个开源的博客年度报告工具 Blog Wrapped：输入博客网址，一分钟回顾这一年的写作记录。 |
-| 2026-12-15 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261215 of the project |
 | 2026-12-15 | [Goodbye, Douban](https://blog.est.im/2026/stdout-44) | 注册豆瓣7320天 标记过2213部电影 标记过347本书 标记过21张音乐 标记过142个喜欢 添加过12个条目 写过34篇评论 共有3个相册 上传过7张相片 参加了223个小组 关注过4个小站 小组 发起 877 回复 2868，9个小组的组长 记得豆瓣当年导流 qzone，社区氛围就下降一大截… |
 | 2026-12-15 | [Ultimate Lemmings updated](https://macsourceports.com/sourceport/ultimatelemmings) | The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.2.1 of the project\n\nhttps://macsourceports.com/source… |
-| 2026-12-15 | [Cannon Fodder updated](https://macsourceports.com/game/cannonfodder) | The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261215 of the project |
-| 2026-12-15 | [Cannon Fodder 2 updated](https://macsourceports.com/game/cannonfodder2) | The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261215 of the project |
 | 2026-12-15 | [Quake updated](https://macsourceports.com/game/quake) | The build of vkQuake for Quake has been updated to version 1.38.0 of the project |
 | 2026-12-15 | [](https://versun.me/tweet-2132712672424763821) | 给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 原文： X |
 | 2026-12-15 | [那些我曾经喜欢过的音乐](https://www.hecaitou.com/2026/12/the-music-i-used-to-love.html) | 网易云刚刚发布十年总结，看到自己的榜单时，我陷入了迷惑。比如说，排名第三的这个哥们究竟是谁？再比如我怎么可能如此疯狂地听徐小凤，当时究竟是什么情况？我怎么一点印象都没有了？ 我想了很久，把榜单上的名字一个个点开，一张张专辑回忆。十年真的是一段太长的时间，以至于我根本忘记了十年前的我，或者也可以这样说… |
@@ -215,7 +226,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-10 | [Plants vs. Zombies updated](https://macsourceports.com/game/pvz) | The build of PvZ Portable for Plants vs. Zombies has been updated to version 0.3.2 of the project |
 | 2026-12-10 | [homelab:设置strata无审查版本SC117/Qwen4-35B-A3B-abliterated-Strata](https://dsx2016.com/homelab-setting-up-the-uncensored-strata-model-sc117-qwen4-35b-a3b-abliterated-strata/) | 无审查版本 本地大模型。本地ai说的最多的是可以免费使用，不需要昂贵的付费api 但用的最多的就两类，一类是公... homelab:设置strata无审查版本SC117/Qwen4-35B-A3B-abliterated-Strata 最先出现在 大师兄2016 。 |
 | 2026-12-10 | [无题-2026年12月10日](https://banzhuanriji.com/blog/2026-12-10.html) | AI是开发界的智子吗？我不排除有人做计算机界的基础研究。我的意思是，程序界的智子。大家似乎被封锁了开发的思维，重复的在老产品的地基上筑高台。AI 会不会成为软件开发领域的智子？它没有阻止人类写代... |
-| 2026-12-10 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-10 | [代发：我的「囤积狂」母亲](https://www.hecaitou.com/2026/12/guest-post-my-hoarder-mom.html) | 在《 望风而起，此念依依 》一文里出现的那位老友，今天找到我，想让我帮他发布一下悼念母亲的文章，因为除了我这里，他也没有别的什么渠道去发布。而他多年来在英文报纸做事，极少写中文，因此他先写用英文写了一篇，然后又自己翻译为中文。我看过之后，经得他的同意，做了一些文辞上的修改，以更符合中文的表达方式。… |
 | 2026-12-10 | [MQTT Pilot：我做了一个桌面 MQTT 调试工具](http://onlytl.com/archives/tuTOvuCX) | MQTT Pilot：我做了一个桌面 MQTT 调试工具 平时做 IoT 相关的开发，调 MQTT 用得最多的还是 MQTTX。单连一两个 Broker、发几条测试报文，确实挺顺手。不过项目一旦多起来，有些地方用着就开始别扭了： 同一个项目里有开发、测试、生产好几个 Broker，连接列表一长就只能… |
 | 2026-12-10 | [](https://versun.me/tweet-2130872633025806679) | 这款肉松面包相当好吃！ |

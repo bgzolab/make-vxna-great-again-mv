@@ -1,5 +1,96 @@
 [
   {
+    "title": "Ambermoon updated",
+    "url": "https://macsourceports.com/game/ambermoon",
+    "date": "2026-12-17T12:00:39Z",
+    "description": "The build of Ambermoon.net for Ambermoon has been updated to version v1.17.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "好好的你查他干什么玩意呢",
+    "url": "https://mobius.blog/26793.html",
+    "date": "2026-12-17T09:30:30Z",
+    "description": "跟一个人聊天，他对美国国会调查黄仁勋这件事非常恼火，因为调查得越深入，他在山顶接盘的英伟达就跌得越惨。 我反问 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "Might and Magic VII: For Blood and Honor updated",
+    "url": "https://macsourceports.com/game/mightandmagic7",
+    "date": "2026-12-17T09:12:40Z",
+    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-17T09:09:38Z",
+    "description": "The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261217 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Cannon Fodder updated",
+    "url": "https://macsourceports.com/game/cannonfodder",
+    "date": "2026-12-17T09:07:37Z",
+    "description": "The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261217 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Cannon Fodder 2 updated",
+    "url": "https://macsourceports.com/game/cannonfodder2",
+    "date": "2026-12-17T09:07:37Z",
+    "description": "The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261217 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Xash3D FWGS updated",
+    "url": "https://macsourceports.com/sourceport/xash3d-fwgs",
+    "date": "2026-12-17T09:05:14Z",
+    "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "AI Infra：从 Tenstorrent 看 AI 芯片架构的演进",
+    "url": "https://luweiqing.com/gossip/AI-Infra-Tenstorrent-AI.html",
+    "date": "2026-12-17T09:01:37Z",
+    "description": "过去十年，AI 芯片的技术竞争主要围绕算力展开。更先进的制程、更多的计算单元、更高的浮点运算能力，支撑了大模型训练规模的持续扩张。进入推理时代，衡量算力价值的标准正在发生变化。对于推理服务商而言...",
+    "source_root_domain": "luweiqing.com"
+  },
+  {
+    "title": "活动星系",
+    "url": "https://physnya.top/astro-physics/lesson-12-active-galaxies/",
+    "date": "2026-12-17T06:49:57Z",
+    "description": "星暴星系：在红外光度明显高于光学光度，内部有巨大恒星形成的爆发区. 极亮红外星系：红外波段释放大部分能量的星系. 活动星系核 (AGN)：中心区域有一个极小而极亮的核，有强的非热连续谱. 活动星系的数量约为正常星系总数的 1 % 1\\% 1% .",
+    "source_root_domain": "physnya.top"
+  },
+  {
+    "title": "引力波天文学简介",
+    "url": "https://physnya.top/compact-object/lesson-13-intro-gravitational-waves/",
+    "date": "2026-12-17T06:49:57Z",
+    "description": "电磁波的辐射是： P = 2 3 q 2 ∣ v ⃗ ˙ ∣ 2 3 c 3 = 2 D ¨ 2 3 c 2 P = \\frac{2}{3}\\frac{q^2|\\dot{\\vec{v}}|^2}{3c^3}=\\frac{2\\ddot{D}^2}{3c^2} P = 3 2 ​ 3 c 3 q 2 ∣ v ˙ ∣ 2 ​ = 3 c 2 2 D ¨ 2 ​",
+    "source_root_domain": "physnya.top"
+  },
+  {
+    "title": "Type Ia 和核塌缩型的偏振",
+    "url": "https://physnya.top/posts/note-on-polarimetry-of-supernova/",
+    "date": "2026-12-17T06:49:57Z",
+    "description": "注意 导师在组会做的一个小报告，权当备忘录 Why geometry? A new dimension. How to measure? Polometry. Ia 的两个问题是：我们不知道它是简并还是非简并的 (也就是伴星是不是也是白矮星)；也不知道激波的某些具体细节. 而核塌缩型超新星的爆炸也很大程度上是非球对称的.",
+    "source_root_domain": "physnya.top"
+  },
+  {
+    "title": "聊聊阿斯巴甜",
+    "url": "https://www.evan.xin/5156/",
+    "date": "2026-12-17T05:40:37Z",
+    "description": "很多无糖食品里都有阿斯巴甜，不少人听过它的争议，却不清楚到底是什么。 阿斯巴甜是一种低热量人工甜味剂，甜度大约 […]",
+    "source_root_domain": "evan.xin"
+  },
+  {
+    "title": "说王即王菲，是名王菲",
+    "url": "https://www.hecaitou.com/2026/12/Merely Called Faye Wong.html",
+    "date": "2026-12-17T05:27:29Z",
+    "description": "这两天一直在循环王菲的新专辑《是名王菲》。按照我的个人标准，这就是好专辑的证据---能循环下去而不会伸手点关闭。 我算是赶上了好时候。王菲出了新专辑（严格说是 EP，我知道了，不用纠正了），而且是免费放在流媒体上，我刚好又有免费送的会员。然后还在听王菲的人都开始气血衰微，不是以一群血气方刚的青少年为主，所以看大家讨论这张专辑时，都是一群文艺中年在引经据典，不会直接问候对方家人。 先说结论，我个人挺喜欢这张专辑，这没有什么好遮掩的，就像是我朋友很坦诚地告诉我说他一点都不喜欢一样。喜欢的主要原因是我当初没有那么狂热，现在就没有那种一定要追求当初感受的执念。 当初我最喜欢的是王菲作为演员的那一面，就是戴上黄色塑胶手套，溜门撬锁去陌生人家做清洁的那种状态。然后是喜欢她面对媒体时候的状态，让我在很年轻的时候对很多东西祛魅，尤其是「这和你有什么关系」这种态度，让我大受启发。 所以我没有任何对比的欲望，当年的声线对比现在的声线，当年的词曲作者对比现在的词曲作者。不对比，当下有这张，当下听这张，这就很好。非要纠结比当年强还是弱，这就是自寻烦恼，老王又回不去，我也回不去。而且，我也不倾向于证明我最懂王菲",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
     "title": "homelab：磁盘空间和数据恢复",
     "url": "https://dsx2016.com/homelab-disk-space-and-data-recovery/",
     "date": "2026-12-17T04:21:15Z",
@@ -28,6 +119,13 @@
     "source_root_domain": "macsourceports.com"
   },
   {
+    "title": "用价格行为百科全书读懂开盘到午盘：Brad Wolff 的二元决策与早盘剧本",
+    "url": "https://blog.forecho.com/brad-wolff-open-to-midday-encyclopedia-guide.html",
+    "date": "2026-12-17T02:00:00Z",
+    "description": "引言 看完了 Brooks Trading Course 频道里 Brad Wolff 的那场公开课—— Using Encyclopedia on the Open, Opening Range, and up to Midday ，感触挺深的。 我自己以前学 Al Brooks 价格行为学时，也有过一个典型误区：觉得《图表形态百科全书》（Brooks Encyclopedia of Chart Patterns）里塞满了上千张图，只要我把这些图一张张背下来，实盘自然就知道怎么做了。结果真到了开盘那半小时，K 线一跳动，脑子里全是浆糊——根本来不及翻记忆，越想面面俱到越容易手足无措。 Brad 在这 16 分钟里其实讲透了一件事： 百科全书不是用来硬背的，也不是用来替代视频课的，而是用来在实盘中「快速查表缩小范围」的工具 。前提是你得先有一套极简的二元决策框架，把开盘到午盘的复杂盘面压成两三个清晰剧本。下面我把整场课最核心的决策树、概率锚点和午盘切换逻辑重新整理了一遍，顺手把原片里的英文幻灯片转成了中文图解，方便自己以后盘前快速回顾。 百科全书的正确打开方式：先学课程，再啃索引表 很",
+    "source_root_domain": "forecho.com"
+  },
+  {
     "title": "读完《如何掌握金钱的游戏》，我给自己写了一份财富操作手册",
     "url": "https://depp.wang/2026/wealth-day/",
     "date": "2026-12-17T00:51:30Z",
@@ -49,6 +147,13 @@
     "source_root_domain": "macsourceports.com"
   },
   {
+    "title": "把安卓手机变成 MCP 服务器：DroidPod 让 Muse 直接操控手机",
+    "url": "https://zhcn.xyz/article/droidpod-android-mcp-server-guide",
+    "date": "2026-12-17T00:00:00Z",
+    "description": "一个 APK，不用电脑、不用 root，把备用安卓手机变成远程 MCP 服务器，Muse 能读通知、开应用、点按输入。原理、装法和权限风险一次讲清。",
+    "source_root_domain": "zhcn.xyz"
+  },
+  {
     "title": "科技资讯中文早报｜2026-12-17",
     "url": "https://versun.me/tech-news-daily-2026-12-17",
     "date": "2026-12-16T23:21:38Z",
@@ -68,13 +173,6 @@
     "date": "2026-12-16T16:35:14Z",
     "description": "我读科普书有个习惯，拿到书会翻到最后几页看有没有写参考文献，没有的话，就在书里翻找脚注和章节末尾的注解。这本书什么都没有，唯一能为这本书严谨性和正确性做背书的就是书封上写在作者名字旁边的「医学博士」四个字——也就是说，这本书是否有用非常存疑。 不仅如此，越往后读，就越觉得作者是个中医信徒。我不是诋毁中医，可是作者讨论中医的方式完全是在给中医抹黑，一点具有说服力的材料都拿不出来，书中写的全是无从考证的经验。到最后，作者已然大摇大摆地谈起阳性体质和阴性体质，说偏阳性体质的人要多吃阴性食物，阴性体质的人要多吃阳性食物。搞笑的是，作者从未给出阳性体质和阴性体质的准确定义，就连判断标准都没有，只有「阳性体质的人一般……」这种模糊的论述；食物的定义也同样糟糕，甚至有按照颜色划分的标准。装模作样地画了个表之后，先是说黑色、黄色的食物是阳性食物，后来又解释说，咖喱和咖啡是例外、是阴性食物。不知道的以为我在学法语呢。 另外，怎么敢写「诺贝尔奖得主」几个字的？编辑和出版社也是有点神奇。这本书的出版社是天津科学技术出版社。石原结实本人的确是具有合法行医资质的医生，但他并不是诺奖得主，他与诺奖得主的关系，仅仅",
     "source_root_domain": "geedea.pro"
-  },
-  {
-    "title": "Might and Magic VII: For Blood and Honor updated",
-    "url": "https://macsourceports.com/game/mightandmagic7",
-    "date": "2026-12-16T09:15:30Z",
-    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
-    "source_root_domain": "macsourceports.com"
   },
   {
     "title": "Dungeon Keeper updated",
@@ -124,6 +222,13 @@
     "date": "2026-12-16T07:48:02Z",
     "description": "最近斥“巨资”做了一个监控VPS服务商网络情况的网站https://www.hanami.cc/。目前还只是基 […]",
     "source_root_domain": "cheshirex.com"
+  },
+  {
+    "title": "罗振宇：第 12 年",
+    "url": "https://www.hecaitou.com/2026/12/luo-zhenyu-the-twelfth-year.html",
+    "date": "2026-12-16T05:56:08Z",
+    "description": "今年跨年夜，罗振宇要继续完成他的二十年跨年演讲计划，这一次是第 12 场。 一场漫长的旅程过半的时候最为尴尬，有点像是人在五十到六十岁之间。人还站在演讲台上，台下一帮少壮派摩拳擦掌，随时准备拿下首杀，从此一跃而起，最好取而代之。又有一班观众觉得看了十二年一轮回，有些审美疲劳，觉得有些厌倦，觉得自己需要一点新鲜感。 但是六十岁一过，等到退休那天，同样一个人瞬间就变得德高望重、和蔼可亲起来，就算是随口说「豆腐脑得吃甜的」，周围也有一堆人忙不迭掏出小本子赶紧记下来，觉得是珍贵的人生智慧。 罗振宇的跨年演讲正处在这个阶段。 作为一名参加过首届跨年演讲策划会的社会闲散人士，站在持续观察者的角度，我对此有一些个人看法： 半程到冲刺之间是最艰难的时刻，对于体力和意志力的消耗最快也最大。一个二十年计划的头三五年相对来说要容易许多，因为人还有激情，人还有热望，人也还在尝试，一切都是新鲜的，一切结果都出乎预料的。快到一半的时候要撑一撑，把之前的经验和心得拿出来，延续一下之前的成功，这样就可以抵达半程。 过半之后需要换气，因为此前所有的激情、热望、经验、心得都会耗尽，需要某种更为强大的东西支持自己继续走下去",
+    "source_root_domain": "hecaitou.com"
   },
   {
     "title": "New Release: MechCommander 2",
@@ -185,7 +290,7 @@
     "title": "AI 早报 2026-12-16：意法半导体与 AWS 签第二笔数十亿美元协议，供 AI 数据中心激光芯片",
     "url": "https://www.jtxyh.com/daily/2026-12-16/",
     "date": "2026-12-15T16:00:00Z",
-    "description": "2026-12-16 AI 早报，共 25 条动态。意法半导体 12 月 16 日与亚马逊云科技（AWS）签下第二份多年期、数十亿美元的供货协议，为 AI 数据中心光互连供应磷化铟连续波激光芯片。肯塔基、新墨西哥、新罕布什尔、路易斯安那和罗得岛五州总检察长 12 月 16 日在罗得岛联邦法院起诉…",
+    "description": "2026-12-16 AI 早报，共 25 条动态。意法半导体 12 月 16 日与亚马逊云科技（AWS）签下第二份多年期、数十亿美元的供货协议，为 AI 数据中心光互连供应磷化铟连续波激光芯片。罗得岛州、肯塔基州、新墨西哥州和新罕布什尔州的总检察长于 12 月 16 日在罗得岛州联邦地区法院提起诉讼。",
     "source_root_domain": "jtxyh.com"
   },
   {
@@ -210,13 +315,6 @@
     "source_root_domain": "liudon.com"
   },
   {
-    "title": "Dune II updated",
-    "url": "https://macsourceports.com/game/dune2",
-    "date": "2026-12-15T14:25:05Z",
-    "description": "The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261215 of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
     "title": "Goodbye, Douban",
     "url": "https://blog.est.im/2026/stdout-44",
     "date": "2026-12-15T14:07:00Z",
@@ -228,20 +326,6 @@
     "url": "https://macsourceports.com/sourceport/ultimatelemmings",
     "date": "2026-12-15T12:00:38Z",
     "description": "The build of Ultimate Lemmings for the Lemmings series of games has been updated to version v3.2.1 of the project\\n\\nhttps://macsourceports.com/sourceport/ultimatelemmings\\n\\n#macgaming #retrogaming #macOS #ultimatelemmings #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Cannon Fodder updated",
-    "url": "https://macsourceports.com/game/cannonfodder",
-    "date": "2026-12-15T09:22:44Z",
-    "description": "The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261215 of the project",
-    "source_root_domain": "macsourceports.com"
-  },
-  {
-    "title": "Cannon Fodder 2 updated",
-    "url": "https://macsourceports.com/game/cannonfodder2",
-    "date": "2026-12-15T09:22:44Z",
-    "description": "The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261215 of the project",
     "source_root_domain": "macsourceports.com"
   },
   {
@@ -257,6 +341,13 @@
     "date": "2026-12-15T05:41:39Z",
     "description": "给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 原文： X",
     "source_root_domain": "versun.me"
+  },
+  {
+    "title": "那些我曾经喜欢过的音乐",
+    "url": "https://www.hecaitou.com/2026/12/the-music-i-used-to-love.html",
+    "date": "2026-12-15T05:19:05Z",
+    "description": "网易云刚刚发布十年总结，看到自己的榜单时，我陷入了迷惑。比如说，排名第三的这个哥们究竟是谁？再比如我怎么可能如此疯狂地听徐小凤，当时究竟是什么情况？我怎么一点印象都没有了？ 我想了很久，把榜单上的名字一个个点开，一张张专辑回忆。十年真的是一段太长的时间，以至于我根本忘记了十年前的我，或者也可以这样说，我根本不了解那个人。幸运的是，我的记忆随着音乐旋律响起，终于一点点复苏...... 今天的我按照音乐家来找他们的专辑，买 CD，然后一张张从头听到尾。十年前不是这样，十年前我收藏单曲，觉得网易云每天推荐的曲目里有哪一首我喜欢，我就把它收藏起来。既不知道音乐家是谁，也不关心收录在哪一张专辑里。而且，十年前我还有个奇怪的习惯---觉得某一支曲子喜欢，那就点击无限循环播放，可以这么听一个月不换。 排名第三的 DJ OKAWARI 就是那么来的。说实话，看到榜单的时候我是第一次看到这个名字。查看资料我才猛然想起，当初网易有一张歌单，收录了一大堆风格类似的音乐，包括 PianoBoy（高至豪）， 神思者（S.E.N.S.）等等音乐家的作品， DJ OKAWARI 就在其中，而我喜欢的是他的几首曲子，",
+    "source_root_domain": "hecaitou.com"
   },
   {
     "title": "致歉信（2026 年版）",
