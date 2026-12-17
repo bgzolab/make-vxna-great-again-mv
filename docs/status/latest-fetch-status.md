@@ -1,7 +1,7 @@
 ---
 title: Latest Fetch Status
-created: 2026-12-16T22:12:28Z
-modified: 2026-12-16T22:12:28Z
+created: 2026-12-17T04:46:24Z
+modified: 2026-12-17T04:46:24Z
 description: Latest source-level fetch result for the most recent execution.
 tags:
   - ai-notes
@@ -11,11 +11,11 @@ tags:
 
 # Latest Fetch Status
 
-Generated at: 2026-12-16T22:12:28Z
+Generated at: 2026-12-17T04:46:24Z
 
 Total sources: 536
-Successful: 403
-Failed: 133
+Successful: 401
+Failed: 135
 
 | Status | Source | Feed | Origin | Articles | Error |
 | --- | --- | --- | --- | ---: | --- |
@@ -128,6 +128,7 @@ Failed: 133
 | Failed | [#508] V2EX › hekou 写字的地方 | [https://www.hekouwangyutian.com/atom.xml](https://www.hekouwangyutian.com/atom.xml) | [Origin](https://www.v2ex.com/xna/s/508) | 0 | [Errno 101] Network is unreachable |
 | Failed | [#50] V2EX › 码农明明桑 | [https://isming.me/index.xml](https://isming.me/index.xml) | [Origin](https://www.v2ex.com/xna/s/50) | 0 | Client error '403 Forbidden' for url 'https://isming.me/index.xml' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403 |
 | Failed | [#513] V2EX › We Hack Studio | [https://gptkit.eth.limo/rss.xml](https://gptkit.eth.limo/rss.xml) | [Origin](https://www.v2ex.com/xna/s/513) | 0 | Client error '404 Not Found' for url 'https://gptkit.eth.limo/rss.xml' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404 |
+| Failed | [#521] V2EX › devinwang.eth | [https://devinwang.eth.limo/rss.xml](https://devinwang.eth.limo/rss.xml) | [Origin](https://www.v2ex.com/xna/s/521) | 0 | The read operation timed out |
 | Failed | [#528] V2EX › 薇尔薇 | [https://vio.moe/rss.xml](https://vio.moe/rss.xml) | [Origin](https://www.v2ex.com/xna/s/528) | 0 | Client error '403 Forbidden' for url 'https://vio.moe/rss.xml' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403 |
 | Failed | [#529] V2EX › Taober | [https://www.taober.blog/feed.xml](https://www.taober.blog/feed.xml) | [Origin](https://www.v2ex.com/xna/s/529) | 0 | [Errno -2] Name or service not known |
 | Failed | [#532] V2EX › Korbin's Blog | [https://www.vhcffh.com/rss.xml](https://www.vhcffh.com/rss.xml) | [Origin](https://www.v2ex.com/xna/s/532) | 0 | Client error '404 Not Found' for url 'https://www.vhcffh.com/rss.xml' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404 |
@@ -152,6 +153,7 @@ Failed: 133
 | Failed | [#93] V2EX › 🍺 IceBeer | [https://www.icebeer.top/feed/](https://www.icebeer.top/feed/) | [Origin](https://www.v2ex.com/xna/s/93) | 0 | The read operation timed out |
 | Failed | [#97] V2EX › Hyakutake | [https://hi.hyakutake.site/feed](https://hi.hyakutake.site/feed) | [Origin](https://www.v2ex.com/xna/s/97) | 0 | timed out |
 | Failed | [#98] V2EX › macos9.eth | [https://macos9.eth.limo/planet.json](https://macos9.eth.limo/planet.json) | [Origin](https://www.v2ex.com/xna/s/98) | 0 | feed parse error |
+| Failed | 槽边往事 | [https://www.hecaitou.com/feeds/posts/default](https://www.hecaitou.com/feeds/posts/default) | [Origin](https://www.hecaitou.com/) | 0 | Client error '429 Too Many Requests' for url 'https://www.google.com/sorry/index?continue=https://www.hecaitou.com/feeds/posts/default&q=EgQ0sItWGODMjdkGIjBhnQOEYmCIVWsENl_7tAw16An0fOPAe1nd2gcd5icIx0… |
 | Success | [#102] V2EX › Singee's Blog | [https://blog.singee.me/atom.xml](https://blog.singee.me/atom.xml) | [Origin](https://www.v2ex.com/xna/s/102) | 20 | - |
 | Success | [#103] V2EX › Hoopan Blog | [https://blog.hoopan.net/feed](https://blog.hoopan.net/feed) | [Origin](https://www.v2ex.com/xna/s/103) | 10 | - |
 | Success | [#104] V2EX › bGZo’s blog | [https://blog.bgzo.cc/feed.xml](https://blog.bgzo.cc/feed.xml) | [Origin](https://www.v2ex.com/xna/s/104) | 50 | - |
@@ -451,7 +453,6 @@ Failed: 133
 | Success | [#518] V2EX › 滴星 | [https://blog.xu42.com/index.xml](https://blog.xu42.com/index.xml) | [Origin](https://www.v2ex.com/xna/s/518) | 10 | - |
 | Success | [#519] V2EX › 柴郡猫 | [https://www.cheshirex.com/feed](https://www.cheshirex.com/feed) | [Origin](https://www.v2ex.com/xna/s/519) | 10 | - |
 | Success | [#520] V2EX › 乐的博客 | [https://liujiale.me/index.xml](https://liujiale.me/index.xml) | [Origin](https://www.v2ex.com/xna/s/520) | 25 | - |
-| Success | [#521] V2EX › devinwang.eth | [https://devinwang.eth.limo/rss.xml](https://devinwang.eth.limo/rss.xml) | [Origin](https://www.v2ex.com/xna/s/521) | 8 | - |
 | Success | [#522] V2EX › IMLANE | [https://imlane.zhanglintc.co/feed](https://imlane.zhanglintc.co/feed) | [Origin](https://www.v2ex.com/xna/s/522) | 10 | - |
 | Success | [#523] V2EX › 子规入梧桐 | [https://www.lazydaily.cn/atom.xml](https://www.lazydaily.cn/atom.xml) | [Origin](https://www.v2ex.com/xna/s/523) | 24 | - |
 | Success | [#524] V2EX › RustFisher | [https://blog.rustfisher.com/atom.xml](https://blog.rustfisher.com/atom.xml) | [Origin](https://www.v2ex.com/xna/s/524) | 20 | - |
@@ -504,7 +505,7 @@ Failed: 133
 | Success | [#579] V2EX › OnlyTL | [https://onlytl.com/rss.xml](https://onlytl.com/rss.xml) | [Origin](https://www.v2ex.com/xna/s/579) | 20 | - |
 | Success | [#580] V2EX › CWorld Site | [https://cworld0.com/rss.xml](https://cworld0.com/rss.xml) | [Origin](https://www.v2ex.com/xna/s/580) | 39 | - |
 | Success | [#581] V2EX › @柒宇 | [https://blog.qiyuor2.me/rss.xml](https://blog.qiyuor2.me/rss.xml) | [Origin](https://www.v2ex.com/xna/s/581) | 50 | - |
-| Success | [#582] V2EX › Dejavu's Blog | [https://blog.dejavu.moe/index.xml](https://blog.dejavu.moe/index.xml) | [Origin](https://www.v2ex.com/xna/s/582) | 130 | - |
+| Success | [#582] V2EX › Dejavu's Blog | [https://blog.dejavu.moe/index.xml](https://blog.dejavu.moe/index.xml) | [Origin](https://www.v2ex.com/xna/s/582) | 131 | - |
 | Success | [#583] V2EX › Juzisuan | [https://www.juzisuan.com/rss.xml](https://www.juzisuan.com/rss.xml) | [Origin](https://www.v2ex.com/xna/s/583) | 4 | - |
 | Success | [#586] V2EX › 书远见 | [https://bookvision7.com/feed.xml](https://bookvision7.com/feed.xml) | [Origin](https://www.v2ex.com/xna/s/586) | 7 | - |
 | Success | [#587] V2EX › Chenlong's blog | [https://blog.tjdata.site/atom.xml](https://blog.tjdata.site/atom.xml) | [Origin](https://www.v2ex.com/xna/s/587) | 20 | - |
@@ -553,5 +554,4 @@ Failed: 133
 | Success | [#99] V2EX › 自说 Me 话 | [https://isay.me/feed.xml](https://isay.me/feed.xml) | [Origin](https://www.v2ex.com/xna/s/99) | 10 | - |
 | Success | [#9] V2EX › Yet Another Wizard | [https://blog.codinging.com/index.xml](https://blog.codinging.com/index.xml) | [Origin](https://www.v2ex.com/xna/s/9) | 18 | - |
 | Success | 新的原野 | [https://sinyalee.com/blog/?feed=rss2](https://sinyalee.com/blog/?feed=rss2) | [Origin](https://sinyalee.com/blog) | 10 | - |
-| Success | 槽边往事 | [https://www.hecaitou.com/feeds/posts/default](https://www.hecaitou.com/feeds/posts/default) | [Origin](https://www.hecaitou.com/) | 25 | - |
 | Success | 阮一峰的网络日志 | [https://feeds.feedburner.com/ruanyifeng](https://feeds.feedburner.com/ruanyifeng) | [Origin](http://www.ruanyifeng.com/blog/) | 6 | - |

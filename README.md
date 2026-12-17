@@ -27,6 +27,15 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-17 | [homelab：磁盘空间和数据恢复](https://dsx2016.com/homelab-disk-space-and-data-recovery/) | 数据恢复 5t的移动硬盘花了45个小时扫描，终于扫描完毕 一共恢复了1t的视频，但是最核心的视频没有被恢复，还... homelab：磁盘空间和数据恢复 最先出现在 大师兄2016 。 |
+| 2026-12-17 | [New Release: Jump 'n Bump](https://macsourceports.com/game/jumpnbump) | Jump 'n Bump is a 1998 freeware DOS game where up to four bunnies hop around a level trying to land on each other's heads, which squishes the victim i… |
+| 2026-12-17 | [New Release: Warcraft: Orcs & Humans](https://macsourceports.com/game/warcraft) | Warcraft: Orcs & Humans is the first game in the Warcraft series and it definitely reflects the games of the day - namely that the RTS was a relativel… |
+| 2026-12-17 | [Warcraft II: Tides of Darkness updated](https://macsourceports.com/game/warcraft2) | The build of Wargus for Warcraft II: Tides of Darkness has been updated to version 3.3.3-20261216 of the project |
+| 2026-12-17 | [读完《如何掌握金钱的游戏》，我给自己写了一份财富操作手册](https://depp.wang/2026/wealth-day/) | 12 月 8 日，Noah 在 X 上发了一篇长文，叫《如何掌握金钱的游戏》。全文读下来大概要半个小时。我看的时候，发出来还不到十天，页面上的浏览量已经有三千多万了。我也把这篇文章翻译成了中文。 原文 · 中文译文 文章里的投资思路其实跟我以前听过的差不多，比如定期买费率低的指数基金、别借钱炒股。读… |
+| 2026-12-17 | [如何掌握金钱的游戏](https://depp.wang/2026/money-game/) | 这篇文章是我用 Antigravity Gemini 4 Neon(Low) 翻译的。原文是 Noah（@antibearthesis）在 X 上发表的 《How to Master the Game of Money》 。 一页纸，每年一天，用一生去复利。 很多人都有过这样的时刻：某个握着你薪水生… |
+| 2026-12-17 | [UZDoom updated](https://macsourceports.com/sourceport/uzdoom) | The build of UZDoom for the DOOM engine series of games has been updated to version 5.0.4 of the project\n\nhttps://macsourceports.com/sourceport/uzdo… |
+| 2026-12-16 | [科技资讯中文早报｜2026-12-17](https://versun.me/tech-news-daily-2026-12-17) | 值得关注 Google 发布 Gemini Titanium：面向网络防御的前沿模型 |
+| 2026-12-16 | [](https://versun.me/tweet-2133338048528359671) | Muse Video 2 by @AIatMeta is the #1 video model in the world, making Meta the #1 video lab overall. It leads by the largest margin of all the models i… |
 | 2026-12-16 | [空腹力](https://www.geedea.pro/library/2026/kuufuku-wa-naze-ii-ka/) | 我读科普书有个习惯，拿到书会翻到最后几页看有没有写参考文献，没有的话，就在书里翻找脚注和章节末尾的注解。这本书什么都没有，唯一能为这本书严谨性和正确性做背书的就是书封上写在作者名字旁边的「医学博士」四个字——也就是说，这本书是否有用非常存疑。 不仅如此，越往后读，就越觉得作者是个中医信徒。我不是诋毁… |
 | 2026-12-16 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
 | 2026-12-16 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
@@ -213,32 +222,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-10 | [没有爽文，看着好压抑](https://mobius.blog/26450.html) | 这个标题，来自一则“弹幕”。 最近跟别人介绍日剧时，聊到了 2015 年的日剧《问题餐厅》，就想着干脆自己也回 […] |
 | 2026-12-10 | [小路](https://blog.est.im/2026/stderr-36) | 中年人的生活，总是寡淡得那么寻常，偶尔却也能冒出几桩意外。今年就有一次。 小区门口有条排水渠。以往我们沿着它走，最远只到一处公园，打打球，玩一玩。你有没有好奇过，它的源头在哪里，最终又流向何方？ 那阵子，家里闹了几天情绪。记得是个周末，第一缕阳光穿过客厅的落地窗，融化了凝固的空气。我突发奇想：天气这… |
 | 2026-12-10 | [植物](https://fft.im/posts/20261210_%E6%A4%8D%E7%89%A9/) | 植物的生命力 比我旺盛多少 我的两个眼珠 结出名为泪的果实 嚎啕大哭就是硕果累累 我的两排牙齿 就是脑袋的果核 老了之后才吐出来 我的两只耳朵 一组对生叶片 常青而不枯黄 我的一颗心脏 虫蛀过才跳动 生命造就生命 我的一身骨头 取下一截做柴火 便再也长不出新枝桠 |
-| 2026-12-09 | [微调自己](https://diff.im/blog/2026/12/%E5%BE%AE%E8%B0%83%E8%87%AA%E5%B7%B1/) | 以我有限的见识和经历来说，我觉得没有一个群体像基督徒父母这样，那么关注亲子教育。更要命的是，很多时候在一起谈论亲子教育，这群父母大部分时候不是去卷娃、鸡娃（当然私底下也是挺卷的），聚在一起时大多是在学习怎样改变父母自己本身，而不是试图去改变孩子。比如说，让自己更多去接纳、包容孩子，让自己延迟发怒，让… |
-| 2026-12-09 | [科技资讯中文早报｜2026-12-10](https://versun.me/tech-news-daily-2026-12-10) | 值得关注 Claude 上线 async tools：agent 不再为等待工具结果而停摆 |
-| 2026-12-09 | [](https://versun.me/tweet-2130794872730992716) | 谷歌订阅支持第三方 agents 使用了，但仅限于 Ultra 用户，且额度是另算的。家庭组成员也不行，只能是付款人 首批支持名单：Amp, fx, Herems, omp, OpenClaw, OpenCode, Pi 之前非常高调的 T3 反而没有😂 |
-| 2026-12-09 | [历史整洁之道：Clean (Git) History](https://www.geedea.pro/article/clean-history/) | 本文有些大胆地借用了 鲍勃大叔 1 的 Clean 系列书籍的标题，我想写的是如何在单人开发以及团队开发的过程中保持 Git 历史的可读性，本文也从较底层的视角讲解了分支及相关概念——也就是那些实用但学校里根本不教的东西，学校「跟上时代」的方式就是让学生乱写提示词、像老虎机一样用文生图模型快速 剽窃… |
-| 2026-12-09 | [AI 早报 2026-12-10：Rivian 展示与 Uber 合作的 D2 无人驾驶出租车，计划 2028 年上线](https://www.jtxyh.com/daily/2026-12-10/) | 2026-12-10 AI 早报，共 27 条动态。Rivian 在 12 月 9 日的 Autonomy & AI Day 展示了基于 R2 平台的 D2，计划于 2028 年通过 Uber 网络提供无人驾驶出行服务。路透社 12 月 10 日援引知情人士称，DeepSeek 正考虑以约 2500… |
-| 2026-12-09 | [Sega Saturn 游戏：仙剑奇侠传](https://springwood.me/saturn-sword-and-fairy/) | （摘要）Sega Saturn 版的仙剑，2D头像经过重新绘制，其他内容与 Windows 版基本一致，但可以在 macOS 上用模拟器稳定地运行，这是优点。本次玩时在最后发生了一点小意外。 |
-| 2026-12-09 | [博客 About Me 页更新](https://blog.solazy.me/20261209/) | 今天难得更新了一下博客的固定页面 |
-| 2026-12-09 | [](https://versun.me/tweet-2130623889340580211) | Little Snitch 7 这次升级好大，特别是 AI 分析功能，不用再抓瞎某个链接是干嘛用的了 |
-| 2026-12-09 | [重要数据怎么在云端做加密冷备：聊聊 restic 与 Arklet](https://atbug.com/encrypted-cold-backup-with-restic-and-arklet/) | TL;DR 重要数据做多副本与云端冷备，绕不开性价比和加密安全，可以用开源 restic 打底，再配合 Arklet 省掉日常维护。 重要数据上云，绕不开性价比与安全 电脑里真正丢不起的东西，往往只占硬盘很小一块空间：几年的笔记、证件扫描件、家庭照片、未推送的代码和配置文件。装系统可以重来，软件可以… |
-| 2026-12-09 | [请用力蹬](https://hux.ink/posts/lao-deng/) | 前两天在一位博友的评论区吐槽，天天在 WorkBuddy 白嫖领积分，实际上就是在做空 AI 产业链。我等韭菜 7 月份以来亏得不要不要的，在座的各位都有一定责任。 这两天又琢磨了一下，好像不对，我应该感谢在座的各位白嫖党才是。 虽说咱们在白嫖，但平台可是实打实地在花钱。积分可以凭空发放，算力可不是… |
-| 2026-12-09 | [](https://versun.me/tweet-2130546292451607036) | 让 Neon 删减代码，预估的删减行数还挺准的 |
-| 2026-12-09 | [homelab：win 部署 app的静态web到pve ubuntu server](https://dsx2016.com/homelab-deploying-a-static-web-app-on-pve-ubuntu-server-with-windows/) | web网站 在迁移docker服务到pve迷你小主机后 剩下的还有web网站，平时自己用react nativ... homelab：win 部署 app的静态web到pve ubuntu server 最先出现在 大师兄2016 。 |
-| 2026-12-09 | [使用微信输入法 AI 录音笔配合 AI 处理会议记录](https://www.shiguopeng.cn/posts/2026120913/) | 这套用法已经深度用了大几十场会议：开会时直接开电脑端微信输入法自带的 AI 录音笔 录全程，散会后直接把生成的总结页截图丢给 Agent 接着干活。相比以前对着飞书纪要再自己重新讲给 AI 听，省事得多，信息损耗也小得多。 以前的问题 以前开完会，要么靠回忆，要么对着一大坨飞书会议纪要，再把背景和重… |
-| 2026-12-09 | [保持乐观并且耐心](https://www.hecaitou.com/2026/12/on-staying-optimistic-and-patient.html) | 我本来是个毫无耐心的人，不能怪我，完全是生理原因。任何人和事只要稍有延迟，我就会觉得沿着脊柱两侧有两条火舌窜起，一直向上延烧，「轰」地一声撞击后脑，然后脑袋就会发麻，太阳穴「突突」地跳个不停。 但我现在有了耐心，全都仰赖读者训练和栽培。 一般来说，我向朋友推荐什么餐厅，我内心都希望他们今晚就去。我向… |
-| 2026-12-09 | [homelab：迁移win docker 开源应用 Homepage、Navidrome、Jellyfin](https://dsx2016.com/migrating-open-source-applications-to-a-home-lab-win-docker-based-hosting-of-homepage-navidrome/) | 第二次迁移 第一批迁移保证日常的业务正常运行 第二批迁移预备日常的娱乐方式，比如听音乐和看电影 所以迁移 Na... homelab：迁移win docker 开源应用 Homepage、Navidrome、Jellyfin 最先出现在 大师兄2016 。 |
-| 2026-12-09 | [homelab：迁移win docker部分应用到迷你主机pve的ubuntu server](https://dsx2016.com/migrating-windows-docker-components-from-my-homelab-to-an-ubuntu-server-mini-pc-running-pve/) | 几个问题 迷你小主机安装pve后，一直闲置在，现在冬天来了，温度在0度左右，所以完全不用考虑散热问题 把pve... homelab：迁移win docker部分应用到迷你主机pve的ubuntu server 最先出现在 大师兄2016 。 |
-| 2026-12-09 | [博客装修记：也谈站点备份](https://blog.mfwt.top/index.php/archives/1796/) | 自从年初站点因为Cloudcone进勒索而掉线且数据全丢之后，备份的重要性和必要性，应该也没有什么值得再去想的了：如果没有备份，两年以来书写的内容早就灰飞烟灭了。在那之后，笔者断断续续地给备份系... |
-| 2026-12-09 | [k8s 上微服务滚动更新Nacos优雅下线服务](https://199604.com/3772) | k8s 上微服务滚动更新Nacos优雅下线服务 记录时间：2026-12-09 环境：Kubernetes + […] |
-| 2026-12-09 | [以爱之名捆绑恶](https://mobius.blog/26442.html) | 先说一个新闻：之前，杭州举办了免费给流浪狗发放过冬暖窝的活动，还有明星为其站台，呼吁以公益之名，为杭州市内的流 […] |
-| 2026-12-09 | [一部关不上门的电梯](https://www.dufengyan.com/elevator-overload/) | 电梯超载，下去一个人就行。可最后下去的，偏偏是那个讲道理的人。 |
-| 2026-12-09 | [Atlantis Evolution updated](https://macsourceports.com/game/atlantis4) | The build of Atlantis Native for Atlantis Evolution has been updated to version 1.0.3 of the project |
-| 2026-12-09 | [Atlantis II updated](https://macsourceports.com/game/atlantis2) | The build of Atlantis Native for Atlantis II has been updated to version 1.0.3 of the project |
-| 2026-12-09 | [Atlantis III: The New World updated](https://macsourceports.com/game/atlantis3) | The build of Atlantis Native for Atlantis III: The New World has been updated to version 1.0.3 of the project |
-| 2026-12-09 | [Atlantis: The Lost Tales updated](https://macsourceports.com/game/atlantis) | The build of Atlantis Native for Atlantis: The Lost Tales has been updated to version 1.0.3 of the project |
-| 2026-12-09 | [Memos #2026-12-08](https://blog.itaober.com/memos/memo_20261208012651_a0pvxs) | 09:31 我挺敏感的，但表达自己的真实情感比较困难，会有羞耻感。 所以现在会假装钝感一些，让自己看着无所谓来体现自己的成熟。 21:47 周菲戈版的《Simon》太顶级了！ https://b23.tv/Ywipawg |
-| 2026-12-09 | [用 AI Agent 造一台 4 位红石计算机](https://www.bmpi.dev/dev/redstone-computer-museum/) | 记录在原版 Minecraft 中通过多 Agent 分阶段设计、验证并封装一台 28.6 万格步入式 4 位红石计算机博物馆的过程，以及留在 Domain Harness 里的工程检查。 |
 
 ## Vibe Coding
 
