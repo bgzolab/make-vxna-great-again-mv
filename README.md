@@ -27,6 +27,8 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-17 | [Toots 448 2026 Nov.29 - Dec.5](https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261205/) | 「躲着龙走。」 |
+| 2026-12-17 | [最近惦念 20261120](https://z.arlmy.me/posts/TILs/thoughts/20261120_Recently/) | 「反走进化论。」 |
 | 2026-12-17 | [Ambermoon updated](https://macsourceports.com/game/ambermoon) | The build of Ambermoon.net for Ambermoon has been updated to version v1.17.1 of the project |
 | 2026-12-17 | [好好的你查他干什么玩意呢](https://mobius.blog/26793.html) | 跟一个人聊天，他对美国国会调查黄仁勋这件事非常恼火，因为调查得越深入，他在山顶接盘的英伟达就跌得越惨。 我反问 […] |
 | 2026-12-17 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
@@ -52,6 +54,8 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-16 | [科技资讯中文早报｜2026-12-17](https://versun.me/tech-news-daily-2026-12-17) | 值得关注 Google 发布 Gemini Titanium：面向网络防御的前沿模型 |
 | 2026-12-16 | [](https://versun.me/tweet-2133338048528359671) | Muse Video 2 by @AIatMeta is the #1 video model in the world, making Meta the #1 video lab overall. It leads by the largest margin of all the models i… |
 | 2026-12-16 | [空腹力](https://www.geedea.pro/library/2026/kuufuku-wa-naze-ii-ka/) | 我读科普书有个习惯，拿到书会翻到最后几页看有没有写参考文献，没有的话，就在书里翻找脚注和章节末尾的注解。这本书什么都没有，唯一能为这本书严谨性和正确性做背书的就是书封上写在作者名字旁边的「医学博士」四个字——也就是说，这本书是否有用非常存疑。 不仅如此，越往后读，就越觉得作者是个中医信徒。我不是诋毁… |
+| 2026-12-16 | [AI 早报 2026-12-17：美光投资 250 亿美元在纽约建首个美国 HBM 先进封装基地，2031 年投产](https://www.jtxyh.com/daily/2026-12-17/) | 2026-12-17 AI 早报，共 27 条动态。美光 12 月 17 日宣布投资 250 亿美元，在纽约州马西建设其首个美国高带宽内存（HBM）先进封装基地，支持 2031 年起生产 HBM。英伟达股价 12 月 17 日美股早盘一度上涨 8.6% 至 133.86 美元，《巴伦周刊》随后报道涨… |
+| 2026-12-16 | [3D 电影的退场](https://blog.solazy.me/20261216/) | 今天想聊聊这几年突然从商业电影上消失的 3D |
 | 2026-12-16 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-16 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
 | 2026-12-16 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of ioquake3 for Quake III: Arena has been updated to the latest code of the project |
