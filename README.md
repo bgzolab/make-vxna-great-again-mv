@@ -27,6 +27,10 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-18 | [2026游戏短评](https://elmagnifico.tech/2026/12/19/Game-Comment7/) | Foreword 又到了一年一度短评环节，今年玩了很多挂机游戏、还有一些搜打撤类型的游戏 Steam 自建的 2026 年游戏回顾： https://store.steampowered.com/replay/76561198094167163/2026 和去年比差不少。今年 Replay 记到 1… |
+| 2026-12-18 | [New Release: C-Dogs](https://macsourceports.com/game/cdogs) | C-Dogs is a freeware DOS top-down shooter by Ronny Wester, the sequel to his Cyberdogs . You run and gun through mission-based campaigns, either solo… |
+| 2026-12-18 | [New Release: Dink Smallwood](https://macsourceports.com/game/dinksmallwood) | Dink Smallwood is a top-down action RPG starring a pig farmer whose house burns down, sending him off to stop an evil cult and save the kingdom. It pl… |
+| 2026-12-18 | [New Release: Supaplex](https://macsourceports.com/game/supaplex) | SUPA. PLEX. SUPA. PLEX. SUPA- Sorry, old habit. Supaplex is a Boulder Dash clone with a computer theme: you play Murphy, a red ball who eats through c… |
 | 2026-12-18 | [我不喜欢](https://hux.ink/posts/what-i-dislike/) | 常言道「听其言，观其行」，但有些人甚至用不着去「观其行」，单是在言语层面，就已经做不到前后一致了。 今天一业务线同事找我领导，也把我喊了过去。大意是公司让她牵头一家子公司的业务拓展，她手里有一些可以撮合的业务和资源。 对方开篇先来了一句：「其实我个人是不在乎业务提成激励的」。紧接着便噼里啪啦说了一大… |
 | 2026-12-18 | [活在现实之外的一个我](https://www.geedea.pro/article/detached-from-reality/) | 换了新工作，和同事熟悉的时候，自然会被问到关于生活和爱好的问题。我其实不太喜欢这些问题，因为我总是不知道怎么回答，我真实的爱好很难用一两句话讲清楚，最后的结果就是，我不打游戏、不喜欢运动，好像没什么生活。其实我打游戏，也运动，但我为什么就是讲不出来呢？ 从小以来，我就感到身边人无法理解我的想法。我记… |
 | 2026-12-18 | [homelab：停止liunx shellclash改为pve openwrt](https://dsx2016.com/homelab-switching-from-linux-shellclash-to-pve-openwrt/) | shellclash 如果只有几个docker compose或者简单的应用服务，可以使用shellclash... homelab：停止liunx shellclash改为pve openwrt 最先出现在 大师兄2016 。 |
