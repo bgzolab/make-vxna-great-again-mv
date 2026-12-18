@@ -27,6 +27,11 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-18 | [2026.12.17](https://www.justzht.com/2026-12-17/) | 两周前买了辆卡宴，于是在短暂的时间里，我在 DMV 名下注册的车辆有四辆了：一辆 718 Cayman，一辆 Expedition EL XLT，一辆 525i，一 |
+| 2026-12-18 | [工作好几年了，还是不知道自己想干什么](https://www.linggandianbo.com/newsletter-144/) | 30 岁的迷茫、闲散的野心、AI 的本事与局限，以及提问的艺术｜灵感电波 #144 |
+| 2026-12-18 | [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html) | 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样… |
+| 2026-12-18 | [Memos #2026-12-17](https://blog.itaober.com/memos/memo_20261217115230_u43q2w) | 19:52 珍惜现在还能一起打游戏的朋友。 |
+| 2026-12-17 | [科技资讯中文早报｜2026-12-18](https://versun.me/tech-news-daily-2026-12-18) | 值得关注 企业级 AI 进入零数据保留时代：Anthropic 与 Vercel 同日推出 ZDR 产品 |
 | 2026-12-17 | [Toots 448 2026 Nov.29 - Dec.5](https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261205/) | 「躲着龙走。」 |
 | 2026-12-17 | [最近惦念 20261120](https://z.arlmy.me/posts/TILs/thoughts/20261120_Recently/) | 「反走进化论。」 |
 | 2026-12-17 | [Ambermoon updated](https://macsourceports.com/game/ambermoon) | The build of Ambermoon.net for Ambermoon has been updated to version v1.17.1 of the project |
@@ -214,28 +219,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-11 | [](https://versun.me/tweet-2131195665795723689) | Introducing mote, a tiny token-frugal agent that’s 2,300 lines of Python. Mote runs Gumroad, from customer support to product development and finance.… |
 | 2026-12-11 | [下一个三年，要学什么？](https://www.linggandianbo.com/newsletter-143/) | 一个做了三年的计时器、一门读了六年的数学，还有三篇关于我们该如何过日子的文章｜灵感电波 #143 |
 | 2026-12-11 | [从三门问题说起，有了新信息，要不要改主意？](https://depp.wang/2026/monty-hall-problem/) | 之前在微信视频号刷到一个电影片段，讲的是「三门问题」。当时看完就收藏了。今天又翻出来，想弄清楚一件事：为什么明明只剩 |
-| 2026-12-10 | [科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html) | 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔… |
-| 2026-12-10 | [科技资讯中文早报｜2026-12-11](https://versun.me/tech-news-daily-2026-12-11) | 值得关注 Python 高速 JSON 库 orjson 曝出未修复严重漏洞，可执行任意代码；Trail of Bits 发布临时 fork Trail of Bits 与 OpenAI 各自独立发现 orjson 的多个漏洞：序列化不可信数据可实现任意代码执行，反序列化缓存中毒可篡改解析结果（演示… |
-| 2026-12-10 | [Gothic II updated](https://macsourceports.com/game/gothic2) | The build of OpenGothic for Gothic II has been updated to version v0.99 of the project |
-| 2026-12-10 | [记一次博客深度潜伏黑产劫持（Googlebot Cloaking）排查与清剿全记录](https://www.quji.org/archives/9015?pk_campaign=feed&pk_kwd=%25e8%25ae%25b0%25e4%25b8%2580%25e6%25ac%25a1%25e5%258d%259a%25e5%25ae%25a2%25e6%25b7%25b1%25e5%25ba%25a6%25e6%25bd%259c%25e4%25bc%258f%25e9%25bb%2591%25e4%25ba%25a7%25e5%258a%25ab%25e6%258c%2581%25ef%25bc%2588googlebot-cloaking%25ef%25bc%2589%25e6%258e%2592%25e6%259f%25a5%25e4%25b8%258e%25e6%25b8%2585%25e5%2589%25bf) | 这个黑产特别恶心，也是我粗心大意了，这位黑子没有对我的博客进行任何的可见的破坏，我就一直更新博客文章内容，并没 […] |
-| 2026-12-10 | [重要的问题](https://mazzzystar.com/important-questions) | 这是我在 2025 年 11 月写的旧文 ， 发布在公众号上不久我就删掉了<span |
-| 2026-12-10 | [AI 早报 2026-12-11：Nscale 与 Anyscale 终止 16.5 亿美元收购协议，转向战略合作](https://www.jtxyh.com/daily/2026-12-11/) | 2026-12-11 AI 早报，共 15 条动态。Nscale 和 Anyscale 12 月 9 日宣布终止 7 月公布的收购协议，改为战略合作。Black Forest Labs 12 月 10 日宣布收购 mimic robotics。Anthropic 12 月 10 日更新风险报告，将自… |
-| 2026-12-10 | [Memos: 这年头，吃点利息不容易](https://blog.yasking.org/a/1796915277) | 借助 AI 可真方便。 微众银行理财页面上展示的年化收益率有 2.x%、3.x%，我把收益截图、转入转出记录和最终余额发给 ChatGPT 和 … |
-| 2026-12-10 | [别再推荐酸菜鱼了](https://blog.solazy.me/20261210/) | 今天想聊聊去一个饭店吃饭的必经环节 —— 点菜 |
-| 2026-12-10 | [朋友一起创业到底该怎么分配股权？](https://koukyo.site/posts/startup-equity-split/) | 家里亲戚问能不能拿自家商铺免租金跟朋友入个股，我赶紧劝他别干。一个出钱一个出力，股份到底怎么分才不至于赚了嫌少、亏了翻脸？ |
-| 2026-12-10 | [](https://versun.me/tweet-2131021505295450215) | 我突然发现， 我在上海已经快10年了， 我在现在的公司已经工作快7年了， 我也太无聊了吧！怎么会这么无聊！ |
-| 2026-12-10 | [use billion context to compress context](https://blog.mkacg.com/2026/12/10/use-billion-context-to-compress-context/) | 最近发现了一个不错的项目，叫 billion-context ，作用是压缩上下文，并且还能在必要时刻自动解压缩之前的内容，使用起来能始终把上下文使用压在 17% |
-| 2026-12-10 | [Lemmings updated](https://macsourceports.com/game/lemmings) | The build of Ultimate Lemmings for Lemmings has been updated to version v3.1 of the project |
-| 2026-12-10 | [告别 iCloud 2TB：用开源 restic 给 Mac 做加密冷备的完整实践](https://atbug.com/restic-encrypted-cold-backup-macos-guide/) | TL;DR 重要数据做多副本与云端冷备，绕不开性价比和加密安全，用开源 restic 可以在 macOS 上搭出完整的加密冷备方案。 重要数据上云，绕不开性价比与安全 电脑里真正丢不起的东西，往往只占硬盘很小一块空间：几年的笔记、证件扫描件、家庭照片、未推送的代码和本地配置文件。装系统可以重来，软件… |
-| 2026-12-10 | [Plants vs. Zombies updated](https://macsourceports.com/game/pvz) | The build of PvZ Portable for Plants vs. Zombies has been updated to version 0.3.2 of the project |
-| 2026-12-10 | [homelab:设置strata无审查版本SC117/Qwen4-35B-A3B-abliterated-Strata](https://dsx2016.com/homelab-setting-up-the-uncensored-strata-model-sc117-qwen4-35b-a3b-abliterated-strata/) | 无审查版本 本地大模型。本地ai说的最多的是可以免费使用，不需要昂贵的付费api 但用的最多的就两类，一类是公... homelab:设置strata无审查版本SC117/Qwen4-35B-A3B-abliterated-Strata 最先出现在 大师兄2016 。 |
-| 2026-12-10 | [无题-2026年12月10日](https://banzhuanriji.com/blog/2026-12-10.html) | AI是开发界的智子吗？我不排除有人做计算机界的基础研究。我的意思是，程序界的智子。大家似乎被封锁了开发的思维，重复的在老产品的地基上筑高台。AI 会不会成为软件开发领域的智子？它没有阻止人类写代... |
-| 2026-12-10 | [代发：我的「囤积狂」母亲](https://www.hecaitou.com/2026/12/guest-post-my-hoarder-mom.html) | 在《 望风而起，此念依依 》一文里出现的那位老友，今天找到我，想让我帮他发布一下悼念母亲的文章，因为除了我这里，他也没有别的什么渠道去发布。而他多年来在英文报纸做事，极少写中文，因此他先写用英文写了一篇，然后又自己翻译为中文。我看过之后，经得他的同意，做了一些文辞上的修改，以更符合中文的表达方式。… |
-| 2026-12-10 | [MQTT Pilot：我做了一个桌面 MQTT 调试工具](http://onlytl.com/archives/tuTOvuCX) | MQTT Pilot：我做了一个桌面 MQTT 调试工具 平时做 IoT 相关的开发，调 MQTT 用得最多的还是 MQTTX。单连一两个 Broker、发几条测试报文，确实挺顺手。不过项目一旦多起来，有些地方用着就开始别扭了： 同一个项目里有开发、测试、生产好几个 Broker，连接列表一长就只能… |
-| 2026-12-10 | [](https://versun.me/tweet-2130872633025806679) | 这款肉松面包相当好吃！ |
-| 2026-12-10 | [没有爽文，看着好压抑](https://mobius.blog/26450.html) | 这个标题，来自一则“弹幕”。 最近跟别人介绍日剧时，聊到了 2015 年的日剧《问题餐厅》，就想着干脆自己也回 […] |
-| 2026-12-10 | [小路](https://blog.est.im/2026/stderr-36) | 中年人的生活，总是寡淡得那么寻常，偶尔却也能冒出几桩意外。今年就有一次。 小区门口有条排水渠。以往我们沿着它走，最远只到一处公园，打打球，玩一玩。你有没有好奇过，它的源头在哪里，最终又流向何方？ 那阵子，家里闹了几天情绪。记得是个周末，第一缕阳光穿过客厅的落地窗，融化了凝固的空气。我突发奇想：天气这… |
-| 2026-12-10 | [植物](https://fft.im/posts/20261210_%E6%A4%8D%E7%89%A9/) | 植物的生命力 比我旺盛多少 我的两个眼珠 结出名为泪的果实 嚎啕大哭就是硕果累累 我的两排牙齿 就是脑袋的果核 老了之后才吐出来 我的两只耳朵 一组对生叶片 常青而不枯黄 我的一颗心脏 虫蛀过才跳动 生命造就生命 我的一身骨头 取下一截做柴火 便再也长不出新枝桠 |
 
 ## Vibe Coding
 
