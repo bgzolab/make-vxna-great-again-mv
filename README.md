@@ -27,6 +27,12 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-18 | [我不喜欢](https://hux.ink/posts/what-i-dislike/) | 常言道「听其言，观其行」，但有些人甚至用不着去「观其行」，单是在言语层面，就已经做不到前后一致了。 今天一业务线同事找我领导，也把我喊了过去。大意是公司让她牵头一家子公司的业务拓展，她手里有一些可以撮合的业务和资源。 对方开篇先来了一句：「其实我个人是不在乎业务提成激励的」。紧接着便噼里啪啦说了一大… |
+| 2026-12-18 | [活在现实之外的一个我](https://www.geedea.pro/article/detached-from-reality/) | 换了新工作，和同事熟悉的时候，自然会被问到关于生活和爱好的问题。我其实不太喜欢这些问题，因为我总是不知道怎么回答，我真实的爱好很难用一两句话讲清楚，最后的结果就是，我不打游戏、不喜欢运动，好像没什么生活。其实我打游戏，也运动，但我为什么就是讲不出来呢？ 从小以来，我就感到身边人无法理解我的想法。我记… |
+| 2026-12-18 | [homelab：停止liunx shellclash改为pve openwrt](https://dsx2016.com/homelab-switching-from-linux-shellclash-to-pve-openwrt/) | shellclash 如果只有几个docker compose或者简单的应用服务，可以使用shellclash... homelab：停止liunx shellclash改为pve openwrt 最先出现在 大师兄2016 。 |
+| 2026-12-18 | [](https://versun.me/tweet-2133886777589153855) | 给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 — Versun 给邮件加了 AI 功能了，下周应该就能发版了😎 如果我儿子周末乖的话，周日就可以🥲 原文： X |
+| 2026-12-18 | [Kind Words Are a Cornerstone of Civilization](https://victor42.eth.limo/post-en/human-warmth-in-ai-era/) | During a routine hospital checkup, the phlebotomist had such a deft touch that I did not feel the needle go in at all, so I paid her a quick complimen… |
+| 2026-12-18 | [嘴甜是文明的一块基石](https://victor42.eth.limo/post/human-warmth-in-ai-era/) | 在医院例行体检抽血，抽血护士手艺好啊，针扎进去一点感觉都没有，就顺便夸了她一句。她也百忙中干脆利落回我一句那就好，然后继续招呼下一个。 中国的文化里崇尚嘴甜的人有好命，然而多数人把嘴甜的定义给理解歪了，认为那是一种任何事情都能强行夸到对方喜笑颜开的本事。 这有点像商业界推崇的所谓顶级销售能力，能把洗… |
 | 2026-12-18 | [用 AI 服务客户，最打动人的卖点是什么](https://wenfeixiang.com/2026/12/the-most-touching-selling-point-of-serving-customers-with-ai/) | 做 AI 服务，最值钱的卖点真不是“效率高”⚠️ 做乙方的都懂这种时刻👇 周五下午五点半，方案定稿前30分钟。 […] |
 | 2026-12-18 | [](https://versun.me/tweet-2133851915360567305) | 总算在自己的邮件客户端里实现了“隐私报告”功能 原文： X |
 | 2026-12-18 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261218 of the project |
@@ -46,7 +52,9 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-17 | [科技资讯中文早报｜2026-12-18](https://versun.me/tech-news-daily-2026-12-18) | 值得关注 企业级 AI 进入零数据保留时代：Anthropic 与 Vercel 同日推出 ZDR 产品 |
 | 2026-12-17 | [Toots 448 2026 Nov.29 - Dec.5](https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261205/) | 「躲着龙走。」 |
 | 2026-12-17 | [最近惦念 20261120](https://z.arlmy.me/posts/TILs/thoughts/20261120_Recently/) | 「反走进化论。」 |
+| 2026-12-17 | [AI 早报 2026-12-18：Anthropic 开放公测：Claude 开发商可向合格客户提供零数据保留](https://www.jtxyh.com/daily/2026-12-18/) | 2026-12-18 AI 早报，共 23 条动态。Anthropic 开始公测面向终端客户的 Enterprise Frontier Safeguards（EFS）。IREN 12 月 18 日表示，公用事业合作方已确认，公司在德州的四个项目被纳入电网运营商 ERCOT 的 Batch Zero… |
 | 2026-12-17 | [逆向UU远程的会员锁](https://elmagnifico.tech/2026/12/18/UU-Remote-Unlock/) | Foreword UU远程好好的也开始收费了，原来串流能用的帧率、码率都给限制了。网上一堆UU收费了，拿什么替代，我是懒得弄以前那一套Moon，虽然也能用，但是UU确实更方便一些，我随便换台机器，扫个码立马就能连了。 我家里两台机器，一台主控一台被控，P2P直连，又不需要你中转。帧率高一点，码率大一… |
+| 2026-12-17 | [影视作品的除名与连坐](https://blog.solazy.me/20261217/) | 今天聊聊日常很少涉及到的新闻 |
 | 2026-12-17 | [Ambermoon updated](https://macsourceports.com/game/ambermoon) | The build of Ambermoon.net for Ambermoon has been updated to version v1.17.1 of the project |
 | 2026-12-17 | [好好的你查他干什么玩意呢](https://mobius.blog/26793.html) | 跟一个人聊天，他对美国国会调查黄仁勋这件事非常恼火，因为调查得越深入，他在山顶接盘的英伟达就跌得越惨。 我反问 […] |
 | 2026-12-17 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |

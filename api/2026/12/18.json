@@ -1,5 +1,47 @@
 [
   {
+    "title": "我不喜欢",
+    "url": "https://hux.ink/posts/what-i-dislike/",
+    "date": "2026-12-18T15:16:45Z",
+    "description": "常言道「听其言，观其行」，但有些人甚至用不着去「观其行」，单是在言语层面，就已经做不到前后一致了。 今天一业务线同事找我领导，也把我喊了过去。大意是公司让她牵头一家子公司的业务拓展，她手里有一些可以撮合的业务和资源。 对方开篇先来了一句：「其实我个人是不在乎业务提成激励的」。紧接着便噼里啪啦说了一大堆，中心思想无外乎几个：我能拿多少？按什么标准拿？什么时候能拿？同行一般拿多少？顺带还诉苦，导业务有多么不容易。 前脚才表明自己不在乎，后脚就开始仔仔细细算收益。两种截然不同的态度出现在同一段话里，中间毫无过渡，听得我甚是割裂。我都有些不知道该如何理解前面那句「不在乎」了。倘若真的不在乎，大可但行好事，莫问前程。倘若在乎，直接省去那句铺垫，似乎也丝毫不影响沟通。 都是牛马，为公司创造了价值，希望从中获得相应收益，本就合情合理。公司得业务，个人得激励，本就是双赢皆大欢喜的事。公司设立激励机制，初衷正是让公司和个人都能从业务增长中受益。既然如此，大大方方坐下来谈就好，何必在开口之前，非得先声明自己是个不在乎眼前利益的人。 谈钱又不是什么丢人的事。 明明很在意，却非要摆出一副不计较的姿态。仿佛直接",
+    "source_root_domain": "hux.ink"
+  },
+  {
+    "title": "活在现实之外的一个我",
+    "url": "https://www.geedea.pro/article/detached-from-reality/",
+    "date": "2026-12-18T15:14:06Z",
+    "description": "换了新工作，和同事熟悉的时候，自然会被问到关于生活和爱好的问题。我其实不太喜欢这些问题，因为我总是不知道怎么回答，我真实的爱好很难用一两句话讲清楚，最后的结果就是，我不打游戏、不喜欢运动，好像没什么生活。其实我打游戏，也运动，但我为什么就是讲不出来呢？ 从小以来，我就感到身边人无法理解我的想法。我记得我初中的时候要我的父母给我买了两本书，都是 Jon Duckett 写的，一本是《HTML and CSS: Design and Build Websites》，另一本是《JavaScript and jQuery: Interactive Front-End Web Development》（我记得中文版的装帧是线装，总之很精美，内页设计也很棒）。我的编程启蒙虽然是我小学在互联网上胡乱捣鼓学来的易语言 1 ，但从小最熟悉的还是 Web——以至于后来在高中，班级齐唱歌曲的时候，是我通过浏览器控制台修改样式，把网页播放器上的歌词放大，才能让全班在投屏上看清歌词。不过大家似乎没什么反应，我想同学不知道应该作何感想，甚至觉得这个人有些奇怪，毕竟我的言行一直不容易让同龄人理解。初中我因为公开性取",
+    "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "homelab：停止liunx shellclash改为pve openwrt",
+    "url": "https://dsx2016.com/homelab-switching-from-linux-shellclash-to-pve-openwrt/",
+    "date": "2026-12-18T14:45:54Z",
+    "description": "shellclash 如果只有几个docker compose或者简单的应用服务，可以使用shellclash... homelab：停止liunx shellclash改为pve openwrt 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2133886777589153855",
+    "date": "2026-12-18T11:27:08Z",
+    "description": "给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 — Versun 给邮件加了 AI 功能了，下周应该就能发版了😎 如果我儿子周末乖的话，周日就可以🥲 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Kind Words Are a Cornerstone of Civilization",
+    "url": "https://victor42.eth.limo/post-en/human-warmth-in-ai-era/",
+    "date": "2026-12-18T10:38:00Z",
+    "description": "During a routine hospital checkup, the phlebotomist had such a deft touch that I did not feel the needle go in at all, so I paid her a quick compliment. Without missing a beat in her busy routine, she replied crisply, “Good to hear,” and moved on to the next patient. Chinese culture holds that people with a sweet tongue are blessed with good fortune, yet most people have twisted the definition, assuming it means the knack for forcing a compliment out of anything until the other person is beaming",
+    "source_root_domain": "eth.limo"
+  },
+  {
+    "title": "嘴甜是文明的一块基石",
+    "url": "https://victor42.eth.limo/post/human-warmth-in-ai-era/",
+    "date": "2026-12-18T10:38:00Z",
+    "description": "在医院例行体检抽血，抽血护士手艺好啊，针扎进去一点感觉都没有，就顺便夸了她一句。她也百忙中干脆利落回我一句那就好，然后继续招呼下一个。 中国的文化里崇尚嘴甜的人有好命，然而多数人把嘴甜的定义给理解歪了，认为那是一种任何事情都能强行夸到对方喜笑颜开的本事。 这有点像商业界推崇的所谓顶级销售能力，能把洗发水卖给和尚，把拐推销给健全人，还顺带收了人家自行车。两者本质相同，是一种政治说服力。 我天天用这些谄媚的AI，太了解这是一种什么样的本事了。当你有所图，对方又不怎么聪明时，这个方法是管用的，至少短时间内管用。 我以前的同学和同事当中也有这样的人，很佩服他的口才和应变能力，什么人都能夸，上级夸，同级夸，句句不带重样。每次他施展这个本事，几个同事一起进的电梯，出来个个都笑呵呵的。大家开心，不是接受了他的夸赞，而是被他这行为逗乐了。 如果需要，人确实可以去练习掌握这种本事。只是要清楚，它是一种手段，不是人格本身。 真正的嘴甜，是一种基于事实的善意判断。那是你真实注意到了他人值得称赞之处，给出真诚的评价，完成了一次友善的互动，给双方平淡的一天各自带来了一点点好心情。不需要经过复杂的思考，编造出什么",
+    "source_root_domain": "eth.limo"
+  },
+  {
     "title": "用 AI 服务客户，最打动人的卖点是什么",
     "url": "https://wenfeixiang.com/2026/12/the-most-touching-selling-point-of-serving-customers-with-ai/",
     "date": "2026-12-18T10:20:35Z",
@@ -133,11 +175,25 @@
     "source_root_domain": "arlmy.me"
   },
   {
+    "title": "AI 早报 2026-12-18：Anthropic 开放公测：Claude 开发商可向合格客户提供零数据保留",
+    "url": "https://www.jtxyh.com/daily/2026-12-18/",
+    "date": "2026-12-17T16:00:00Z",
+    "description": "2026-12-18 AI 早报，共 23 条动态。Anthropic 开始公测面向终端客户的 Enterprise Frontier Safeguards（EFS）。IREN 12 月 18 日表示，公用事业合作方已确认，公司在德州的四个项目被纳入电网运营商 ERCOT 的 Batch Zero…",
+    "source_root_domain": "jtxyh.com"
+  },
+  {
     "title": "逆向UU远程的会员锁",
     "url": "https://elmagnifico.tech/2026/12/18/UU-Remote-Unlock/",
     "date": "2026-12-17T16:00:00Z",
     "description": "Foreword UU远程好好的也开始收费了，原来串流能用的帧率、码率都给限制了。网上一堆UU收费了，拿什么替代，我是懒得弄以前那一套Moon，虽然也能用，但是UU确实更方便一些，我随便换台机器，扫个码立马就能连了。 我家里两台机器，一台主控一台被控，P2P直连，又不需要你中转。帧率高一点，码率大一点，多用的也是我自己的带宽，这个也要开会员就有点莫名其妙了。 前面刚好用AI逆向过AC，就想看看UU远程这个会员是怎么判断的。 浮窗 一开始各种Agent都不给我干活，GPT 6.3现在特别严格，我反正没绕过去，还要我去开DayBreak，有点麻烦。 这次前前后后用了好几个Agent。要是翻我和他们的聊天记录，会发现我让他们干了很多其他的活，比如最早我让Cursor给我写了个浮窗，显示实时FPS和码率，我只是想知道UU远程里的帧率、码率这两个数是从哪里来的，至于这个浮窗，我压根就没打算用。本质上就是让他找到内存里这部分内容的地址和相关内容，先开一个头，后续再给其他AI去接力 帧率和码率 我这里用的是4.50.0.6652，主控是 GameViewer.exe ，被控是 GameViewerS",
     "source_root_domain": "elmagnifico.tech"
+  },
+  {
+    "title": "影视作品的除名与连坐",
+    "url": "https://blog.solazy.me/20261217/",
+    "date": "2026-12-17T15:30:00Z",
+    "description": "今天聊聊日常很少涉及到的新闻",
+    "source_root_domain": "solazy.me"
   },
   {
     "title": "Ambermoon updated",
