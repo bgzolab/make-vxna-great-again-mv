@@ -27,20 +27,31 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-18 | [用 AI 服务客户，最打动人的卖点是什么](https://wenfeixiang.com/2026/12/the-most-touching-selling-point-of-serving-customers-with-ai/) | 做 AI 服务，最值钱的卖点真不是“效率高”⚠️ 做乙方的都懂这种时刻👇 周五下午五点半，方案定稿前30分钟。 […] |
+| 2026-12-18 | [](https://versun.me/tweet-2133851915360567305) | 总算在自己的邮件客户端里实现了“隐私报告”功能 原文： X |
+| 2026-12-18 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261218 of the project |
+| 2026-12-18 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
+| 2026-12-18 | [并发 Agent 时代，我用 Backlog 治好了自己的注意力焦虑](https://koukyo.site/posts/ai-workflow-backlog-attention/) | 并发跑agent，虽然手上没啥事，脑子却被占满了。聊一下agent时代怎么保护自己的注意力。 |
+| 2026-12-18 | [2026 年终总结 与 回忆录](https://blog.mfwt.top/index.php/archives/1814/) | 又到了一年一度写总结的时候了。其实今年本来不是很想动的，但考试周安排比较稀疏，接下来会有一段相对轻松的时间，于是不用白不用，还是先写吧。今年还是和去年一样，用Immich来回顾过去发生了什么吧。 |
+| 2026-12-18 | [关于提前预判和亲自感受](https://blog.solazy.me/202612/) | 今天和一个老友重新建联，他的话让我又有了点思考 |
+| 2026-12-18 | [登味反鸡汤「让自己快乐」](https://blog.est.im/2026/stderr-38) | X上 看到一个推 再次提醒大家，人生最大的意义就是让自己快乐。成绩不重要，找份体面的工作不重要，结婚生子这些东西也不重要。不要给自己施加太大的压力，更不要为不值得的人和事消耗自己。去看你想看的风景，去吃你想吃的美食，去见你想见的人，去做你想做的事。余生很短，想方设法让自己快乐，才是人生的头等大事。… |
+| 2026-12-18 | [Memos: 日常用 Astra 6.3 Low 实现代码很不错](https://blog.yasking.org/a/1797316212) | Sol 6.2 Medium 智能水平纸面上更高，而 Astra 6.3 Low 速度更快，且实际任务成本略低。 我有一个比较明确的架构优化重构需求，设计 … |
+| 2026-12-18 | [终于找到莫比乌斯使用 AI 写文章的证据啦！](https://mobius.blog/26883.html) | 年底太适合“水”文章了，随便写点总结就可以交差，甚至可以交给 AI 帮我总结，但总觉得差点什么。所以今天继续来 […] |
+| 2026-12-18 | [大叉车理论](https://www.hecaitou.com/2026/12/the-great-forklift-theory.html) | 我个人不大喜欢极化思维。比如说要么是全力学 AI，相信不学就会被「淘汰」。AI 不是纳粹，人类也不是奥斯维辛的犹太人；不然就是宣称「大睡理论」，AI 超越人类和接管社会只是个时间问题，不如现在喝大水，睡大觉，把身体养得「棒棒哒」，敞开大门准备迎接 AI 进城。 不做清一色就诈和，不 All in 就… |
 | 2026-12-18 | [2026.12.17](https://www.justzht.com/2026-12-17/) | 两周前买了辆卡宴，于是在短暂的时间里，我在 DMV 名下注册的车辆有四辆了：一辆 718 Cayman，一辆 Expedition EL XLT，一辆 525i，一 |
 | 2026-12-18 | [工作好几年了，还是不知道自己想干什么](https://www.linggandianbo.com/newsletter-144/) | 30 岁的迷茫、闲散的野心、AI 的本事与局限，以及提问的艺术｜灵感电波 #144 |
 | 2026-12-18 | [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html) | 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样… |
 | 2026-12-18 | [Memos #2026-12-17](https://blog.itaober.com/memos/memo_20261217115230_u43q2w) | 19:52 珍惜现在还能一起打游戏的朋友。 |
+| 2026-12-18 | [2026年第50、51周](https://blog.sakoamc.com/posts/265051/) | 题记：二零二六年第五十、五十一周，匆匆逛了雨中的西湖，下周休假出发成都，又到了年底的欢乐时光。 |
 | 2026-12-17 | [科技资讯中文早报｜2026-12-18](https://versun.me/tech-news-daily-2026-12-18) | 值得关注 企业级 AI 进入零数据保留时代：Anthropic 与 Vercel 同日推出 ZDR 产品 |
 | 2026-12-17 | [Toots 448 2026 Nov.29 - Dec.5](https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261205/) | 「躲着龙走。」 |
 | 2026-12-17 | [最近惦念 20261120](https://z.arlmy.me/posts/TILs/thoughts/20261120_Recently/) | 「反走进化论。」 |
+| 2026-12-17 | [逆向UU远程的会员锁](https://elmagnifico.tech/2026/12/18/UU-Remote-Unlock/) | Foreword UU远程好好的也开始收费了，原来串流能用的帧率、码率都给限制了。网上一堆UU收费了，拿什么替代，我是懒得弄以前那一套Moon，虽然也能用，但是UU确实更方便一些，我随便换台机器，扫个码立马就能连了。 我家里两台机器，一台主控一台被控，P2P直连，又不需要你中转。帧率高一点，码率大一… |
 | 2026-12-17 | [Ambermoon updated](https://macsourceports.com/game/ambermoon) | The build of Ambermoon.net for Ambermoon has been updated to version v1.17.1 of the project |
 | 2026-12-17 | [好好的你查他干什么玩意呢](https://mobius.blog/26793.html) | 跟一个人聊天，他对美国国会调查黄仁勋这件事非常恼火，因为调查得越深入，他在山顶接盘的英伟达就跌得越惨。 我反问 […] |
 | 2026-12-17 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
-| 2026-12-17 | [Dune II updated](https://macsourceports.com/game/dune2) | The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261217 of the project |
 | 2026-12-17 | [Cannon Fodder updated](https://macsourceports.com/game/cannonfodder) | The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261217 of the project |
 | 2026-12-17 | [Cannon Fodder 2 updated](https://macsourceports.com/game/cannonfodder2) | The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261217 of the project |
-| 2026-12-17 | [Xash3D FWGS updated](https://macsourceports.com/sourceport/xash3d-fwgs) | The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\n\nhttps://macsourceports.com/sourceport… |
 | 2026-12-17 | [AI Infra：从 Tenstorrent 看 AI 芯片架构的演进](https://luweiqing.com/gossip/AI-Infra-Tenstorrent-AI.html) | 过去十年，AI 芯片的技术竞争主要围绕算力展开。更先进的制程、更多的计算单元、更高的浮点运算能力，支撑了大模型训练规模的持续扩张。进入推理时代，衡量算力价值的标准正在发生变化。对于推理服务商而言... |
 | 2026-12-17 | [活动星系](https://physnya.top/astro-physics/lesson-12-active-galaxies/) | 星暴星系：在红外光度明显高于光学光度，内部有巨大恒星形成的爆发区. 极亮红外星系：红外波段释放大部分能量的星系. 活动星系核 (AGN)：中心区域有一个极小而极亮的核，有强的非热连续谱. 活动星系的数量约为正常星系总数的 1 % 1\% 1% . |
 | 2026-12-17 | [引力波天文学简介](https://physnya.top/compact-object/lesson-13-intro-gravitational-waves/) | 电磁波的辐射是： P = 2 3 q 2 ∣ v ⃗ ˙ ∣ 2 3 c 3 = 2 D ¨ 2 3 c 2 P = \frac{2}{3}\frac{q^2&#124;\dot{\vec{v}}&#124;^2}{3c^3}=\frac{2\ddot{D}^2}{3c^2} P = 3 2 ​ 3 c 3 q 2 ∣… |
@@ -59,7 +70,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-16 | [科技资讯中文早报｜2026-12-17](https://versun.me/tech-news-daily-2026-12-17) | 值得关注 Google 发布 Gemini Titanium：面向网络防御的前沿模型 |
 | 2026-12-16 | [](https://versun.me/tweet-2133338048528359671) | Muse Video 2 by @AIatMeta is the #1 video model in the world, making Meta the #1 video lab overall. It leads by the largest margin of all the models i… |
 | 2026-12-16 | [空腹力](https://www.geedea.pro/library/2026/kuufuku-wa-naze-ii-ka/) | 我读科普书有个习惯，拿到书会翻到最后几页看有没有写参考文献，没有的话，就在书里翻找脚注和章节末尾的注解。这本书什么都没有，唯一能为这本书严谨性和正确性做背书的就是书封上写在作者名字旁边的「医学博士」四个字——也就是说，这本书是否有用非常存疑。 不仅如此，越往后读，就越觉得作者是个中医信徒。我不是诋毁… |
-| 2026-12-16 | [AI 早报 2026-12-17：美光投资 250 亿美元在纽约建首个美国 HBM 先进封装基地，2031 年投产](https://www.jtxyh.com/daily/2026-12-17/) | 2026-12-17 AI 早报，共 27 条动态。美光 12 月 17 日宣布投资 250 亿美元，在纽约州马西建设其首个美国高带宽内存（HBM）先进封装基地，支持 2031 年起生产 HBM。英伟达股价 12 月 17 日美股早盘一度上涨 8.6% 至 133.86 美元，《巴伦周刊》随后报道涨… |
+| 2026-12-16 | [AI 早报 2026-12-17：美光投资 250 亿美元在纽约建首个美国 HBM 先进封装基地，2031 年投产](https://www.jtxyh.com/daily/2026-12-17/) | 2026-12-17 AI 早报，共 27 条动态。美光 12 月 17 日宣布投资 250 亿美元，在纽约州马西建设其首个美国高带宽内存（HBM）先进封装基地，支持 2031 年起生产 HBM。路透社 12 月 17 日援引研究人员称，深圳航空曾在八条航线上试用 AI 定价。 |
 | 2026-12-16 | [3D 电影的退场](https://blog.solazy.me/20261216/) | 今天想聊聊这几年突然从商业电影上消失的 3D |
 | 2026-12-16 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-16 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
