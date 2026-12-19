@@ -1,5 +1,47 @@
 [
   {
+    "title": "οὐροβόρος:0",
+    "url": "https://mobius.blog/26960.html",
+    "date": "2026-12-19T07:34:20Z",
+    "description": "“我找到了！找到密码了！我终于能救你出来了！”声音，是从他面前的那扇沉闷的铁门穿透而来的，他在这里已经被困 3 […]",
+    "source_root_domain": "onojyun.com"
+  },
+  {
+    "title": "一起震惊瘫坐",
+    "url": "https://www.hecaitou.com/2026/12/slumping-in-shock-together.html",
+    "date": "2026-12-19T06:02:04Z",
+    "description": "朋友们，昨天晚上我对着麦克风打了一个饱嗝，GPT-6.3 Astra就立即判断出前天晚上我是在哪一家餐厅吃的饭--- 这是我编的段子，单纯是因为这几天在网上看到太多「震惊瘫坐」体小作文之后的自然反应。什么「请 GPT- 6.3 Astra 帮我整理了一下论文，看到结果时我整个人都震惊了，瘫坐在椅子里久久不语」一类的玩意儿，全一个套路，先震惊，后瘫坐，最后宣称人类完了，真正的人工智能已经出现。 既然都这么写，那我认为 AI 听了我的打嗝声就能分析前一天我在哪家餐厅吃的饭很合理，还能听出大厨正在和老婆闹离婚也很合理，小作文谁不会写？ 我自己的 AI 就没有那么聪明，做不了唇读，听不了骰盅，也不会生成鹈鹕骑自行车的动画。整个 2026 年，我用 AI 做的所有事情之中，最满意的一件是让 AI 整理我的音乐库。 方法异乎寻常地简单：我把我的 CD、黑胶、磁带订单全部截屏下来，扔给 AI，请它读取信息并且整理成清单。大概 30 秒之后，它就按照媒介材质、音乐类型做好分类，并且加上了序号，列表做得清清楚楚、明明白白。 拿到这张清单，我没有陷入震惊，也没有瘫坐在椅子里，更没有久久不语。但如果时间倒回",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "AI是所有人的许愿神灯吗？",
+    "url": "https://1900.live/aishi-suo-you-ren-de-xu-yuan-shen-deng-ma/",
+    "date": "2026-12-19T04:28:22Z",
+    "description": "我一直想把我的个人博客打造成我的个人分享的汇总站，但是以前苦于技术不过关而没法实现。 不过得益于AI的急速迭代，从以前的Chat到现在的agent编排工具搭配各种harness，程序的迭代、开发已经逐渐向许愿机靠拢，即便你对编程语言一窍不通，我们也只需要告诉它我们需要什么的东西，便能得到一个大差不差的结果。 我花了短短几个星期的时间就把我的各路信息汇总到了我的时间线上，音乐、嘟文、运动、健康、观影、音乐，还把之前简陋的相册页面改造成了一个酷炫的相册漫游模块，还做了一个简单的后台管理系统。 AI影像的迭代也发展的非常迅速，最近在X上看到不少最新的AI模型已经能生成极具观赏效果的打斗动画。这让我不由想起初高中时看多啦A梦的一些幻想。 那个时候喜欢看小说，但是没有画面总是觉得不得劲，有些小说可能会改变成漫画，但是大多数作品是没有这个机会的，所以总想着多啦A梦会不会有那样一种机器：“你把书本放进去，这个机器便能根据内容生成漫画、动画、电影”。 当时的我可能不会相信，如今一切已经变为现实。 那么AI是所有人的许愿神灯吗？ 好像也并不是那样，之前听过一个博客，现在大多数普通人能接触到的AI都是早期",
+    "source_root_domain": "1900.live"
+  },
+  {
+    "title": "New Release: Syndicate",
+    "url": "https://macsourceports.com/game/syndicate",
+    "date": "2026-12-19T02:21:52Z",
+    "description": "In Syndicate , corporations have replaced governments and you're running one of them, which tells you right away that you're not the good guy. Bullfrog's isometric cyberpunk tactics game has…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "职场上的霸凌式提问",
+    "url": "https://blog.est.im/2026/stderr-39",
+    "date": "2026-12-19T01:14:00Z",
+    "description": "几起破事 一个是甲跑来问：”这个能导出A么“，一顿排查之后，”用B工具”，给出方法。然后继续问“那C也能扫出来么？”，然后又一顿操作，又成功给了步骤；继续追问“那A+B+C，配合D关键词+AI是不是就能做了”，是啊，就能跑通了。 然后高潮来了：“你帮我做了吧” 我：？？？？？？ 怎么说呢，这件事需要怎么做需要你一步一步诱导吗？你直接说需要做个什么不就完了？整这一出给我下套呢 然后又遇到乙： 怎么数据A不通？ 什么的参数？一顿分析 做了什么？一顿分析 给出归因 怎么B进去了不生效？ 一顿分析，但是机制比较多，猜测C, D都有可能 顺便看到E问题，需要排除 但是解决了A不通的问题 于是卡在B问题上 当前机制无法直接归因，需要下一版加更多tracing 更多的人跑来问B，就这？怎么不帮忙解决问题呢？急呀！ 然后对方就不满了。掰扯半天，发现实际时需要做 E 这个事儿，实际上不一定非得A，B。 其实都花了不少时间写B，C，D问题和需要改进的报告了 我反思了下，觉得对方坏的可能性比较小，但多半就是蠢 明明很简单的两句话： 甲：我需要 XXX，你看试试通过 A B C，配合D关键词+AI能否做 乙：",
+    "source_root_domain": "feedburner.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2134088541357678609",
+    "date": "2026-12-19T00:48:52Z",
+    "description": "🚨 OPEN MODEL ALERT 🚨 1/ muse glimmer 1.5 is here as our next open model! same 30b architecture as glimmer 1.0, but with a massive leap in performance. it can take on bigger coding jobs and still run locally on a supported mac or a pc with a single consumer gpu. — Alexandr Wang 我靠，Meta 这是要雄起啊，Muse Glimmer 1.5 这评分很理想 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
     "title": "你的博客值多少钱？Blog Worth",
     "url": "https://liudon.com/posts/blog-worth/",
     "date": "2026-12-19T00:30:00Z",
@@ -89,6 +131,13 @@
     "date": "2026-12-18T15:14:06Z",
     "description": "换了新工作，和同事熟悉的时候，自然会被问到关于生活和爱好的问题。我其实不太喜欢这些问题，因为我总是不知道怎么回答，我真实的爱好很难用一两句话讲清楚，最后的结果就是，我不打游戏、不喜欢运动，好像没什么生活。其实我打游戏，也运动，但我为什么就是讲不出来呢？ 从小以来，我就感到身边人无法理解我的想法。我记得我初中的时候要我的父母给我买了两本书，都是 Jon Duckett 写的，一本是《HTML and CSS: Design and Build Websites》，另一本是《JavaScript and jQuery: Interactive Front-End Web Development》（我记得中文版的装帧是线装，总之很精美，内页设计也很棒）。我的编程启蒙虽然是我小学在互联网上胡乱捣鼓学来的易语言 1 ，但从小最熟悉的还是 Web——以至于后来在高中，班级齐唱歌曲的时候，是我通过浏览器控制台修改样式，把网页播放器上的歌词放大，才能让全班在投屏上看清歌词。不过大家似乎没什么反应，我想同学不知道应该作何感想，甚至觉得这个人有些奇怪，毕竟我的言行一直不容易让同龄人理解。初中我因为公开性取",
     "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "当你成为 AI 的老板",
+    "url": "https://www.tortorse.com/archives/when-you-become-ais-boss/",
+    "date": "2026-12-18T14:51:03Z",
+    "description": "书桌前与五个各忙各的 AI 助手",
+    "source_root_domain": "tortorse.com"
   },
   {
     "title": "homelab：停止liunx shellclash改为pve openwrt",

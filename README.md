@@ -27,6 +27,12 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-19 | [οὐροβόρος:0](https://mobius.blog/26960.html) | “我找到了！找到密码了！我终于能救你出来了！”声音，是从他面前的那扇沉闷的铁门穿透而来的，他在这里已经被困 3 […] |
+| 2026-12-19 | [一起震惊瘫坐](https://www.hecaitou.com/2026/12/slumping-in-shock-together.html) | 朋友们，昨天晚上我对着麦克风打了一个饱嗝，GPT-6.3 Astra就立即判断出前天晚上我是在哪一家餐厅吃的饭--- 这是我编的段子，单纯是因为这几天在网上看到太多「震惊瘫坐」体小作文之后的自然反应。什么「请 GPT- 6.3 Astra 帮我整理了一下论文，看到结果时我整个人都震惊了，瘫坐在椅子里… |
+| 2026-12-19 | [AI是所有人的许愿神灯吗？](https://1900.live/aishi-suo-you-ren-de-xu-yuan-shen-deng-ma/) | 我一直想把我的个人博客打造成我的个人分享的汇总站，但是以前苦于技术不过关而没法实现。 不过得益于AI的急速迭代，从以前的Chat到现在的agent编排工具搭配各种harness，程序的迭代、开发已经逐渐向许愿机靠拢，即便你对编程语言一窍不通，我们也只需要告诉它我们需要什么的东西，便能得到一个大差不差… |
+| 2026-12-19 | [New Release: Syndicate](https://macsourceports.com/game/syndicate) | In Syndicate , corporations have replaced governments and you're running one of them, which tells you right away that you're not the good guy. Bullfro… |
+| 2026-12-19 | [职场上的霸凌式提问](https://blog.est.im/2026/stderr-39) | 几起破事 一个是甲跑来问：”这个能导出A么“，一顿排查之后，”用B工具”，给出方法。然后继续问“那C也能扫出来么？”，然后又一顿操作，又成功给了步骤；继续追问“那A+B+C，配合D关键词+AI是不是就能做了”，是啊，就能跑通了。 然后高潮来了：“你帮我做了吧” 我：？？？？？？ 怎么说呢，这件事需要… |
+| 2026-12-19 | [](https://versun.me/tweet-2134088541357678609) | 🚨 OPEN MODEL ALERT 🚨 1/ muse glimmer 1.5 is here as our next open model! same 30b architecture as glimmer 1.0, but with a massive leap in performance.… |
 | 2026-12-19 | [你的博客值多少钱？Blog Worth](https://liudon.com/posts/blog-worth/) | 借助 AI 做了个开源的博客估价工具 Blog Worth：输入博客网址，基于公开写作数据估算身价，支持双人对战与排行榜。 |
 | 2026-12-18 | [New Release: Rune](https://macsourceports.com/game/rune) | One of my favorite pieces of Trivia is that Ion Storm was so confident Daikatana was going to be a hit, they went ahead and announced Daikatana II bef… |
 | 2026-12-18 | [科技资讯中文早报｜2026-12-19](https://versun.me/tech-news-daily-2026-12-19) | 值得关注 Redis 确认 GitHub 入侵波及 APT 签名密钥，旧 key 固定用户遭遇 NO_PUBKEY |
@@ -40,6 +46,7 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-18 | [New Release: Supaplex](https://macsourceports.com/game/supaplex) | SUPA. PLEX. SUPA. PLEX. SUPA- Sorry, old habit. Supaplex is a Boulder Dash clone with a computer theme: you play Murphy, a red ball who eats through c… |
 | 2026-12-18 | [我不喜欢](https://hux.ink/posts/what-i-dislike/) | 常言道「听其言，观其行」，但有些人甚至用不着去「观其行」，单是在言语层面，就已经做不到前后一致了。 今天一业务线同事找我领导，也把我喊了过去。大意是公司让她牵头一家子公司的业务拓展，她手里有一些可以撮合的业务和资源。 对方开篇先来了一句：「其实我个人是不在乎业务提成激励的」。紧接着便噼里啪啦说了一大… |
 | 2026-12-18 | [活在现实之外的一个我](https://www.geedea.pro/article/detached-from-reality/) | 换了新工作，和同事熟悉的时候，自然会被问到关于生活和爱好的问题。我其实不太喜欢这些问题，因为我总是不知道怎么回答，我真实的爱好很难用一两句话讲清楚，最后的结果就是，我不打游戏、不喜欢运动，好像没什么生活。其实我打游戏，也运动，但我为什么就是讲不出来呢？ 从小以来，我就感到身边人无法理解我的想法。我记… |
+| 2026-12-18 | [当你成为 AI 的老板](https://www.tortorse.com/archives/when-you-become-ais-boss/) | 书桌前与五个各忙各的 AI 助手 |
 | 2026-12-18 | [homelab：停止liunx shellclash改为pve openwrt](https://dsx2016.com/homelab-switching-from-linux-shellclash-to-pve-openwrt/) | shellclash 如果只有几个docker compose或者简单的应用服务，可以使用shellclash... homelab：停止liunx shellclash改为pve openwrt 最先出现在 大师兄2016 。 |
 | 2026-12-18 | [](https://versun.me/tweet-2133886777589153855) | 给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 — Versun 给邮件加了 AI 功能了，下周应该就能发版了😎 如果我儿子周末乖的话，周日就可以🥲 原文： X |
 | 2026-12-18 | [Kind Words Are a Cornerstone of Civilization](https://victor42.eth.limo/post-en/human-warmth-in-ai-era/) | During a routine hospital checkup, the phlebotomist had such a deft touch that I did not feel the needle go in at all, so I paid her a quick complimen… |
