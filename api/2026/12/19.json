@@ -1,0 +1,408 @@
+[
+  {
+    "title": "你的博客值多少钱？Blog Worth",
+    "url": "https://liudon.com/posts/blog-worth/",
+    "date": "2026-12-19T00:30:00Z",
+    "description": "借助 AI 做了个开源的博客估价工具 Blog Worth：输入博客网址，基于公开写作数据估算身价，支持双人对战与排行榜。",
+    "source_root_domain": "liudon.com"
+  },
+  {
+    "title": "New Release: Rune",
+    "url": "https://macsourceports.com/game/rune",
+    "date": "2026-12-18T23:22:48Z",
+    "description": "One of my favorite pieces of Trivia is that Ion Storm was so confident Daikatana was going to be a hit, they went ahead and announced Daikatana II before the first game even…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "科技资讯中文早报｜2026-12-19",
+    "url": "https://versun.me/tech-news-daily-2026-12-19",
+    "date": "2026-12-18T23:18:00Z",
+    "description": "值得关注 Redis 确认 GitHub 入侵波及 APT 签名密钥，旧 key 固定用户遭遇 NO_PUBKEY",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2134063991127421170",
+    "date": "2026-12-18T23:11:19Z",
+    "description": "Gemini Helium brings best-in-class intelligence with speed and efficiency for high volume workflows https://x.com/i/article/2133966452306710528 — Google AI Studio 简单测试了下 Gemini Helium 在 Xhigh 和 High 思考层级的效果 感觉 High 的效果比较好，你们觉得呢 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Might and Magic VII: For Blood and Honor updated",
+    "url": "https://macsourceports.com/game/mightandmagic7",
+    "date": "2026-12-18T23:08:08Z",
+    "description": "The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Dungeon Keeper updated",
+    "url": "https://macsourceports.com/game/dungeonkeeper",
+    "date": "2026-12-18T23:05:29Z",
+    "description": "The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "DOOM for the 3DO updated",
+    "url": "https://macsourceports.com/game/doom3do",
+    "date": "2026-12-18T22:57:57Z",
+    "description": "The build of BurgerDoom for DOOM for the 3DO has been updated to version 2.0.2 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "2026游戏短评",
+    "url": "https://elmagnifico.tech/2026/12/19/Game-Comment7/",
+    "date": "2026-12-18T16:00:00Z",
+    "description": "Foreword 又到了一年一度短评环节，今年玩了很多挂机游戏、还有一些搜打撤类型的游戏 Steam 自建的 2026 年游戏回顾： https://store.steampowered.com/replay/76561198094167163/2026 和去年比差不少。今年 Replay 记到 12 月 14 日：玩了 51 款，比去年多 21；新游 46；Demo 64；Playtest 11；新作（2026 发行）占了总时长的 72%，全 Steam 中位数才 10%。最长连玩 34 天，1 月 21 到 2 月 24，主要是春节，期间换了二十多款游戏。 时长前三是神力科莎 16%、龙窟破坏者 Demo 9%、UNHUMAN 8%。写了 16 篇评测，好的差的都有。 今年游玩 神力科莎 Assetto Corsa 时长占比第一，今年练车比较少一些，主要是在玩AI做模拟车手，训练AI开的时间比较长、 GT7 在PS5上把GT7打通了，也挺磨人的，算是练了一下车技，还行吧，有一些收获 UNHUMAN 时长第三，典型挂机游戏。最初是套赛博朋克和程序员终端的 2D 放置搜打撤，一开始很多",
+    "source_root_domain": "elmagnifico.tech"
+  },
+  {
+    "title": "New Release: C-Dogs",
+    "url": "https://macsourceports.com/game/cdogs",
+    "date": "2026-12-18T15:36:38Z",
+    "description": "C-Dogs is a freeware DOS top-down shooter by Ronny Wester, the sequel to his Cyberdogs . You run and gun through mission-based campaigns, either solo or in co-op, or face off in the…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "New Release: Dink Smallwood",
+    "url": "https://macsourceports.com/game/dinksmallwood",
+    "date": "2026-12-18T15:36:38Z",
+    "description": "Dink Smallwood is a top-down action RPG starring a pig farmer whose house burns down, sending him off to stop an evil cult and save the kingdom. It plays a lot like Zelda or…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "New Release: Supaplex",
+    "url": "https://macsourceports.com/game/supaplex",
+    "date": "2026-12-18T15:36:38Z",
+    "description": "SUPA. PLEX. SUPA. PLEX. SUPA- Sorry, old habit. Supaplex is a Boulder Dash clone with a computer theme: you play Murphy, a red ball who eats through circuit boards…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "我不喜欢",
+    "url": "https://hux.ink/posts/what-i-dislike/",
+    "date": "2026-12-18T15:16:45Z",
+    "description": "常言道「听其言，观其行」，但有些人甚至用不着去「观其行」，单是在言语层面，就已经做不到前后一致了。 今天一业务线同事找我领导，也把我喊了过去。大意是公司让她牵头一家子公司的业务拓展，她手里有一些可以撮合的业务和资源。 对方开篇先来了一句：「其实我个人是不在乎业务提成激励的」。紧接着便噼里啪啦说了一大堆，中心思想无外乎几个：我能拿多少？按什么标准拿？什么时候能拿？同行一般拿多少？顺带还诉苦，导业务有多么不容易。 前脚才表明自己不在乎，后脚就开始仔仔细细算收益。两种截然不同的态度出现在同一段话里，中间毫无过渡，听得我甚是割裂。我都有些不知道该如何理解前面那句「不在乎」了。倘若真的不在乎，大可但行好事，莫问前程。倘若在乎，直接省去那句铺垫，似乎也丝毫不影响沟通。 都是牛马，为公司创造了价值，希望从中获得相应收益，本就合情合理。公司得业务，个人得激励，本就是双赢皆大欢喜的事。公司设立激励机制，初衷正是让公司和个人都能从业务增长中受益。既然如此，大大方方坐下来谈就好，何必在开口之前，非得先声明自己是个不在乎眼前利益的人。 谈钱又不是什么丢人的事。 明明很在意，却非要摆出一副不计较的姿态。仿佛直接",
+    "source_root_domain": "hux.ink"
+  },
+  {
+    "title": "活在现实之外的一个我",
+    "url": "https://www.geedea.pro/article/detached-from-reality/",
+    "date": "2026-12-18T15:14:06Z",
+    "description": "换了新工作，和同事熟悉的时候，自然会被问到关于生活和爱好的问题。我其实不太喜欢这些问题，因为我总是不知道怎么回答，我真实的爱好很难用一两句话讲清楚，最后的结果就是，我不打游戏、不喜欢运动，好像没什么生活。其实我打游戏，也运动，但我为什么就是讲不出来呢？ 从小以来，我就感到身边人无法理解我的想法。我记得我初中的时候要我的父母给我买了两本书，都是 Jon Duckett 写的，一本是《HTML and CSS: Design and Build Websites》，另一本是《JavaScript and jQuery: Interactive Front-End Web Development》（我记得中文版的装帧是线装，总之很精美，内页设计也很棒）。我的编程启蒙虽然是我小学在互联网上胡乱捣鼓学来的易语言 1 ，但从小最熟悉的还是 Web——以至于后来在高中，班级齐唱歌曲的时候，是我通过浏览器控制台修改样式，把网页播放器上的歌词放大，才能让全班在投屏上看清歌词。不过大家似乎没什么反应，我想同学不知道应该作何感想，甚至觉得这个人有些奇怪，毕竟我的言行一直不容易让同龄人理解。初中我因为公开性取",
+    "source_root_domain": "geedea.pro"
+  },
+  {
+    "title": "homelab：停止liunx shellclash改为pve openwrt",
+    "url": "https://dsx2016.com/homelab-switching-from-linux-shellclash-to-pve-openwrt/",
+    "date": "2026-12-18T14:45:54Z",
+    "description": "shellclash 如果只有几个docker compose或者简单的应用服务，可以使用shellclash... homelab：停止liunx shellclash改为pve openwrt 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2133886777589153855",
+    "date": "2026-12-18T11:27:08Z",
+    "description": "给 Paseo 做了个邮件插件，准备 All In One 了，哈哈 有人需要吗，多的话我尽快打磨上架 — Versun 给邮件加了 AI 功能了，下周应该就能发版了😎 如果我儿子周末乖的话，周日就可以🥲 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Kind Words Are a Cornerstone of Civilization",
+    "url": "https://victor42.eth.limo/post-en/human-warmth-in-ai-era/",
+    "date": "2026-12-18T10:38:00Z",
+    "description": "During a routine hospital checkup, the phlebotomist had such a deft touch that I did not feel the needle go in at all, so I paid her a quick compliment. Without missing a beat in her busy routine, she replied crisply, “Good to hear,” and moved on to the next patient. Chinese culture holds that people with a sweet tongue are blessed with good fortune, yet most people have twisted the definition, assuming it means the knack for forcing a compliment out of anything until the other person is beaming",
+    "source_root_domain": "eth.limo"
+  },
+  {
+    "title": "嘴甜是文明的一块基石",
+    "url": "https://victor42.eth.limo/post/human-warmth-in-ai-era/",
+    "date": "2026-12-18T10:38:00Z",
+    "description": "在医院例行体检抽血，抽血护士手艺好啊，针扎进去一点感觉都没有，就顺便夸了她一句。她也百忙中干脆利落回我一句那就好，然后继续招呼下一个。 中国的文化里崇尚嘴甜的人有好命，然而多数人把嘴甜的定义给理解歪了，认为那是一种任何事情都能强行夸到对方喜笑颜开的本事。 这有点像商业界推崇的所谓顶级销售能力，能把洗发水卖给和尚，把拐推销给健全人，还顺带收了人家自行车。两者本质相同，是一种政治说服力。 我天天用这些谄媚的AI，太了解这是一种什么样的本事了。当你有所图，对方又不怎么聪明时，这个方法是管用的，至少短时间内管用。 我以前的同学和同事当中也有这样的人，很佩服他的口才和应变能力，什么人都能夸，上级夸，同级夸，句句不带重样。每次他施展这个本事，几个同事一起进的电梯，出来个个都笑呵呵的。大家开心，不是接受了他的夸赞，而是被他这行为逗乐了。 如果需要，人确实可以去练习掌握这种本事。只是要清楚，它是一种手段，不是人格本身。 真正的嘴甜，是一种基于事实的善意判断。那是你真实注意到了他人值得称赞之处，给出真诚的评价，完成了一次友善的互动，给双方平淡的一天各自带来了一点点好心情。不需要经过复杂的思考，编造出什么",
+    "source_root_domain": "eth.limo"
+  },
+  {
+    "title": "用 AI 服务客户，最打动人的卖点是什么",
+    "url": "https://wenfeixiang.com/2026/12/the-most-touching-selling-point-of-serving-customers-with-ai/",
+    "date": "2026-12-18T10:20:35Z",
+    "description": "做 AI 服务，最值钱的卖点真不是“效率高”⚠️ 做乙方的都懂这种时刻👇 周五下午五点半，方案定稿前30分钟。 […]",
+    "source_root_domain": "wenfeixiang.com"
+  },
+  {
+    "title": "",
+    "url": "https://versun.me/tweet-2133851915360567305",
+    "date": "2026-12-18T09:08:36Z",
+    "description": "总算在自己的邮件客户端里实现了“隐私报告”功能 原文： X",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Dune II updated",
+    "url": "https://macsourceports.com/game/dune2",
+    "date": "2026-12-18T09:08:00Z",
+    "description": "The build of Dune II - The Maker for Dune II has been updated to version 0.8.5-20261218 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Xash3D FWGS updated",
+    "url": "https://macsourceports.com/sourceport/xash3d-fwgs",
+    "date": "2026-12-18T09:05:07Z",
+    "description": "The build of Xash3D FWGS for the Half-Life series of games has been updated to the latest code of the project\\n\\nhttps://macsourceports.com/sourceport/xash3d-fwgs\\n\\n#macgaming #retrogaming #macOS #xash3d-fwgs #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "并发 Agent 时代，我用 Backlog 治好了自己的注意力焦虑",
+    "url": "https://koukyo.site/posts/ai-workflow-backlog-attention/",
+    "date": "2026-12-18T08:55:00Z",
+    "description": "并发跑agent，虽然手上没啥事，脑子却被占满了。聊一下agent时代怎么保护自己的注意力。",
+    "source_root_domain": "koukyo.site"
+  },
+  {
+    "title": "2026 年终总结 与 回忆录",
+    "url": "https://blog.mfwt.top/index.php/archives/1814/",
+    "date": "2026-12-18T08:52:12Z",
+    "description": "又到了一年一度写总结的时候了。其实今年本来不是很想动的，但考试周安排比较稀疏，接下来会有一段相对轻松的时间，于是不用白不用，还是先写吧。今年还是和去年一样，用Immich来回顾过去发生了什么吧。",
+    "source_root_domain": "mfwt.top"
+  },
+  {
+    "title": "关于提前预判和亲自感受",
+    "url": "https://blog.solazy.me/202612/",
+    "date": "2026-12-18T08:00:00Z",
+    "description": "今天和一个老友重新建联，他的话让我又有了点思考",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "登味反鸡汤「让自己快乐」",
+    "url": "https://blog.est.im/2026/stderr-38",
+    "date": "2026-12-18T07:39:00Z",
+    "description": "X上 看到一个推 再次提醒大家，人生最大的意义就是让自己快乐。成绩不重要，找份体面的工作不重要，结婚生子这些东西也不重要。不要给自己施加太大的压力，更不要为不值得的人和事消耗自己。去看你想看的风景，去吃你想吃的美食，去见你想见的人，去做你想做的事。余生很短，想方设法让自己快乐，才是人生的头等大事。 先不说钱不钱的问题，caught my eye的是这三点 结婚生子不重要 去看你想看的风景 去吃你想吃的美食 写这个段子的可能是真的风景看少了，外卖吃多了。 我就说下「自己快乐」在这个场景下的一个弊端： 你找了个靠窗的座位看风景，没人愿意跟你拼座位 😝 你点了份美食，回头一看，桌被人占了 🥲 你要上厕所，谁来看管行李 😅 啊哈哈哈。别问我怎么知道的，老登我是真经历过 🤣🤣🤣🤣🤣🤣 当然还有更登味的麻烦，比如做手术，需要直系亲属签字。注意，夫妻不算直系亲属哦 当然这里绝对没有鼓励结婚生子的意思，毕竟你可以找好基友，约同伴嘛 那其实我又有感触了。当你年轻抱着这套理念，没毛病，但是你年龄总会到了，某一天，突然发现看不懂年轻人 过去也感叹帮父母抢票、教用微信，嫌弃长辈连个健康码或挂号都不会操作 20",
+    "source_root_domain": "feedburner.com"
+  },
+  {
+    "title": "Memos: 日常用 Astra 6.3 Low 实现代码很不错",
+    "url": "https://blog.yasking.org/a/1797316212",
+    "date": "2026-12-18T07:29:16Z",
+    "description": "Sol 6.2 Medium 智能水平纸面上更高，而 Astra 6.3 Low 速度更快，且实际任务成本略低。 我有一个比较明确的架构优化重构需求，设计 …",
+    "source_root_domain": "yasking.org"
+  },
+  {
+    "title": "终于找到莫比乌斯使用 AI 写文章的证据啦！",
+    "url": "https://mobius.blog/26883.html",
+    "date": "2026-12-18T07:04:03Z",
+    "description": "年底太适合“水”文章了，随便写点总结就可以交差，甚至可以交给 AI 帮我总结，但总觉得差点什么。所以今天继续来 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "大叉车理论",
+    "url": "https://www.hecaitou.com/2026/12/the-great-forklift-theory.html",
+    "date": "2026-12-18T05:42:37Z",
+    "description": "我个人不大喜欢极化思维。比如说要么是全力学 AI，相信不学就会被「淘汰」。AI 不是纳粹，人类也不是奥斯维辛的犹太人；不然就是宣称「大睡理论」，AI 超越人类和接管社会只是个时间问题，不如现在喝大水，睡大觉，把身体养得「棒棒哒」，敞开大门准备迎接 AI 进城。 不做清一色就诈和，不 All in 就掀桌子，怎么能这样想呢？ 为此，我打算在大水、大睡理论之外，补充一条「大叉车理论」。这条理论来自我看到的一条视频，视频里一位中国留英游戏美术专业的硕士生即将毕业，向行业前辈也就是直播主持人求教就业问题。前辈连续四次打断他的陈述，说： 「诚心诚意告诉你，去英国港口开叉车，这是你的唯一出路，因为游戏美术早就是 AI 绘制，人类抽卡了。」 这就是大叉车理论---在 AI 全面接管社会和替代人类之前，开叉车这种事情还会安全很长一段时间，人类最高学府未来应该是蓝翔技校，厨子和叉车司机一时还难以替代。 当然，我这是在开玩笑，一本正经地胡说八道。但这里有两件事值得我们思考一下，一件是那位学生哥听完了建议之后，立即反问了一句「什么是抽卡？」台下一片倒抽冷气声。 「抽卡」，以及之前的「炼丹」，都是生成式 AI",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "2026.12.17",
+    "url": "https://www.justzht.com/2026-12-17/",
+    "date": "2026-12-18T01:39:36Z",
+    "description": "两周前买了辆卡宴，于是在短暂的时间里，我在 DMV 名下注册的车辆有四辆了：一辆 718 Cayman，一辆 Expedition EL XLT，一辆 525i，一",
+    "source_root_domain": "justzht.com"
+  },
+  {
+    "title": "工作好几年了，还是不知道自己想干什么",
+    "url": "https://www.linggandianbo.com/newsletter-144/",
+    "date": "2026-12-18T01:00:00Z",
+    "description": "30 岁的迷茫、闲散的野心、AI 的本事与局限，以及提问的艺术｜灵感电波 #144",
+    "source_root_domain": "linggandianbo.com"
+  },
+  {
+    "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+    "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+    "date": "2026-12-18T00:12:18Z",
+    "description": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（ via ） Awesome 仓库不再 awesome 大家知道，GitHub 上面有一类特殊仓库，叫做\"Awesome xxx\"，比如 Awesome Java、Awesome Python、Awesome Rust。 awesome 的意思是\"精彩的、绝妙的\"。 这类仓库包含了相关领域的精选知识和优秀资源。初学者和使用者想要了解该领域，只要看对应的 Awesome 仓库就行了。 它们一直很受欢迎，很短时间内就能得到许多小星星。 但是，我现在觉得， Awesome 仓库已经不重要了，可能也没用了 。 （1）更新不及时，很快过时。 现在，每天出来的新软件太多了，Awesome 仓库难以跟上这种速度，做不到时时更新，收录的很多项目都过时了。 （2）A",
+    "source_root_domain": "feedburner.com"
+  },
+  {
+    "title": "Memos #2026-12-17",
+    "url": "https://blog.itaober.com/memos/memo_20261217115230_u43q2w",
+    "date": "2026-12-18T00:00:00Z",
+    "description": "19:52 珍惜现在还能一起打游戏的朋友。",
+    "source_root_domain": "itaober.com"
+  },
+  {
+    "title": "2026年第50、51周",
+    "url": "https://blog.sakoamc.com/posts/265051/",
+    "date": "2026-12-18T00:00:00Z",
+    "description": "题记：二零二六年第五十、五十一周，匆匆逛了雨中的西湖，下周休假出发成都，又到了年底的欢乐时光。",
+    "source_root_domain": "sakoamc.com"
+  },
+  {
+    "title": "科技资讯中文早报｜2026-12-18",
+    "url": "https://versun.me/tech-news-daily-2026-12-18",
+    "date": "2026-12-17T23:21:19Z",
+    "description": "值得关注 企业级 AI 进入零数据保留时代：Anthropic 与 Vercel 同日推出 ZDR 产品",
+    "source_root_domain": "versun.me"
+  },
+  {
+    "title": "Toots 448 2026 Nov.29 - Dec.5",
+    "url": "https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261205/",
+    "date": "2026-12-17T16:34:27Z",
+    "description": "「躲着龙走。」",
+    "source_root_domain": "arlmy.me"
+  },
+  {
+    "title": "最近惦念 20261120",
+    "url": "https://z.arlmy.me/posts/TILs/thoughts/20261120_Recently/",
+    "date": "2026-12-17T16:27:27Z",
+    "description": "「反走进化论。」",
+    "source_root_domain": "arlmy.me"
+  },
+  {
+    "title": "AI 早报 2026-12-18：Anthropic 开放公测：Claude 开发商可向合格客户提供零数据保留",
+    "url": "https://www.jtxyh.com/daily/2026-12-18/",
+    "date": "2026-12-17T16:00:00Z",
+    "description": "2026-12-18 AI 早报，共 23 条动态。Anthropic 开始公测面向终端客户的 Enterprise Frontier Safeguards（EFS）。IREN 12 月 18 日表示，公用事业合作方已确认，公司在德州的四个项目被纳入电网运营商 ERCOT 的 Batch Zero…",
+    "source_root_domain": "jtxyh.com"
+  },
+  {
+    "title": "逆向UU远程的会员锁",
+    "url": "https://elmagnifico.tech/2026/12/18/UU-Remote-Unlock/",
+    "date": "2026-12-17T16:00:00Z",
+    "description": "Foreword UU远程好好的也开始收费了，原来串流能用的帧率、码率都给限制了。网上一堆UU收费了，拿什么替代，我是懒得弄以前那一套Moon，虽然也能用，但是UU确实更方便一些，我随便换台机器，扫个码立马就能连了。 我家里两台机器，一台主控一台被控，P2P直连，又不需要你中转。帧率高一点，码率大一点，多用的也是我自己的带宽，这个也要开会员就有点莫名其妙了。 前面刚好用AI逆向过AC，就想看看UU远程这个会员是怎么判断的。 浮窗 一开始各种Agent都不给我干活，GPT 6.3现在特别严格，我反正没绕过去，还要我去开DayBreak，有点麻烦。 这次前前后后用了好几个Agent。要是翻我和他们的聊天记录，会发现我让他们干了很多其他的活，比如最早我让Cursor给我写了个浮窗，显示实时FPS和码率，我只是想知道UU远程里的帧率、码率这两个数是从哪里来的，至于这个浮窗，我压根就没打算用。本质上就是让他找到内存里这部分内容的地址和相关内容，先开一个头，后续再给其他AI去接力 帧率和码率 我这里用的是4.50.0.6652，主控是 GameViewer.exe ，被控是 GameViewerS",
+    "source_root_domain": "elmagnifico.tech"
+  },
+  {
+    "title": "影视作品的除名与连坐",
+    "url": "https://blog.solazy.me/20261217/",
+    "date": "2026-12-17T15:30:00Z",
+    "description": "今天聊聊日常很少涉及到的新闻",
+    "source_root_domain": "solazy.me"
+  },
+  {
+    "title": "Ambermoon updated",
+    "url": "https://macsourceports.com/game/ambermoon",
+    "date": "2026-12-17T12:00:39Z",
+    "description": "The build of Ambermoon.net for Ambermoon has been updated to version v1.17.1 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "好好的你查他干什么玩意呢",
+    "url": "https://mobius.blog/26793.html",
+    "date": "2026-12-17T09:30:30Z",
+    "description": "跟一个人聊天，他对美国国会调查黄仁勋这件事非常恼火，因为调查得越深入，他在山顶接盘的英伟达就跌得越惨。 我反问 […]",
+    "source_root_domain": "mobius.blog"
+  },
+  {
+    "title": "Cannon Fodder updated",
+    "url": "https://macsourceports.com/game/cannonfodder",
+    "date": "2026-12-17T09:07:37Z",
+    "description": "The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261217 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Cannon Fodder 2 updated",
+    "url": "https://macsourceports.com/game/cannonfodder2",
+    "date": "2026-12-17T09:07:37Z",
+    "description": "The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261217 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "AI Infra：从 Tenstorrent 看 AI 芯片架构的演进",
+    "url": "https://luweiqing.com/gossip/AI-Infra-Tenstorrent-AI.html",
+    "date": "2026-12-17T09:01:37Z",
+    "description": "过去十年，AI 芯片的技术竞争主要围绕算力展开。更先进的制程、更多的计算单元、更高的浮点运算能力，支撑了大模型训练规模的持续扩张。进入推理时代，衡量算力价值的标准正在发生变化。对于推理服务商而言...",
+    "source_root_domain": "luweiqing.com"
+  },
+  {
+    "title": "活动星系",
+    "url": "https://physnya.top/astro-physics/lesson-12-active-galaxies/",
+    "date": "2026-12-17T06:49:57Z",
+    "description": "星暴星系：在红外光度明显高于光学光度，内部有巨大恒星形成的爆发区. 极亮红外星系：红外波段释放大部分能量的星系. 活动星系核 (AGN)：中心区域有一个极小而极亮的核，有强的非热连续谱. 活动星系的数量约为正常星系总数的 1 % 1\\% 1% .",
+    "source_root_domain": "physnya.top"
+  },
+  {
+    "title": "引力波天文学简介",
+    "url": "https://physnya.top/compact-object/lesson-13-intro-gravitational-waves/",
+    "date": "2026-12-17T06:49:57Z",
+    "description": "电磁波的辐射是： P = 2 3 q 2 ∣ v ⃗ ˙ ∣ 2 3 c 3 = 2 D ¨ 2 3 c 2 P = \\frac{2}{3}\\frac{q^2|\\dot{\\vec{v}}|^2}{3c^3}=\\frac{2\\ddot{D}^2}{3c^2} P = 3 2 ​ 3 c 3 q 2 ∣ v ˙ ∣ 2 ​ = 3 c 2 2 D ¨ 2 ​",
+    "source_root_domain": "physnya.top"
+  },
+  {
+    "title": "Type Ia 和核塌缩型的偏振",
+    "url": "https://physnya.top/posts/note-on-polarimetry-of-supernova/",
+    "date": "2026-12-17T06:49:57Z",
+    "description": "注意 导师在组会做的一个小报告，权当备忘录 Why geometry? A new dimension. How to measure? Polometry. Ia 的两个问题是：我们不知道它是简并还是非简并的 (也就是伴星是不是也是白矮星)；也不知道激波的某些具体细节. 而核塌缩型超新星的爆炸也很大程度上是非球对称的.",
+    "source_root_domain": "physnya.top"
+  },
+  {
+    "title": "聊聊阿斯巴甜",
+    "url": "https://www.evan.xin/5156/",
+    "date": "2026-12-17T05:40:37Z",
+    "description": "很多无糖食品里都有阿斯巴甜，不少人听过它的争议，却不清楚到底是什么。 阿斯巴甜是一种低热量人工甜味剂，甜度大约 […]",
+    "source_root_domain": "evan.xin"
+  },
+  {
+    "title": "说王即王菲，是名王菲",
+    "url": "https://www.hecaitou.com/2026/12/Merely Called Faye Wong.html",
+    "date": "2026-12-17T05:27:29Z",
+    "description": "这两天一直在循环王菲的新专辑《是名王菲》。按照我的个人标准，这就是好专辑的证据---能循环下去而不会伸手点关闭。 我算是赶上了好时候。王菲出了新专辑（严格说是 EP，我知道了，不用纠正了），而且是免费放在流媒体上，我刚好又有免费送的会员。然后还在听王菲的人都开始气血衰微，不是以一群血气方刚的青少年为主，所以看大家讨论这张专辑时，都是一群文艺中年在引经据典，不会直接问候对方家人。 先说结论，我个人挺喜欢这张专辑，这没有什么好遮掩的，就像是我朋友很坦诚地告诉我说他一点都不喜欢一样。喜欢的主要原因是我当初没有那么狂热，现在就没有那种一定要追求当初感受的执念。 当初我最喜欢的是王菲作为演员的那一面，就是戴上黄色塑胶手套，溜门撬锁去陌生人家做清洁的那种状态。然后是喜欢她面对媒体时候的状态，让我在很年轻的时候对很多东西祛魅，尤其是「这和你有什么关系」这种态度，让我大受启发。 所以我没有任何对比的欲望，当年的声线对比现在的声线，当年的词曲作者对比现在的词曲作者。不对比，当下有这张，当下听这张，这就很好。非要纠结比当年强还是弱，这就是自寻烦恼，老王又回不去，我也回不去。而且，我也不倾向于证明我最懂王菲",
+    "source_root_domain": "hecaitou.com"
+  },
+  {
+    "title": "homelab：磁盘空间和数据恢复",
+    "url": "https://dsx2016.com/homelab-disk-space-and-data-recovery/",
+    "date": "2026-12-17T04:21:15Z",
+    "description": "数据恢复 5t的移动硬盘花了45个小时扫描，终于扫描完毕 一共恢复了1t的视频，但是最核心的视频没有被恢复，还... homelab：磁盘空间和数据恢复 最先出现在 大师兄2016 。",
+    "source_root_domain": "dsx2016.com"
+  },
+  {
+    "title": "New Release: Jump 'n Bump",
+    "url": "https://macsourceports.com/game/jumpnbump",
+    "date": "2026-12-17T04:10:55Z",
+    "description": "Jump 'n Bump is a 1998 freeware DOS game where up to four bunnies hop around a level trying to land on each other's heads, which squishes the victim in a shower of gibs. That's it, that's…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "New Release: Warcraft: Orcs & Humans",
+    "url": "https://macsourceports.com/game/warcraft",
+    "date": "2026-12-17T03:13:30Z",
+    "description": "Warcraft: Orcs & Humans is the first game in the Warcraft series and it definitely reflects the games of the day - namely that the RTS was a relatively new genre and developers…",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "Warcraft II: Tides of Darkness updated",
+    "url": "https://macsourceports.com/game/warcraft2",
+    "date": "2026-12-17T03:13:30Z",
+    "description": "The build of Wargus for Warcraft II: Tides of Darkness has been updated to version 3.3.3-20261216 of the project",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "用价格行为百科全书读懂开盘到午盘：Brad Wolff 的二元决策与早盘剧本",
+    "url": "https://blog.forecho.com/brad-wolff-open-to-midday-encyclopedia-guide.html",
+    "date": "2026-12-17T02:00:00Z",
+    "description": "引言 看完了 Brooks Trading Course 频道里 Brad Wolff 的那场公开课—— Using Encyclopedia on the Open, Opening Range, and up to Midday ，感触挺深的。 我自己以前学 Al Brooks 价格行为学时，也有过一个典型误区：觉得《图表形态百科全书》（Brooks Encyclopedia of Chart Patterns）里塞满了上千张图，只要我把这些图一张张背下来，实盘自然就知道怎么做了。结果真到了开盘那半小时，K 线一跳动，脑子里全是浆糊——根本来不及翻记忆，越想面面俱到越容易手足无措。 Brad 在这 16 分钟里其实讲透了一件事： 百科全书不是用来硬背的，也不是用来替代视频课的，而是用来在实盘中「快速查表缩小范围」的工具 。前提是你得先有一套极简的二元决策框架，把开盘到午盘的复杂盘面压成两三个清晰剧本。下面我把整场课最核心的决策树、概率锚点和午盘切换逻辑重新整理了一遍，顺手把原片里的英文幻灯片转成了中文图解，方便自己以后盘前快速回顾。 百科全书的正确打开方式：先学课程，再啃索引表 很",
+    "source_root_domain": "forecho.com"
+  },
+  {
+    "title": "读完《如何掌握金钱的游戏》，我给自己写了一份财富操作手册",
+    "url": "https://depp.wang/2026/wealth-day/",
+    "date": "2026-12-17T00:51:30Z",
+    "description": "12 月 8 日，Noah 在 X 上发了一篇长文，叫《如何掌握金钱的游戏》。全文读下来大概要半个小时。我看的时候，发出来还不到十天，页面上的浏览量已经有三千多万了。我也把这篇文章翻译成了中文。 原文 · 中文译文 文章里的投资思路其实跟我以前听过的差不多，比如定期买费率低的指数基金、别借钱炒股。读完之后我真去做了一件事。昨天，我在 Obsidian 里写了一份《我的财富操作手册（2026）》，把家里每个月实际花多少钱、工资停了能撑多久、股市大跌时我打算怎么做，都写了下来。这是我从这篇文章里学到最多的地方。",
+    "source_root_domain": "depp.wang"
+  },
+  {
+    "title": "如何掌握金钱的游戏",
+    "url": "https://depp.wang/2026/money-game/",
+    "date": "2026-12-17T00:27:15Z",
+    "description": "这篇文章是我用 Antigravity Gemini 4 Neon(Low) 翻译的。原文是 Noah（@antibearthesis）在 X 上发表的 《How to Master the Game of Money》 。 一页纸，每年一天，用一生去复利。 很多人都有过这样的时刻：某个握着你薪水生杀大权的人，要求你做一件你不愿做、甚至觉得不对的事情。在开口回答之前，你大脑飞快地算了一笔账——如果我说“不”，我能撑多久？太多时候，诚实的答案是：撑不了多久。于是，你说了“好”。 那一刻，正是从未学习过金钱知识的真正代价。它很少表现为一次戏剧性的惨重亏损，而是表现为一次违心的“好”，一份你多待了好几年的工作，一个本该由你自己做主、却被迫交给别人替你决定的人生选择。",
+    "source_root_domain": "depp.wang"
+  },
+  {
+    "title": "UZDoom updated",
+    "url": "https://macsourceports.com/sourceport/uzdoom",
+    "date": "2026-12-17T00:26:07Z",
+    "description": "The build of UZDoom for the DOOM engine series of games has been updated to version 5.0.4 of the project\\n\\nhttps://macsourceports.com/sourceport/uzdoom\\n\\n#macgaming #retrogaming #macOS #uzdoom #gaming #apple #m1 #m2 #m3 #applesilicon\\n\\n",
+    "source_root_domain": "macsourceports.com"
+  },
+  {
+    "title": "把安卓手机变成 MCP 服务器：DroidPod 让 Muse 直接操控手机",
+    "url": "https://zhcn.xyz/article/droidpod-android-mcp-server-guide",
+    "date": "2026-12-17T00:00:00Z",
+    "description": "一个 APK，不用电脑、不用 root，把备用安卓手机变成远程 MCP 服务器，Muse 能读通知、开应用、点按输入。原理、装法和权限风险一次讲清。",
+    "source_root_domain": "zhcn.xyz"
+  }
+]

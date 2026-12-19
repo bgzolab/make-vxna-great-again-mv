@@ -27,6 +27,13 @@ Blocked domains are skipped during fetch and excluded from README and status out
 
 | Date | Title | Summary |
 | --- | --- | --- |
+| 2026-12-19 | [你的博客值多少钱？Blog Worth](https://liudon.com/posts/blog-worth/) | 借助 AI 做了个开源的博客估价工具 Blog Worth：输入博客网址，基于公开写作数据估算身价，支持双人对战与排行榜。 |
+| 2026-12-18 | [New Release: Rune](https://macsourceports.com/game/rune) | One of my favorite pieces of Trivia is that Ion Storm was so confident Daikatana was going to be a hit, they went ahead and announced Daikatana II bef… |
+| 2026-12-18 | [科技资讯中文早报｜2026-12-19](https://versun.me/tech-news-daily-2026-12-19) | 值得关注 Redis 确认 GitHub 入侵波及 APT 签名密钥，旧 key 固定用户遭遇 NO_PUBKEY |
+| 2026-12-18 | [](https://versun.me/tweet-2134063991127421170) | Gemini Helium brings best-in-class intelligence with speed and efficiency for high volume workflows https://x.com/i/article/2133966452306710528 — Goog… |
+| 2026-12-18 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
+| 2026-12-18 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
+| 2026-12-18 | [DOOM for the 3DO updated](https://macsourceports.com/game/doom3do) | The build of BurgerDoom for DOOM for the 3DO has been updated to version 2.0.2 of the project |
 | 2026-12-18 | [2026游戏短评](https://elmagnifico.tech/2026/12/19/Game-Comment7/) | Foreword 又到了一年一度短评环节，今年玩了很多挂机游戏、还有一些搜打撤类型的游戏 Steam 自建的 2026 年游戏回顾： https://store.steampowered.com/replay/76561198094167163/2026 和去年比差不少。今年 Replay 记到 1… |
 | 2026-12-18 | [New Release: C-Dogs](https://macsourceports.com/game/cdogs) | C-Dogs is a freeware DOS top-down shooter by Ronny Wester, the sequel to his Cyberdogs . You run and gun through mission-based campaigns, either solo… |
 | 2026-12-18 | [New Release: Dink Smallwood](https://macsourceports.com/game/dinksmallwood) | Dink Smallwood is a top-down action RPG starring a pig farmer whose house burns down, sending him off to stop an evil cult and save the kingdom. It pl… |
@@ -61,7 +68,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-17 | [影视作品的除名与连坐](https://blog.solazy.me/20261217/) | 今天聊聊日常很少涉及到的新闻 |
 | 2026-12-17 | [Ambermoon updated](https://macsourceports.com/game/ambermoon) | The build of Ambermoon.net for Ambermoon has been updated to version v1.17.1 of the project |
 | 2026-12-17 | [好好的你查他干什么玩意呢](https://mobius.blog/26793.html) | 跟一个人聊天，他对美国国会调查黄仁勋这件事非常恼火，因为调查得越深入，他在山顶接盘的英伟达就跌得越惨。 我反问 […] |
-| 2026-12-17 | [Might and Magic VII: For Blood and Honor updated](https://macsourceports.com/game/mightandmagic7) | The build of OpenEnroth for Might and Magic VII: For Blood and Honor has been updated to the latest code of the project |
 | 2026-12-17 | [Cannon Fodder updated](https://macsourceports.com/game/cannonfodder) | The build of OpenFodder for Cannon Fodder has been updated to version 2.0.0-20261217 of the project |
 | 2026-12-17 | [Cannon Fodder 2 updated](https://macsourceports.com/game/cannonfodder2) | The build of OpenFodder for Cannon Fodder 2 has been updated to version 2.0.0-20261217 of the project |
 | 2026-12-17 | [AI Infra：从 Tenstorrent 看 AI 芯片架构的演进](https://luweiqing.com/gossip/AI-Infra-Tenstorrent-AI.html) | 过去十年，AI 芯片的技术竞争主要围绕算力展开。更先进的制程、更多的计算单元、更高的浮点运算能力，支撑了大模型训练规模的持续扩张。进入推理时代，衡量算力价值的标准正在发生变化。对于推理服务商而言... |
@@ -84,7 +90,6 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-16 | [空腹力](https://www.geedea.pro/library/2026/kuufuku-wa-naze-ii-ka/) | 我读科普书有个习惯，拿到书会翻到最后几页看有没有写参考文献，没有的话，就在书里翻找脚注和章节末尾的注解。这本书什么都没有，唯一能为这本书严谨性和正确性做背书的就是书封上写在作者名字旁边的「医学博士」四个字——也就是说，这本书是否有用非常存疑。 不仅如此，越往后读，就越觉得作者是个中医信徒。我不是诋毁… |
 | 2026-12-16 | [AI 早报 2026-12-17：美光投资 250 亿美元在纽约建首个美国 HBM 先进封装基地，2031 年投产](https://www.jtxyh.com/daily/2026-12-17/) | 2026-12-17 AI 早报，共 27 条动态。美光 12 月 17 日宣布投资 250 亿美元，在纽约州马西建设其首个美国高带宽内存（HBM）先进封装基地，支持 2031 年起生产 HBM。路透社 12 月 17 日援引研究人员称，深圳航空曾在八条航线上试用 AI 定价。 |
 | 2026-12-16 | [3D 电影的退场](https://blog.solazy.me/20261216/) | 今天想聊聊这几年突然从商业电影上消失的 3D |
-| 2026-12-16 | [Dungeon Keeper updated](https://macsourceports.com/game/dungeonkeeper) | The build of KeeperFX for Dungeon Keeper has been updated to the latest code of the project |
 | 2026-12-16 | [Descent 3 updated](https://macsourceports.com/game/descent3) | The build of Descent 3 by Outrage Entertainment for Descent 3 has been updated to the latest code of the project |
 | 2026-12-16 | [Quake III: Arena updated](https://macsourceports.com/game/quake3arena) | The build of ioquake3 for Quake III: Arena has been updated to the latest code of the project |
 | 2026-12-16 | [当 AI 开始拆解游戏：那些正在被重新移植到 PC 的主机游戏](https://banzhuanriji.com/blog/ai-game-recompilation.html) | 本文无意冒犯、伪装各已有商标和主体 如果您觉得自己的权益收到侵害，可以在本文留言或者联系 m@fuckbaid […] 当 AI 开始拆解游戏：那些正在被重新移植到 PC 的主机游戏 最先出现在 搬砖日记 。 |
@@ -213,35 +218,8 @@ Blocked domains are skipped during fetch and excluded from README and status out
 | 2026-12-12 | [某AI陪聊网站无限制注册账号漏洞（一）](https://www.liesauer.net/blog/post/1061.html) | 注册时无需任何其他辅助认证（邮箱、手机、社交软件等），而且验证码为最基础的四位无（轻）干扰数字字母版本，可以本地部署任意一个验证码识别模型均可轻松识别。可以大批量注册僵尸账号进行签到薅羊毛。 ... |
 | 2026-12-12 | [草茎顶着的世界](https://www.hecaitou.com/2026/12/a-world-held-up-by-a-blade-of-grass.html) | 我不知道这么讲合适不合适：技术让今天的生活越来越便利，人和人之间的联系越来越紧密，但是世界却因此变得更为脆弱。因为这一切都建立在信息处理技术上，而信息处理实际上又依赖于服务器。当我们把生活里的一切交出去越多，对技术的依赖就越强，生活本身就变得越脆弱。 昨天当我打开 Apple Music 准备播放歌… |
 | 2026-12-12 | [面孔贩卖机](https://mobius.blog/26472.html) | 我不喜欢地铁，呆滞的人们随着车厢摇晃着，他们的脸上看不出任何情感，这是这些人每天的面孔，他们因为工作，必须带着 […] |
-| 2026-12-12 | [DOOM for the 3DO updated](https://macsourceports.com/game/doom3do) | The build of BurgerDoom for DOOM for the 3DO has been updated to version 2.0.1 of the project |
 | 2026-12-12 | [佩恩先生](https://www.geedea.pro/library/2026/monsieur-pain/) | 一本情节并不明晰的悬疑小说，挺好品的但读起来可能有些无聊（这并不是缺点）。说是悬疑，原因是小说的确制造了很多疑点，但这些疑点到最后似乎都只是巧合，再加上了主角佩恩先生自己的妄想。小说进行到最后，眩晕、失落和空洞感会更强烈，波拉尼奥的文学底色依然贯穿这部小说。 小说大概是有隐喻的，波拉尼奥在本书的手记… |
 | 2026-12-12 | [New Release: Space Empires IV](https://macsourceports.com/game/spaceempires4) | Space Empires IV is a turn-based space 4X game that goes deep: you explore a galaxy connected by warp points, colonize planets, research a huge tech t… |
-| 2026-12-11 | [科技资讯中文早报｜2026-12-12](https://versun.me/tech-news-daily-2026-12-12) | 值得关注 OpenAI 发布 GPT-6.3 Astra：原生音视频理解 + 持久模式，付费用量提升 3 倍 OpenAI 在 12 月 11 日（公司 11 岁生日当天）发布新旗舰模型 GPT-6.3 Astra，主打编码、专业工作与设计，原生支持音视频理解，付费套餐用量额度为上一代 Astra… |
-| 2026-12-11 | [](https://versun.me/tweet-2131526855425671516) | GPT-6.3 Astra is our new flagship model for coding, professional work, and design. It’s better at understanding what you want, following your instruct… |
-| 2026-12-11 | [New Release: BattleTech: The Crescent Hawk's Inception](https://macsourceports.com/game/crescenthawksinception) | The Crescent Hawk's Inception was the very first BattleTech computer game, a role-playing game from 1988 published by Infocom and made by Westwood Ass… |
-| 2026-12-11 | [New Release: BattleTech: The Crescent Hawks' Revenge](https://macsourceports.com/game/crescenthawksrevenge) | The Crescent Hawks' Revenge is the 1990 sequel to The Crescent Hawk's Inception , and it's a completely different kind of game. Instead of an RPG, Wes… |
-| 2026-12-11 | [New Release: MechWarrior](https://macsourceports.com/game/mechwarrior) | Before MechWarrior 2 made the series a household name (well, in certain households), there was the original MechWarrior , made by Dynamix and publishe… |
-| 2026-12-11 | [New Release: MechWarrior 3](https://macsourceports.com/game/mechwarrior3) | MechWarrior 3 is the one a lot of people picture when they think of the series in its prime. The license had been bouncing around by then: Activision… |
-| 2026-12-11 | [New Release: MechWarrior 3: Pirate's Moon](https://macsourceports.com/game/mechwarrior3pm) | Pirate's Moon is the expansion pack for MechWarrior 3 , and it came out the same year. Instead of fighting the Clans you're up against pirates, with a… |
-| 2026-12-11 | [AI 早报 2026-12-12：ACE Music V1 Flash 新增桌面安装包，可在本地生成整首歌](https://www.jtxyh.com/daily/2026-12-12/) | 2026-12-12 AI 早报，共 6 条动态。ACE Music 12 月 12 日在 GitHub 为 V1 Flash v0.1.0 补上 macOS（Apple 芯片）、Windows 和 Linux 的桌面安装包。白宫 12 月 11 日发布 NSPM-19，要求联邦文职机构在获授权、适… |
-| 2026-12-11 | [价格行为学 - Rose 的 Buy Zone 与 Sell Zone：精确画法与实盘交易规则](https://blog.forecho.com/price-action-rose-buy-sell-zones.html) | 引言 在听 Rose 的盘后复盘（例如 2026-12-08 标普 500 复盘视频 ），或者看她在 Discord 里的实盘标注时， Buy Zone（买区 / Demand Zone） 和 Sell Zone（卖区 / Supply Zone） 是出现频率最高的两个词。 它们不是靠感觉随便画的支… |
-| 2026-12-11 | [腾讯云2026年双12秒杀活动 2核2G5M58元年 2核4G5M88元年 4核8G12M298元年](https://www.cheshirex.com/11831.html) | 腾讯云今天公布了2026年的双12活动，看了下价格挺低的，有需求的可以考虑下。 活动地址：https://cu […] |
-| 2026-12-11 | [AI 太缺钱了：英伟达从卖铲子转向收租金](https://wenfeixiang.com/2026/12/the-ai-industry-is-short-of-money/) | 从 OpenAI 在2022年11月30日发布 ChatGPT开始，到现在 4年的时间，围绕 AGI 为目标的 […] |
-| 2026-12-11 | [廉价的「对不起」](https://blog.solazy.me/20261211/) | 把最近发生在身边的一件真事儿抽象出来聊聊，又是关于道歉的 |
-| 2026-12-11 | [2026年买过的东西](https://www.uncoverman.com/bought-in-2026.html) | <img src="https://i.see.you/2026/12/11/ui4B/bought-in-2026.jpg" alt="bought-in-2026" loading="eager" fetchpriority="high" decoding="async" srcset="htt… |
-| 2026-12-11 | [](https://versun.me/tweet-2131292546706133164) | 🚨 SlowMist TI Alert 🚨 HashiCorp has suffered a software supply chain attack involving two compromised GitHub bot accounts and malicious CI/CD workflow… |
-| 2026-12-11 | [如何学油画](https://1byte.io/articles/painting/) | 从在美国留学的时候到后来去旅游，每个地方的博物馆和美术馆我都会去看看。2002 年我留学的第一年就去了大都会博物馆，当时了解不多只是看看热闹。后来有了些背景知识，看得也多了，就逐步有了更多兴趣，萌生了尝试一下油画的想法。今年五月份我又去了一趟西班牙，回来以后就开始在空闲时间画油画。毕竟纯线上的问题… |
-| 2026-12-11 | [](https://versun.me/tweet-2131266602691879316) | “上天有时候不想给你你想要的，他只想给你最适合你的东西” “失败也很好，说明上天另有安排” “无论什么结果，请相信这是最好的安排” 我今天刷到的一个很治愈我的视频，应该是我的今年最佳时刻 https://www.bilibili.com/video/BV1uT1QzbEmM/ |
-| 2026-12-11 | [为什么 AI 看得懂照片，却认不准一张户型图？](https://www.tortorse.com/archives/how-ai-sees-a-floor-plan/) | 从户型蓝图到视觉 Token |
-| 2026-12-11 | [一拳解决战斗](https://www.hecaitou.com/2026/12/one-punch-is-all-it-takes.html) | 之前我发过自己很多年前的旧文《 求医记 》，就有网友评论说：真好呀，真好呀，当年的文章满满的活人感。不像现在，和菜头用了 AI 之后，就被取了平均值，平滑了，无聊了。 虚空鉴 AI 这种事情如今很常见，落在我头上也不意外。哪怕我曾经专门写过自己的写作和 AI 之间具体什么关系，我究竟如何使用 AI，… |
-| 2026-12-11 | [流水账新生产线](https://hux.ink/posts/new-pipeline/) | 最近一个半月记了 15 篇流水账，差不多三天一篇，颇有点年末冲指标的味道。 倒不是年底的生活突然变得丰富多彩了，日子还是那些日子，只不过现在想记录点什么，比以前省事多了。 我发现很多人跟我一样，倒不是不愿意更新博客，而是觉得从码字到发布的流程有点长，想着晚点再写，搁着搁着也就没了下文。 我的博客是… |
-| 2026-12-11 | [写了一个节日头像小程序](https://www.liesauer.net/blog/post/1056.html) | 使用简单超易上手，超多素材且不定期更新，在不同的节日中给自己的头像加点趣味吧。 ## 扫码体验 ![节日头像宣传图.png](https://storage.liesauer.net/2026... |
-| 2026-12-11 | [](https://versun.me/tweet-2131227178784477472) | magpie 有点太臃肿了🥲， 换回 cc switch了，才发现全面改版了，挺不错的 |
-| 2026-12-11 | [博客加速实践：把 Twikoo 评论区也搬回国内](https://liudon.com/posts/hugo-blog-twikoo-self-hosted/) | 记录将 Twikoo 评论系统从 Netlify 迁回国内 VPS 自部署的实践。 |
-| 2026-12-11 | [AI is 0 and 1, life is e.](https://mobius.blog/26460.html) | 标题这句话，是跟我的加拿大老丈人酒过三巡之后，聊着聊着就得出的结论。 AI is 0 and 1, life […] |
-| 2026-12-11 | [](https://versun.me/tweet-2131195665795723689) | Introducing mote, a tiny token-frugal agent that’s 2,300 lines of Python. Mote runs Gumroad, from customer support to product development and finance.… |
-| 2026-12-11 | [下一个三年，要学什么？](https://www.linggandianbo.com/newsletter-143/) | 一个做了三年的计时器、一门读了六年的数学，还有三篇关于我们该如何过日子的文章｜灵感电波 #143 |
-| 2026-12-11 | [从三门问题说起，有了新信息，要不要改主意？](https://depp.wang/2026/monty-hall-problem/) | 之前在微信视频号刷到一个电影片段，讲的是「三门问题」。当时看完就收藏了。今天又翻出来，想弄清楚一件事：为什么明明只剩 |
 
 ## Vibe Coding
 
